@@ -15,6 +15,8 @@
   &nbsp;
   <a href="https://www.linkedin.com/in/niteshkumar-codlytic"><img src="https://img.shields.io/badge/↗_LINKEDIN-13283D?style=for-the-badge&labelColor=13283D" alt="LinkedIn" /></a>
   &nbsp;
+  <a href="https://youtube.com/@codlytic?si=eOt4sZl41KjLhHft"><img src="https://cdn.simpleicons.org/youtube/FF0033" width="34" height="34" alt="YouTube" /></a>
+  &nbsp;
   <a href="mailto:ns0762005@gmail.com"><img src="https://img.shields.io/badge/✉_EMAIL-13283D?style=for-the-badge&labelColor=13283D" alt="Email" /></a>
 </p>
 
