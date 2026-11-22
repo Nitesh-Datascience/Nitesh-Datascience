@@ -17,6 +17,8 @@
   &nbsp;
   <a href="https://youtube.com/@codlytic?si=eOt4sZl41KjLhHft"><img src="https://cdn.simpleicons.org/youtube/FF0033" width="34" height="34" alt="YouTube" /></a>
   &nbsp;
+  <a href="https://x.com/HeyNiteshh"><img src="https://cdn.simpleicons.org/x/FFFFFF" width="34" height="34" alt="X" /></a>
+  &nbsp;
   <a href="mailto:ns0762005@gmail.com"><img src="https://img.shields.io/badge/✉_EMAIL-13283D?style=for-the-badge&labelColor=13283D" alt="Email" /></a>
 </p>
 
@@ -117,6 +119,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/niteshkumar-codlytic"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
   <a href="mailto:ns0762005@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Get in touch by email" /></a>
+  <a href="https://x.com/HeyNiteshh"><img src="https://cdn.simpleicons.org/x/FFFFFF" width="34" height="34" alt="X" /></a>
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/footer-neon.svg?v=2" width="100%" alt="CODLYTIC — Data, Code, Innovate" />
