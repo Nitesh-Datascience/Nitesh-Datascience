@@ -14,7 +14,7 @@
 <p align="center">
   <a href="https://nitesh-datascience.github.io/universe-portfolio/" title="Portfolio"><img src="https://img.icons8.com/fluency/48/briefcase.png" width="34" height="34" alt="Portfolio" /></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/niteshkumar-codlytic" title="LinkedIn"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="34" height="34" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/niteshkumar-codlytic" title="LinkedIn"><img src="https://img.icons8.com/color/48/linkedin.png" width="34" height="34" alt="LinkedIn" /></a>
   &nbsp;
   <a href="https://youtube.com/@codlytic?si=eOt4sZl41KjLhHft" title="YouTube"><img src="https://cdn.simpleicons.org/youtube/FF0033" width="34" height="34" alt="YouTube" /></a>
   &nbsp;
@@ -127,7 +127,7 @@
 <p align="center">
   <a href="https://nitesh-datascience.github.io/universe-portfolio/" title="Portfolio"><img src="https://img.icons8.com/fluency/48/briefcase.png" width="34" height="34" alt="Portfolio" /></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/niteshkumar-codlytic" title="LinkedIn"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="34" height="34" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/niteshkumar-codlytic" title="LinkedIn"><img src="https://img.icons8.com/color/48/linkedin.png" width="34" height="34" alt="LinkedIn" /></a>
   &nbsp;
   <a href="https://youtube.com/@codlytic?si=eOt4sZl41KjLhHft" title="YouTube"><img src="https://cdn.simpleicons.org/youtube/FF0033" width="34" height="34" alt="YouTube" /></a>
   &nbsp;
