@@ -19,6 +19,10 @@
   &nbsp;
   <a href="https://x.com/HeyNiteshh"><img src="https://cdn.simpleicons.org/x/FFFFFF" width="34" height="34" alt="X" /></a>
   &nbsp;
+  <a href="https://www.instagram.com/codlytic/"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="34" height="34" alt="Instagram" /></a>
+  &nbsp;
+  <a href="https://www.facebook.com/share/1J7a5fWJVQ/"><img src="https://cdn.simpleicons.org/facebook/1877F2" width="34" height="34" alt="Facebook" /></a>
+  &nbsp;
   <a href="mailto:ns0762005@gmail.com"><img src="https://img.shields.io/badge/✉_EMAIL-13283D?style=for-the-badge&labelColor=13283D" alt="Email" /></a>
 </p>
 
