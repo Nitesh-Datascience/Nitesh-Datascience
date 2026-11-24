@@ -17,7 +17,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: public-profile-metrics
+  group: profile-content-writes
   cancel-in-progress: false
 
 jobs:
@@ -43,4 +43,5 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Refresh live projects and public profile metrics'
-          git push
+          git pull --rebase origin main
+          git push origin HEAD:main
