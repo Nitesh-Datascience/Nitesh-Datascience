@@ -90,7 +90,7 @@
   <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/neon-terminal/languages-mini.svg" width="100%" alt="Most-used languages across public repositories" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Nitesh-Datascience&theme=github_dark&hide_border=true&ring=D6A85F&fire=D6A85F&currStreakLabel=D6A85F" width="100%" alt="GitHub contribution streak" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/profile/streak.svg" width="100%" alt="GitHub contribution streak" />
 </p>
 <p align="center">
   <a href="https://github.com/Nitesh-Datascience?tab=repositories">Browse repositories</a>
