@@ -12,7 +12,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: streak-stats
+  group: profile-content-writes
   cancel-in-progress: false
 
 jobs:
