@@ -26,11 +26,25 @@ jobs:
         with:
           options: user=${{ github.repository_owner }}&theme=github-dark&hide_border=true&ring=D6A85F&fire=D6A85F&currStreakLabel=D6A85F
           path: profile/streak.svg
+      - name: Create GitHub-compatible static PNG
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y librsvg2-bin
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          path = Path("profile/streak.svg")
+          svg = path.read_text()
+          svg = re.sub(r"opacity: 0; animation: fadein [^']+", "opacity: 1", svg)
+          svg = re.sub(r"animation: currstreak [^']+", "opacity: 1", svg)
+          path.write_text(svg)
+          PY
+          rsvg-convert -o profile/streak.png profile/streak.svg
       - name: Commit generated streak card
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add profile/streak.svg
+          git add profile/streak.svg profile/streak.png
           if git diff --cached --quiet; then
             echo "Streak card is already up to date."
             exit 0
