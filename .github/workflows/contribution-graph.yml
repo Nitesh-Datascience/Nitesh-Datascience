@@ -2,6 +2,12 @@ name: Refresh contribution activity graph
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/contribution-graph.yml"
+      - "tools/refresh_contribution_graph.py"
+      - "README.md"
   schedule:
     - cron: "41 3 * * *"
 
