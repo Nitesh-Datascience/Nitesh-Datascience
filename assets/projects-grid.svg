@@ -111,10 +111,10 @@
  <path d="M18 2H342" stroke="#f4ca75" stroke-width="3" stroke-linecap="round"/>
  <circle cx="322" cy="27" r="16" fill="#071326" fill-opacity=".55" stroke="#e9bd68"/><text x="322" y="31" class="num" text-anchor="middle">09</text>
  <text x="22" y="35" class="eyebrow" fill="#f4ca75">FEATURED PROJECT 09</text>
- <text x="22" y="72" class="name">CODEVENJAR</text>
- <text x="22" y="99" class="detail">Developer tools · Interactive experience</text>
+ <text x="22" y="72" class="name">NITESH TREE PORTFOLIO</text>
+ <text x="22" y="99" class="detail">Personal brand · Interactive portfolio</text>
  <path d="M22 114H338" stroke="#d7e6ff" stroke-opacity=".18"/>
- <a href="https://nitesh-datascience.github.io/CodeVenjar/"><rect x="22" y="128" width="135" height="31" rx="8" fill="#071c2d" stroke="#e9bd68"/><text x="34" y="148" class="cta" fill="#c9f7ff">LIVE DEMO ↗</text></a>
- <a href="https://github.com/Nitesh-Datascience/CodeVenjar"><rect x="169" y="128" width="160" height="31" rx="8" fill="#17152f" stroke="#9a83ff"/><text x="181" y="148" class="cta" fill="#e2d8ff">SOURCE CODE ↗</text></a>
+ <a href="https://nitesh-datascience.github.io/Nitesh-Tree-Portfolio/"><rect x="22" y="128" width="135" height="31" rx="8" fill="#071c2d" stroke="#e9bd68"/><text x="34" y="148" class="cta" fill="#c9f7ff">LIVE DEMO ↗</text></a>
+ <a href="https://github.com/Nitesh-Datascience/Nitesh-Tree-Portfolio"><rect x="169" y="128" width="160" height="31" rx="8" fill="#17152f" stroke="#9a83ff"/><text x="181" y="148" class="cta" fill="#e2d8ff">SOURCE CODE ↗</text></a>
  </g>
 </svg>
