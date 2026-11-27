@@ -62,7 +62,7 @@
 
 <!-- CONTRIBUTION GRAPH -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/contribution-activity.svg?v=1" width="100%" alt="GitHub contribution activity graph, updated daily from GitHub contributions" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Nitesh-Datascience&bg_color=0d1117&color=00D9FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
 </p>
 
 <!-- 3D CONTRIBUTION CALENDAR -->
