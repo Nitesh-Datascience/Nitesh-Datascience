@@ -1,36 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-<title id="title">CODLYTIC — Nitesh Kumar</title>
-<desc id="desc">A premium dark neon data analytics banner featuring Python, SQL, Power BI, machine learning and an abstract analytics dashboard.</desc>
+<title id="title">NITESH KUMAR — CODLYTIC</title>
+<desc id="desc">A clean transparent profile banner with subtle blue and violet glowing circles and data analytics typography.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050914"/><stop offset=".56" stop-color="#10172c"/><stop offset="1" stop-color="#1b1030"/></linearGradient>
- <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#24e6ff"/><stop offset=".52" stop-color="#8b75ff"/><stop offset="1" stop-color="#ff55c8"/></linearGradient>
- <radialGradient id="aura"><stop stop-color="#625bff" stop-opacity=".35"/><stop offset="1" stop-color="#625bff" stop-opacity="0"/></radialGradient>
- <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8aa5d8" stroke-opacity=".09"/></pattern>
- <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#72e7ff"/><stop offset=".55" stop-color="#a99aff"/><stop offset="1" stop-color="#d69bff"/></linearGradient>
+ <radialGradient id="blue"><stop stop-color="#53dfff" stop-opacity=".22"/><stop offset="1" stop-color="#53dfff" stop-opacity="0"/></radialGradient>
+ <radialGradient id="violet"><stop stop-color="#a58aff" stop-opacity=".19"/><stop offset="1" stop-color="#a58aff" stop-opacity="0"/></radialGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="12"/></filter>
 </defs>
-<rect width="1200" height="340" rx="24" fill="url(#bg)"/><rect width="1200" height="340" rx="24" fill="url(#grid)"/>
-<ellipse cx="940" cy="160" rx="330" ry="250" fill="url(#aura)"/>
-<rect x="12" y="12" width="1176" height="316" rx="19" fill="none" stroke="url(#neon)" stroke-opacity=".72" stroke-width="2"/>
-<path d="M48 45h76" stroke="#24e6ff" stroke-width="3" stroke-linecap="round"/><circle cx="137" cy="45" r="3" fill="#ff55c8"/>
-<text x="52" y="98" fill="#a5b4d2" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="4">DATA  •  TECHNOLOGY  •  INNOVATION</text>
-<text x="48" y="174" fill="#f5f7ff" font-family="Arial,sans-serif" font-size="67" font-weight="800" letter-spacing="1">NITESH KUMAR</text>
-<path d="M52 194H615" stroke="url(#neon)" stroke-width="3" filter="url(#glow)"/>
-<text x="53" y="238" fill="#b9aaff" font-family="Arial,sans-serif" font-size="29" font-weight="800" letter-spacing="7">CODLYTIC</text>
-<text x="54" y="265" fill="#d5e3f7" font-family="Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="1.5">DATA ANALYTICS  /  AI &amp; MACHINE LEARNING</text>
-<g font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1">
- <rect x="53" y="285" width="94" height="27" rx="13" fill="#102a3c" stroke="#24dfff"/><text x="100" y="303" fill="#65eaff" text-anchor="middle">PYTHON</text>
- <rect x="157" y="285" width="68" height="27" rx="13" fill="#211b3d" stroke="#9b83ff"/><text x="191" y="303" fill="#c2b4ff" text-anchor="middle">SQL</text>
- <rect x="235" y="285" width="98" height="27" rx="13" fill="#2b2515" stroke="#f6d36b"/><text x="284" y="303" fill="#ffe08a" text-anchor="middle">POWER BI</text>
- <rect x="343" y="285" width="158" height="27" rx="13" fill="#30182f" stroke="#ff65cb"/><text x="422" y="303" fill="#ff9cdd" text-anchor="middle">MACHINE LEARNING</text>
+<circle cx="930" cy="164" r="190" fill="url(#blue)" filter="url(#soft)"/>
+<circle cx="1090" cy="92" r="112" fill="url(#violet)" filter="url(#soft)"/>
+<circle cx="790" cy="270" r="95" fill="url(#violet)" filter="url(#soft)"/>
+<g fill="none" stroke-width="1.5">
+ <circle cx="1010" cy="160" r="118" stroke="#78dcff" stroke-opacity=".20"/>
+ <circle cx="1010" cy="160" r="153" stroke="#a995ff" stroke-opacity=".13"/>
+ <circle cx="1010" cy="160" r="83" stroke="#78dcff" stroke-opacity=".13"/>
 </g>
-<g transform="translate(700 53)">
- <rect width="438" height="232" rx="18" fill="#091323" fill-opacity=".88" stroke="#7185b8" stroke-opacity=".48"/>
- <text x="25" y="29" fill="#a9b8d5" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">ANALYTICS OVERVIEW</text>
- <g stroke="#91a5cf" stroke-opacity=".16" stroke-dasharray="4 7"><path d="M25 72H412M25 112H412M25 152H412M25 192H412"/></g>
- <g fill="url(#neon)" opacity=".88"><rect x="48" y="137" width="31" height="55" rx="5"/><rect x="96" y="110" width="31" height="82" rx="5"/><rect x="144" y="121" width="31" height="71" rx="5"/><rect x="192" y="83" width="31" height="109" rx="5"/><rect x="240" y="96" width="31" height="96" rx="5"/><rect x="288" y="62" width="31" height="130" rx="5"/></g>
- <path d="M48 116L111 88 159 101 207 62 255 74 303 42 375 53" fill="none" stroke="#f5f7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
- <g fill="#fff" stroke="#65eaff" stroke-width="3"><circle cx="48" cy="116" r="5"/><circle cx="111" cy="88" r="5"/><circle cx="159" cy="101" r="5"/><circle cx="207" cy="62" r="5"/><circle cx="255" cy="74" r="5"/><circle cx="303" cy="42" r="5"/><circle cx="375" cy="53" r="5"/></g>
- <text x="25" y="218" fill="#9aabc9" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">INSIGHT  /  ANALYZE  /  INNOVATE</text>
+<g fill="#a8eaff">
+ <circle cx="892" cy="160" r="3" opacity=".72"/><circle cx="1128" cy="160" r="2.5" opacity=".55"/>
+ <circle cx="1010" cy="42" r="2.5" opacity=".65"/><circle cx="1010" cy="278" r="2" opacity=".48"/>
+ <circle cx="900" cy="70" r="2" opacity=".5"/><circle cx="1116" cy="250" r="2" opacity=".5"/>
 </g>
-<g fill="#d8f8ff"><circle cx="652" cy="44" r="2"/><circle cx="1152" cy="46" r="2"/><circle cx="666" cy="310" r="2"/><circle cx="1147" cy="304" r="1.5"/></g>
+<path d="M54 64h54" stroke="#72e7ff" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+<circle cx="119" cy="64" r="2.5" fill="#b69aff"/>
+<text x="54" y="105" fill="#9eb1cb" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="4">DATA  •  TECHNOLOGY  •  INNOVATION</text>
+<text x="50" y="184" fill="#f2f6ff" font-family="Arial,sans-serif" font-size="66" font-weight="800" letter-spacing="1">NITESH KUMAR</text>
+<path d="M55 204H560" stroke="url(#neon)" stroke-width="2" opacity=".82"/>
+<text x="56" y="250" fill="url(#neon)" font-family="Arial,sans-serif" font-size="27" font-weight="800" letter-spacing="7">CODLYTIC</text>
+<text x="57" y="281" fill="#c0cce0" font-family="Arial,sans-serif" font-size="15" font-weight="600" letter-spacing="1.4">DATA ANALYTICS  /  AI &amp; MACHINE LEARNING</text>
+<g font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1">
+ <text x="58" y="316" fill="#83e8ff">PYTHON</text><circle cx="125" cy="312" r="2" fill="#8f8bff"/>
+ <text x="140" y="316" fill="#c0b2ff">SQL</text><circle cx="181" cy="312" r="2" fill="#8f8bff"/>
+ <text x="197" y="316" fill="#c9d8eb">POWER BI</text><circle cx="277" cy="312" r="2" fill="#8f8bff"/>
+ <text x="294" y="316" fill="#d4c5ff">MACHINE LEARNING</text>
+</g>
 </svg>
