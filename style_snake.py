@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Style the moving contribution-snake segments with a python-inspired skin."""
+"""Give the generated contribution snake a polished cyan-blue-violet gradient skin."""
 from pathlib import Path
 import re
 import sys
@@ -7,39 +7,40 @@ import sys
 DEFS = """
 <defs>
   <linearGradient id="pythonBody" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#c58a45"/>
-    <stop offset=".48" stop-color="#9b5a2e"/>
-    <stop offset="1" stop-color="#60391f"/>
+    <stop offset="0" stop-color="#67E8F9"/>
+    <stop offset=".38" stop-color="#22A7F0"/>
+    <stop offset=".72" stop-color="#6366F1"/>
+    <stop offset="1" stop-color="#A78BFA"/>
   </linearGradient>
   <linearGradient id="pythonHead" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#d39a54"/>
-    <stop offset=".55" stop-color="#8b512c"/>
-    <stop offset="1" stop-color="#171512"/>
+    <stop offset="0" stop-color="#A5F3FC"/>
+    <stop offset=".38" stop-color="#38BDF8"/>
+    <stop offset=".72" stop-color="#6366F1"/>
+    <stop offset="1" stop-color="#C084FC"/>
   </linearGradient>
   <pattern id="pythonScales" width="8" height="7" patternUnits="userSpaceOnUse">
     <rect width="8" height="7" fill="url(#pythonBody)"/>
-    <path d="M0 2 Q2 0 4 2 Q6 4 8 2 M-4 5 Q-2 3 0 5 Q2 7 4 5 Q6 3 8 5"
-      fill="none" stroke="#f0c27a" stroke-opacity=".48" stroke-width=".8"/>
-    <path d="M0 2 Q2 4 4 2" fill="none" stroke="#4b2c18" stroke-opacity=".7" stroke-width=".6"/>
+    <path d="M0 2 Q2 0 4 2 Q6 4 8 2 M-4 5 Q-2 3 0 5 Q2 7 4 5 Q6 3 8 5" fill="none" stroke="#E0F7FF" stroke-opacity=".58" stroke-width=".8"/>
+    <path d="M0 2 Q2 4 4 2" fill="none" stroke="#172554" stroke-opacity=".38" stroke-width=".6"/>
   </pattern>
-  <filter id="pythonShadow" x="-40%" y="-40%" width="180%" height="180%">
-    <feGaussianBlur in="SourceAlpha" stdDeviation="1.2" result="blur"/>
+  <filter id="pythonShadow" x="-55%" y="-55%" width="210%" height="210%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="1.8" result="blur"/>
+    <feFlood flood-color="#38BDF8" flood-opacity=".48" result="glow"/>
+    <feComposite in="glow" in2="blur" operator="in" result="softGlow"/>
     <feOffset dy="1" in="blur" result="offset"/>
-    <feComponentTransfer in="offset" result="shadow">
-      <feFuncA type="linear" slope=".55"/>
-    </feComponentTransfer>
-    <feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <feComponentTransfer in="offset" result="shadow"><feFuncA type="linear" slope=".42"/></feComponentTransfer>
+    <feMerge><feMergeNode in="softGlow"/><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge>
   </filter>
 </defs>
 <style>
-  .s { fill: url(#pythonScales) !important; stroke: #4b2c18; stroke-width: 1.1px; filter: url(#pythonShadow); }
+  .s { fill: url(#pythonScales) !important; stroke: #2563EB; stroke-width: 1.05px; filter: url(#pythonShadow); }
   rect.s { rx: 5px; ry: 5px; }
-  .snake-head { fill: url(#pythonHead); stroke: #17120d; stroke-width: 1px; }
-  .snake-scales { fill: url(#pythonScales); opacity: .9; }
-  .snake-eye { fill: #fff0a8; stroke: #17120d; stroke-width: .7px; }
-  .snake-pupil { fill: #2a160d; }
-  .snake-nostril { fill: #e7ad61; }
-  .snake-tongue { fill: none; stroke: #e34b32; stroke-width: 1.35px; stroke-linecap: round; stroke-linejoin: round; }
+  .snake-head { fill: url(#pythonHead); stroke: #C4B5FD; stroke-width: 1px; filter: url(#pythonShadow); }
+  .snake-scales { fill: url(#pythonScales); opacity: .94; }
+  .snake-eye { fill: #F8FAFC; stroke: #1E3A8A; stroke-width: .7px; }
+  .snake-pupil { fill: #111827; }
+  .snake-nostril { fill: #E0F2FE; }
+  .snake-tongue { fill: none; stroke: #F0ABFC; stroke-width: 1.5px; stroke-linecap: round; stroke-linejoin: round; }
 </style>
 """
 
@@ -59,6 +60,8 @@ HEAD = """
 def style(path: Path) -> None:
     svg = path.read_text(encoding="utf-8")
     if 'id="pythonScales"' in svg:
+        svg = re.sub(r"<defs>.*?</defs>\s*<style>.*?</style>", DEFS.strip(), svg, count=1, flags=re.S)
+        path.write_text(svg, encoding="utf-8")
         return
     svg = svg.replace(">", ">" + DEFS, 1)
     svg, count = re.subn(r'<rect class="s s0"[^>]*/>', HEAD, svg, count=1)
