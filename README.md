@@ -11,39 +11,15 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-0B1F33?style=for-the-badge&logo=python&logoColor=35C7F3" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-0B1F33?style=for-the-badge&logo=postgresql&logoColor=A78BFA" alt="SQL" />
-  <img src="https://img.shields.io/badge/Power%20BI-0B1F33?style=for-the-badge&logo=powerbi&logoColor=FACC15" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Machine%20Learning-0B1F33?style=for-the-badge&logo=scikitlearn&logoColor=F472B6" alt="Machine Learning" />
-</p>
-
-<p align="center">
-  <a href="https://nitesh-datascience.github.io/universe-portfolio/" title="Portfolio">🌐</a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/niteshkumar-codlytic" title="LinkedIn"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="26" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="https://youtube.com/@codlytic" title="CODLYTIC YouTube"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/youtube/youtube-original.svg" width="26" alt="YouTube" /></a>
-  &nbsp;
-  <a href="https://instagram.com/codlytic" title="Instagram"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="26" alt="Instagram" /></a>
-  &nbsp;
-  <a href="https://facebook.com/" title="Facebook"><img src="https://cdn.simpleicons.org/facebook/1877F2" width="26" alt="Facebook" /></a>
-  &nbsp;
-  <a href="https://x.com/HeyNiteshh" title="X"><img src="https://cdn.simpleicons.org/x/FFFFFF" width="24" alt="X" /></a>
-  &nbsp;
-  <a href="mailto:ns0762005@gmail.com" title="Email">✉️</a>
-</p>
-
 ---
 
 ## 👋 About Me
 
-I'm **Nitesh Kumar**, the creator behind **CODLYTIC**. I enjoy using Python, data analytics, and AI to explore ideas and build practical projects.
+I'm **Nitesh Kumar**, creator of **CODLYTIC**. I work with data, code, and AI to turn ideas into useful projects.
 
-- 📊 Interested in Data Science, Data Analytics, and Machine Learning.
-- 🐍 Building with Python, SQL, Pandas, and Streamlit.
-- 🤖 Exploring AI tools and useful, user-focused applications.
-- 🚀 Learning by building projects and improving them step by step.
+My focus is on **Data Analytics, Python, SQL, Power BI, and Machine Learning** — from exploring datasets and finding patterns to building dashboards and practical applications.
+
+I enjoy learning by building, solving real problems, and continuously improving my work.
 
 ## 🧰 Technical Toolkit
 
@@ -121,11 +97,15 @@ A three-month internship experience as part of my ongoing learning in data scien
 ## 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/niteshkumar-codlytic"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-  <a href="https://youtube.com/@codlytic"><img src="https://img.shields.io/badge/YouTube-CODLYTIC-FF0033?style=for-the-badge&logo=youtube&logoColor=white" alt="CODLYTIC on YouTube" /></a>
-  <a href="https://instagram.com/codlytic"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://x.com/HeyNiteshh"><img src="https://img.shields.io/badge/X-Follow-111111?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="mailto:ns0762005@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send email" /></a>
+  <a href="https://www.linkedin.com/in/niteshkumar-codlytic" title="LinkedIn"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="34" alt="LinkedIn" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://youtube.com/@codlytic" title="CODLYTIC YouTube"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/youtube/youtube-original.svg" width="34" alt="YouTube" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://instagram.com/codlytic" title="Instagram"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="34" alt="Instagram" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/HeyNiteshh" title="X"><img src="https://cdn.simpleicons.org/x/FFFFFF" width="32" alt="X" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:ns0762005@gmail.com" title="Email"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="34" alt="Email" /></a>
 </p>
 
 <p align="center"><strong>CONTINUOUS LEARNING · PRACTICAL PROJECTS · DATA-DRIVEN THINKING</strong></p>
