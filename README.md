@@ -21,77 +21,10 @@
 
 [Explore all repositories →](https://github.com/Nitesh-Datascience?tab=repositories)
 
-## 🏅 Certifications & Credentials
+## 🏅 Certifications
 
-<p align="center">
-  <strong>PROFESSIONAL LEARNING · VERIFIED SIMULATIONS · CREATIVE SKILLS</strong><br/>
-  <sub>A growing collection of credentials across data, AI, cloud and design</sub>
-</p>
+![CODLYTIC Certifications — nine evenly sized credential cards](https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/certifications-grid.svg?v=12)
 
-<table>
-  <tr>
-    <td align="center" valign="middle" width="33%">
-      <h3>01</h3>
-      <strong>Quantitative Research</strong><br/>
-      <sub>JOB SIMULATION</sub><br/><br/>
-      <img src="https://img.shields.io/badge/J.P.%20Morgan-Forage-79DFFF?style=flat-square&labelColor=17263B" alt="J.P. Morgan · Forage"/>
-    </td>
-    <td align="center" valign="middle" width="33%">
-      <h3>02</h3>
-      <strong>Introduction to Data Science</strong><br/>
-      <sub>JOB SIMULATION</sub><br/><br/>
-      <img src="https://img.shields.io/badge/Commonwealth%20Bank-Forage-79DFFF?style=flat-square&labelColor=17263B" alt="Commonwealth Bank · Forage"/>
-    </td>
-    <td align="center" valign="middle" width="33%">
-      <h3>03</h3>
-      <strong>GenAI Powered Data Analytics</strong><br/>
-      <sub>JOB SIMULATION</sub><br/><br/>
-      <img src="https://img.shields.io/badge/Tata-Forage-79DFFF?style=flat-square&labelColor=17263B" alt="Tata · Forage"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="middle" width="33%">
-      <h3>04</h3>
-      <strong>Solutions Architecture</strong><br/>
-      <sub>JOB SIMULATION</sub><br/><br/>
-      <img src="https://img.shields.io/badge/AWS-Forage-79DFFF?style=flat-square&labelColor=17263B" alt="AWS · Forage"/>
-    </td>
-    <td align="center" valign="middle" width="33%">
-      <h3>05</h3>
-      <strong>Data Labeling</strong><br/>
-      <sub>JOB SIMULATION</sub><br/><br/>
-      <img src="https://img.shields.io/badge/Forage-Academy-79DFFF?style=flat-square&labelColor=17263B" alt="Forage Academy"/>
-    </td>
-    <td align="center" valign="middle" width="33%">
-      <h3>06</h3>
-      <strong>Microsoft Excel with A.I.</strong><br/>
-      <sub>MASTERCLASS · SELF LEARNING</sub><br/><br/>
-      <img src="https://img.shields.io/badge/SkillCourse-Masterclass-79DFFF?style=flat-square&labelColor=17263B" alt="SkillCourse Masterclass"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="middle" width="33%">
-      <h3>07</h3>
-      <strong>Artificial Intelligence Fundamentals</strong><br/>
-      <sub>LEARNING CREDENTIAL</sub><br/><br/>
-      <img src="https://img.shields.io/badge/IBM-SkillsBuild-79DFFF?style=flat-square&labelColor=17263B" alt="IBM SkillsBuild"/>
-    </td>
-    <td align="center" valign="middle" width="33%">
-      <h3>08</h3>
-      <strong>Data Analytics</strong><br/>
-      <sub>JOB SIMULATION</sub><br/><br/>
-      <img src="https://img.shields.io/badge/Deloitte-Forage-79DFFF?style=flat-square&labelColor=17263B" alt="Deloitte · Forage"/>
-    </td>
-    <td align="center" valign="middle" width="33%">
-      <h3>09</h3>
-      <strong>Canva Essentials</strong><br/>
-      <sub>CREATIVE SKILLS</sub><br/><br/>
-      <img src="https://img.shields.io/badge/Canva-Essentials-79DFFF?style=flat-square&labelColor=17263B" alt="Canva Essentials"/>
-    </td>
-  </tr>
-</table>
-
-<p align="center"><sub>CODLYTIC &nbsp;·&nbsp; LEARN &nbsp; / &nbsp; BUILD &nbsp; / &nbsp; GROW</sub></p>
 ## 📊 GitHub Signal
 
 ![GitHub Signal profile metrics](https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/neon-terminal/metrics.svg?v=1)
