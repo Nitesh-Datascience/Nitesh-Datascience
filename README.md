@@ -23,7 +23,17 @@
 
 ## 🏅 Certifications
 
-![CODLYTIC certifications and credentials](https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/certifications-grid.svg?v=11)
+| Credential | Issuer |
+|:--|:--|
+| Quantitative Research — Job Simulation | J.P. Morgan · Forage |
+| Introduction to Data Science — Job Simulation | Commonwealth Bank · Forage |
+| GenAI Powered Data Analytics — Job Simulation | Tata · Forage |
+| Solutions Architecture — Job Simulation | AWS · Forage |
+| Data Labeling — Job Simulation | Forage Academy |
+| Microsoft Excel with A.I. — Masterclass | SkillCourse |
+| Artificial Intelligence Fundamentals | IBM SkillsBuild |
+| Data Analytics — Job Simulation | Deloitte |
+| Canva Essentials | Canva |
 
 ## 📊 GitHub Signal
 
