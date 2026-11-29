@@ -1,51 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="410" viewBox="0 0 1200 410" role="img" aria-labelledby="title desc">
 <title id="title">CODLYTIC Technical Toolkit</title>
-<desc id="desc">A minimal, transparent technical skills panel in cyan, blue and violet, with five balanced skill groups.</desc>
+<desc id="desc">A clean, transparent skills overview matching the CODLYTIC About graphic, with five readable skill groups in cyan and violet.</desc>
 <defs>
- <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#72e7ff"/><stop offset=".55" stop-color="#a99aff"/><stop offset="1" stop-color="#d69bff"/></linearGradient>
- <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#72e7ff" stop-opacity=".65"/><stop offset="1" stop-color="#a99aff" stop-opacity=".18"/></linearGradient>
+ <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#72e7ff"/><stop offset=".55" stop-color="#a99aff"/><stop offset="1" stop-color="#d69bff"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#53dfff" stop-opacity=".17"/><stop offset="1" stop-color="#53dfff" stop-opacity="0"/></radialGradient>
 </defs>
-<path d="M42 28h44" stroke="#72e7ff" stroke-width="2.5" stroke-linecap="round"/><circle cx="99" cy="28" r="2.5" fill="#b69aff"/>
-<text x="114" y="32" fill="#91a8c3" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3">CODLYTIC / SKILLS</text>
-<text x="42" y="79" fill="#f2f6ff" font-family="Arial,sans-serif" font-size="31" font-weight="800" letter-spacing=".5">TECHNICAL TOOLKIT</text>
-<text x="1158" y="76" text-anchor="end" fill="#91a8c3" font-family="Arial,sans-serif" font-size="13">DATA · CODE · INSIGHT</text>
-<path d="M42 101H1158" stroke="url(#accent)" stroke-opacity=".7" stroke-width="1.5"/>
+<circle cx="1040" cy="190" r="230" fill="url(#glow)"/>
+<path d="M54 40h54" stroke="#72e7ff" stroke-width="2.5" stroke-linecap="round" opacity=".8"/><circle cx="119" cy="40" r="2.5" fill="#b69aff"/>
+<text x="54" y="79" fill="#9eb1cb" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="4">CODLYTIC / SKILLS</text>
+<text x="50" y="128" fill="#f2f6ff" font-family="Arial,sans-serif" font-size="36" font-weight="800" letter-spacing=".5">TECHNICAL TOOLKIT</text>
+<text x="1150" y="125" text-anchor="end" fill="#9eb1cb" font-family="Arial,sans-serif" font-size="14" letter-spacing="1.5">DATA · CODE · INSIGHT</text>
+<path d="M54 151H1146" stroke="url(#neon)" stroke-width="1.6" opacity=".8"/>
 <g font-family="Arial,sans-serif">
- <g transform="translate(42 132)">
-  <text fill="#72e7ff" font-size="11" font-weight="700" letter-spacing="2">01  PROGRAMMING</text>
-  <text y="43" fill="#f2f6ff" font-size="19" font-weight="700">Python</text>
-  <text y="72" fill="#b8c8dc" font-size="15">SQL</text>
-  <text y="103" fill="#7f94af" font-size="12">MySQL · PostgreSQL</text>
+ <g transform="translate(56 190)">
+  <text fill="#72e7ff" font-size="14" font-weight="700" letter-spacing="2">01 / PROGRAMMING</text>
+  <text y="43" fill="#f2f6ff" font-size="24" font-weight="700">Python · SQL</text>
+  <text y="72" fill="#b8c8dc" font-size="16">MySQL · PostgreSQL</text>
  </g>
- <path d="M263 126V251" stroke="#8aa5c7" stroke-opacity=".22"/>
- <g transform="translate(300 132)">
-  <text fill="#a99aff" font-size="11" font-weight="700" letter-spacing="2">02  DATA ANALYTICS</text>
-  <text y="43" fill="#f2f6ff" font-size="19" font-weight="700">Pandas · NumPy</text>
-  <text y="72" fill="#b8c8dc" font-size="15">Excel</text>
-  <text y="103" fill="#7f94af" font-size="12">Data cleaning · Analysis</text>
+ <g transform="translate(440 190)">
+  <text fill="#a99aff" font-size="14" font-weight="700" letter-spacing="2">02 / DATA ANALYTICS</text>
+  <text y="43" fill="#f2f6ff" font-size="24" font-weight="700">Pandas · NumPy</text>
+  <text y="72" fill="#b8c8dc" font-size="16">Excel · Data analysis</text>
  </g>
- <path d="M521 126V251" stroke="#8aa5c7" stroke-opacity=".22"/>
- <g transform="translate(558 132)">
-  <text fill="#72e7ff" font-size="11" font-weight="700" letter-spacing="2">03  BUSINESS INTELLIGENCE</text>
-  <text y="43" fill="#f2f6ff" font-size="19" font-weight="700">Power BI</text>
-  <text y="72" fill="#b8c8dc" font-size="15">Dashboards</text>
-  <text y="103" fill="#7f94af" font-size="12">Reporting · Visualization</text>
+ <g transform="translate(824 190)">
+  <text fill="#72e7ff" font-size="14" font-weight="700" letter-spacing="2">03 / BI &amp; VISUALIZATION</text>
+  <text y="43" fill="#f2f6ff" font-size="24" font-weight="700">Power BI</text>
+  <text y="72" fill="#b8c8dc" font-size="16">Dashboards · Reporting</text>
  </g>
- <path d="M779 126V251" stroke="#8aa5c7" stroke-opacity=".22"/>
- <g transform="translate(816 132)">
-  <text fill="#a99aff" font-size="11" font-weight="700" letter-spacing="2">04  AI &amp; MACHINE LEARNING</text>
-  <text y="43" fill="#f2f6ff" font-size="19" font-weight="700">Scikit-learn</text>
-  <text y="72" fill="#b8c8dc" font-size="15">Machine Learning</text>
-  <text y="103" fill="#7f94af" font-size="12">Model building · Evaluation</text>
+ <path d="M414 180V278M798 180V278" stroke="#8aa5c7" stroke-opacity=".25"/>
+ <path d="M54 295H1146" stroke="#8aa5c7" stroke-opacity=".2"/>
+ <g transform="translate(56 327)">
+  <text fill="#a99aff" font-size="14" font-weight="700" letter-spacing="2">04 / AI &amp; MACHINE LEARNING</text>
+  <text y="40" fill="#f2f6ff" font-size="22" font-weight="700">Scikit-learn · Model building</text>
  </g>
- <path d="M1037 126V251" stroke="#8aa5c7" stroke-opacity=".22"/>
- <g transform="translate(1070 132)">
-  <text fill="#72e7ff" font-size="11" font-weight="700" letter-spacing="2">05  TOOLS</text>
-  <text y="43" fill="#f2f6ff" font-size="18" font-weight="700">Git · GitHub</text>
-  <text y="72" fill="#b8c8dc" font-size="15">VS Code · Streamlit</text>
-  <text y="103" fill="#7f94af" font-size="12">Build · Share</text>
+ <g transform="translate(640 327)">
+  <text fill="#72e7ff" font-size="14" font-weight="700" letter-spacing="2">05 / DEVELOPER TOOLS</text>
+  <text y="40" fill="#f2f6ff" font-size="22" font-weight="700">Git · GitHub · VS Code · Streamlit</text>
  </g>
 </g>
-<path d="M42 270H1158" stroke="url(#fade)" stroke-width="1"/>
-<text x="42" y="290" fill="#7187a2" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">CONTINUOUSLY LEARNING · PRACTICALLY BUILDING</text>
+<path d="M54 390H1146" stroke="url(#neon)" stroke-width="1" opacity=".55"/>
 </svg>
