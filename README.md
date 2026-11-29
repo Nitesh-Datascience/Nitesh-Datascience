@@ -69,10 +69,10 @@ A three-month internship experience as part of my ongoing learning in data scien
   <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/profile/streak.svg?v=10" width="100%" alt="Current GitHub contribution streak and longest streak" />
 </p>
 
-## 📈 Contribution Activity
+## 📈 GitHub Contribution Graph
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/contribution-activity.svg?v=1" width="100%" alt="GitHub contribution activity graph" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/contribution-activity.svg?v=2" width="100%" alt="GitHub contribution graph showing daily contributions over the last year" />
 </p>
 
 <p align="center">
