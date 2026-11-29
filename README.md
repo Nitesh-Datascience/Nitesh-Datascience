@@ -44,12 +44,6 @@ I enjoy learning by building, solving real problems, and continuously improving 
   <a href="https://github.com/Nitesh-Datascience?tab=repositories">Explore all repositories →</a>
 </p>
 
-## 💼 Experience & Learning
-
-**Data Science & Analytics Intern — Zidio Development**  
-*20 July 2026 – 20 October 2026*
-
-A three-month internship experience as part of my ongoing learning in data science and analytics.
 
 ## 🏅 Certifications
 
@@ -69,22 +63,10 @@ A three-month internship experience as part of my ongoing learning in data scien
   <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/profile/streak.svg?v=10" width="100%" alt="Current GitHub contribution streak and longest streak" />
 </p>
 
-## 📈 GitHub Contribution Graph
+## 📈 3D GitHub Contribution Graph
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/contribution-activity.svg?v=2" width="100%" alt="GitHub contribution graph showing daily contributions over the last year" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/profile-3d-contrib/profile-gitblock.svg?v=1" width="100%" alt="3D GitHub contribution calendar" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/output/github-contribution-grid-snake-dark.svg?v=4" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/output/github-contribution-grid-snake.svg?v=4" />
-    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/output/github-contribution-grid-snake.svg?v=4" width="100%" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/profile-3d-contrib/profile-gitblock.svg?v=2" width="100%" alt="3D GitHub contribution calendar" />
 </p>
 
 ## 🌐 Explore My Work
