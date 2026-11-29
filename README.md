@@ -23,7 +23,7 @@
 
 ## 🏅 Certifications
 
-![CODLYTIC certifications and credentials](https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/certifications-grid.svg?v=10)
+![CODLYTIC certifications and credentials](https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/certifications-grid.svg?v=11)
 
 ## 📊 GitHub Signal
 
