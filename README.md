@@ -21,7 +21,7 @@
 ## 🧰 Technical Toolkit
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/technical-toolkit.svg?v=1" width="100%" alt="CODLYTIC Technical Toolkit: Python, Pandas, NumPy, SQL, MySQL, PostgreSQL, Power BI, Excel, Scikit-learn, Streamlit, Git, GitHub and VS Code" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/technical-toolkit.svg?v=2" width="100%" alt="CODLYTIC Technical Toolkit: programming, data analytics, business intelligence, machine learning and developer tools" />
 </p>
 ## 🚀 Featured Projects
 
