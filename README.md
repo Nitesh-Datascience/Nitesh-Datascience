@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/technical-toolkit.svg?v=11" width="100%" alt="CODLYTIC skills: programming, data analytics, business intelligence, machine learning and developer tools" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/technical-toolkit.svg?v=12" width="100%" alt="CODLYTIC skills: programming, data analytics, business intelligence, machine learning and developer tools" />
 </p>
 
 ## 🚀 Featured Projects
