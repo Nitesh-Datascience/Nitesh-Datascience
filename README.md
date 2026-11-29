@@ -10,17 +10,11 @@
 
 ![About Nitesh Kumar — CODLYTIC](https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/about-card.svg?v=3)
 
-I work with **Python, SQL, data analytics, business intelligence, and machine learning**, and build practical projects to keep improving my skills.
 
 ## 🧰 Technical Toolkit
 
-![CODLYTIC Technical Toolkit](https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/technical-toolkit.svg?v=17)
+![CODLYTIC Technical Toolkit](https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/technical-toolkit.svg?v=18)
 
-**Programming:** Python · SQL · MySQL · PostgreSQL  
-**Data Analytics:** Pandas · NumPy · Excel · Data Cleaning  
-**Business Intelligence:** Power BI · Dashboards · Reporting · Data Visualization  
-**AI & Machine Learning:** Scikit-learn · Machine Learning · Model Building · Model Evaluation  
-**Developer Tools:** Git · GitHub · VS Code · Streamlit
 
 ## 🚀 Featured Projects
 
