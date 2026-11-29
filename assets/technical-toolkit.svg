@@ -41,6 +41,7 @@
   <circle cx="860" cy="278" r="22" fill="#e7b63d"/><text x="860" y="285" fill="#20263a" font-size="14">BI</text><text x="900" y="284" fill="#f2f6ff" font-size="19" font-weight="600">Power BI</text>
   <circle cx="860" cy="350" r="22" fill="#2877bb"/><text x="860" y="356" fill="#fff" font-size="14">DB</text><text x="916" y="356" fill="#f2f6ff" font-size="18" font-weight="600">Dashboards</text>
   <circle cx="1055" cy="350" r="22" fill="#7859c7"/><text x="1055" y="356" fill="#fff" font-size="14">R</text><text x="1055" y="382" fill="#f2f6ff" font-size="17" font-weight="600">Reporting</text>
+  <text x="822" y="382" fill="#cbd6e8" font-size="15" font-weight="600">Data Visualization</text>
  </g>
  <!-- AI/ML -->
  <rect x="240" y="418" width="350" height="204" rx="20" fill="url(#panel)" stroke="#a99aff" stroke-opacity=".6"/>
