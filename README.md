@@ -17,13 +17,13 @@
 
 ## 🚀 Featured Projects
 
-![Featured CODLYTIC projects](https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/projects-grid.svg?v=13)
+![Featured CODLYTIC projects](https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/projects-grid.svg?v=14)
 
 [Explore all repositories →](https://github.com/Nitesh-Datascience?tab=repositories)
 
 ## 🏅 Certifications
 
-![CODLYTIC certifications and credentials](https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/certifications-grid.svg?v=9)
+![CODLYTIC certifications and credentials](https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/certifications-grid.svg?v=10)
 
 ## 📊 GitHub Signal
 
@@ -50,11 +50,13 @@
 
 ## 🤝 Let's Connect
 
-[![LinkedIn](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg)](https://www.linkedin.com/in/niteshkumar-codlytic)
-[![YouTube](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/youtube/youtube-original.svg)](https://youtube.com/@codlytic)
-[![Instagram](https://cdn.simpleicons.org/instagram/E4405F)](https://instagram.com/codlytic)
-[![X](https://cdn.simpleicons.org/x/FFFFFF)](https://x.com/HeyNiteshh)
-[![Email](https://cdn.simpleicons.org/gmail/EA4335)](mailto:ns0762005@gmail.com)
+<p align="center">
+  <a href="https://www.linkedin.com/in/niteshkumar-codlytic" title="LinkedIn"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="36" height="36" alt="LinkedIn"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://youtube.com/@codlytic" title="YouTube"><img src="https://cdn.simpleicons.org/youtube/FF0033" width="36" height="36" alt="YouTube"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://instagram.com/codlytic" title="Instagram"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="36" height="36" alt="Instagram"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/HeyNiteshh" title="X"><img src="https://cdn.simpleicons.org/x/FFFFFF" width="36" height="36" alt="X"/></a>&nbsp;&nbsp;&nbsp;
+  <a href="mailto:ns0762005@gmail.com" title="Email"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="36" height="36" alt="Email"/></a>
+</p>
 
 <p align="center"><strong>CONTINUOUS LEARNING · PRACTICAL PROJECTS · DATA-DRIVEN THINKING</strong></p>
 
