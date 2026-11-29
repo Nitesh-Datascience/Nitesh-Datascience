@@ -21,16 +21,8 @@
 ## 🧰 Technical Toolkit
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,postgres,git,github,vscode" alt="Python, MySQL, PostgreSQL, Git, GitHub and VS Code" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/technical-toolkit.svg?v=1" width="100%" alt="CODLYTIC Technical Toolkit: Python, Pandas, NumPy, SQL, MySQL, PostgreSQL, Power BI, Excel, Scikit-learn, Streamlit, Git, GitHub and VS Code" />
 </p>
-<p align="center">
-  <img src="https://img.shields.io/badge/EXCEL-ANALYSIS-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
-  <img src="https://img.shields.io/badge/POWER_BI-DASHBOARDS-E5B800?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/PANDAS-DATA_ANALYSIS-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/SCIKIT_LEARN-MACHINE_LEARNING-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/STREAMLIT-APPS-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-</p>
-
 ## 🚀 Featured Projects
 
 <p align="center">
