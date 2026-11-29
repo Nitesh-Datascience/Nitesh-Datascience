@@ -13,7 +13,7 @@
 
 ## 🧰 Technical Toolkit
 
-![CODLYTIC Technical Toolkit — Python, SQL, Analytics, BI and Machine Learning](https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/technical-toolkit.svg?v=19)
+![CODLYTIC Technical Toolkit — Python, SQL, Analytics, BI and Machine Learning](https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/technical-toolkit.svg?v=20)
 
 ## 🚀 Featured Projects
 
