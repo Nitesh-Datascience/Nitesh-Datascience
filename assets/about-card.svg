@@ -1,31 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">Nitesh Kumar — About CODLYTIC</title>
-<desc id="desc">A refined editorial profile panel with a dark transparent canvas, cyan-violet accent line, concise introduction, and compact skill labels.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">About Nitesh Kumar — CODLYTIC</title>
+<desc id="desc">Transparent CODLYTIC profile section matching the cyan and violet banner, with a bold introduction on the left and orbiting skill nodes on the right.</desc>
 <defs>
- <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#72e7ff"/><stop offset=".52" stop-color="#9e9bff"/><stop offset="1" stop-color="#d69bff"/></linearGradient>
- <radialGradient id="aura"><stop stop-color="#72e7ff" stop-opacity=".16"/><stop offset="1" stop-color="#72e7ff" stop-opacity="0"/></radialGradient>
- <filter id="blur"><feGaussianBlur stdDeviation="20"/></filter>
+ <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#72e7ff"/><stop offset=".55" stop-color="#a99aff"/><stop offset="1" stop-color="#d69bff"/></linearGradient>
+ <radialGradient id="blue"><stop stop-color="#53dfff" stop-opacity=".22"/><stop offset="1" stop-color="#53dfff" stop-opacity="0"/></radialGradient>
+ <radialGradient id="violet"><stop stop-color="#a58aff" stop-opacity=".18"/><stop offset="1" stop-color="#a58aff" stop-opacity="0"/></radialGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="13"/></filter>
 </defs>
-<circle cx="1060" cy="140" r="190" fill="url(#aura)" filter="url(#blur)"/>
-<path d="M42 34H1158" stroke="#9bb0c9" stroke-opacity=".22"/>
-<text x="44" y="62" fill="#7fdfff" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3">01 / ABOUT</text>
-<text x="44" y="112" fill="#f2f6ff" font-family="Arial,sans-serif" font-size="32" font-weight="800" letter-spacing=".5">I TURN DATA INTO CLARITY.</text>
-<text x="46" y="150" fill="#c5d2e3" font-family="Arial,sans-serif" font-size="17">I'm Nitesh Kumar — creator of CODLYTIC. I work with data, code and AI</text>
-<text x="46" y="178" fill="#c5d2e3" font-family="Arial,sans-serif" font-size="17">to uncover patterns, build useful dashboards and create practical solutions.</text>
-<path d="M46 207H1155" stroke="url(#accent)" stroke-width="1.5" opacity=".75"/>
-<text x="46" y="242" fill="#8ea4bd" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">CORE TOOLKIT</text>
-<g font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing=".8">
- <text x="190" y="243" fill="#83e8ff">PYTHON</text><circle cx="274" cy="238" r="2" fill="#a995ff"/>
- <text x="292" y="243" fill="#c0b2ff">SQL</text><circle cx="337" cy="238" r="2" fill="#a995ff"/>
- <text x="355" y="243" fill="#83e8ff">POWER BI</text><circle cx="450" cy="238" r="2" fill="#a995ff"/>
- <text x="468" y="243" fill="#c0b2ff">DATA ANALYTICS</text><circle cx="615" cy="238" r="2" fill="#a995ff"/>
- <text x="633" y="243" fill="#83e8ff">MACHINE LEARNING</text>
+<circle cx="945" cy="178" r="190" fill="url(#blue)" filter="url(#soft)"/>
+<circle cx="1085" cy="88" r="120" fill="url(#violet)" filter="url(#soft)"/>
+<path d="M54 48h54" stroke="#72e7ff" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+<circle cx="119" cy="48" r="2.5" fill="#b69aff"/>
+<text x="54" y="87" fill="#9eb1cb" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="4">ABOUT / THE PERSON BEHIND CODLYTIC</text>
+<text x="50" y="151" fill="#f2f6ff" font-family="Arial,sans-serif" font-size="43" font-weight="800" letter-spacing=".5">I BUILD WITH DATA.</text>
+<path d="M55 171H570" stroke="url(#neon)" stroke-width="2" opacity=".82"/>
+<text x="56" y="211" fill="#c0cce0" font-family="Arial,sans-serif" font-size="17">I'm Nitesh Kumar — a data enthusiast and creator of</text>
+<text x="56" y="240" fill="#c0cce0" font-family="Arial,sans-serif" font-size="17">CODLYTIC. I turn raw information into clear insights,</text>
+<text x="56" y="269" fill="#c0cce0" font-family="Arial,sans-serif" font-size="17">useful dashboards and practical data-driven projects.</text>
+<g font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1">
+ <rect x="56" y="296" width="91" height="29" rx="14" fill="#10283a" fill-opacity=".55" stroke="#72e7ff" stroke-opacity=".7"/><text x="101" y="315" text-anchor="middle" fill="#83e8ff">PYTHON</text>
+ <rect x="157" y="296" width="66" height="29" rx="14" fill="#171d3b" fill-opacity=".55" stroke="#a99aff" stroke-opacity=".7"/><text x="190" y="315" text-anchor="middle" fill="#c0b2ff">SQL</text>
+ <rect x="233" y="296" width="105" height="29" rx="14" fill="#10283a" fill-opacity=".55" stroke="#72e7ff" stroke-opacity=".7"/><text x="285" y="315" text-anchor="middle" fill="#83e8ff">POWER BI</text>
+ <rect x="348" y="296" width="172" height="29" rx="14" fill="#171d3b" fill-opacity=".55" stroke="#a99aff" stroke-opacity=".7"/><text x="434" y="315" text-anchor="middle" fill="#c0b2ff">MACHINE LEARNING</text>
 </g>
-<text x="46" y="281" fill="#7187a2" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">BUILD / EXPLORE / IMPROVE</text>
-<g fill="none" stroke-width="1.4">
- <circle cx="1080" cy="143" r="74" stroke="#78dcff" stroke-opacity=".22"/>
- <circle cx="1080" cy="143" r="101" stroke="#a995ff" stroke-opacity=".17"/>
- <circle cx="1080" cy="143" r="47" stroke="#78dcff" stroke-opacity=".14"/>
+<g fill="none" stroke-width="1.5">
+ <circle cx="930" cy="184" r="112" stroke="#78dcff" stroke-opacity=".24"/>
+ <circle cx="930" cy="184" r="151" stroke="#a995ff" stroke-opacity=".16"/>
+ <circle cx="930" cy="184" r="76" stroke="#78dcff" stroke-opacity=".14"/>
 </g>
-<circle cx="1006" cy="143" r="3" fill="#72e7ff"/><circle cx="1154" cy="143" r="2.5" fill="#b69aff"/><circle cx="1080" cy="42" r="2.5" fill="#72e7ff"/>
+<g fill="#a8eaff">
+ <circle cx="818" cy="184" r="3"/><circle cx="1042" cy="184" r="2.5"/><circle cx="930" cy="72" r="2.5"/><circle cx="930" cy="296" r="2"/>
+ <circle cx="823" cy="108" r="2"/><circle cx="1037" cy="260" r="2"/>
+</g>
+<circle cx="930" cy="184" r="49" fill="#0b1728" fill-opacity=".72" stroke="url(#neon)" stroke-width="1.6"/>
+<text x="930" y="179" text-anchor="middle" fill="#f2f6ff" font-family="Arial,sans-serif" font-size="17" font-weight="800" letter-spacing="2">DATA</text>
+<text x="930" y="201" text-anchor="middle" fill="#9eb1cb" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2">TO INSIGHT</text>
+<g font-family="Arial,sans-serif" font-weight="800" text-anchor="middle">
+ <circle cx="930" cy="32" r="25" fill="#10283a" stroke="#72e7ff" stroke-opacity=".8"/><text x="930" y="37" fill="#83e8ff" font-size="13">Py</text>
+ <circle cx="1081" cy="184" r="25" fill="#171d3b" stroke="#a99aff" stroke-opacity=".8"/><text x="1081" y="189" fill="#c0b2ff" font-size="13">SQL</text>
+ <circle cx="930" cy="336" r="22" fill="#10283a" stroke="#72e7ff" stroke-opacity=".8"/><text x="930" y="341" fill="#83e8ff" font-size="12">BI</text>
+ <circle cx="779" cy="184" r="25" fill="#171d3b" stroke="#a99aff" stroke-opacity=".8"/><text x="779" y="189" fill="#c0b2ff" font-size="13">ML</text>
+</g>
 </svg>
