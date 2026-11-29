@@ -1,60 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" role="img" aria-labelledby="title desc">
-<title id="title">Nitesh-Datascience — GitHub Signal</title>
-<desc id="desc">Public GitHub profile metrics and primary repository language counts. Uses the same dark navy, fine blue borders, gradient top edge, typography and card styling as the CODLYTIC certifications panel. Updated 29 Nov 2026.</desc>
-<defs>
- <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#885dff"/><stop offset=".5" stop-color="#35deff"/><stop offset="1" stop-color="#65efbc"/></linearGradient>
- <style>
- .mono{font-family:"DejaVu Sans Mono",Consolas,monospace}
- .head{font:700 21px "DejaVu Sans Mono",Consolas,monospace;fill:#78e7ff}
- .sub{font:12px "DejaVu Sans Mono",Consolas,monospace;fill:#a9b8d9}
- .metric{font:700 34px "DejaVu Sans",Arial,sans-serif;fill:#f0f5ff}
- .label{font:11px "DejaVu Sans Mono",Consolas,monospace;fill:#a9b8d9}
- .lang{font:13px "DejaVu Sans Mono",Consolas,monospace;fill:#cfdbf4}
- .count{font:14px "DejaVu Sans Mono",Consolas,monospace;fill:#edf3ff}
- </style>
-</defs>
-<rect width="1000" height="350" rx="16" fill="#071024"/>
-<rect x="1" y="1" width="998" height="348" rx="15" fill="none" stroke="#345185"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="316" viewBox="0 0 1000 316" role="img" aria-labelledby="title desc">
+<title id="title">Nitesh-Datascience — public GitHub statistics</title>
+<desc id="desc">50 public repositories, 148 received stars, 13 featured projects and 5 followers. Primary languages are counts of public repositories, not skill ratings. Updated 29 Nov 2026.</desc><defs><linearGradient id="edge"><stop stop-color="#885dff"/><stop offset=".5" stop-color="#35deff"/><stop offset="1" stop-color="#65efbc"/></linearGradient></defs>
+<rect width="1000" height="316" rx="16" fill="#071024"/>
+<rect x="1" y="1" width="998" height="314" rx="15" fill="none" stroke="#345185"/>
 <path d="M18 2H982" stroke="url(#edge)" stroke-width="3"/>
-<text x="26" y="40" class="head">CODLYTIC / GITHUB SIGNAL</text>
-<text x="27" y="64" class="sub">PUBLIC PROFILE METRICS · REPOSITORY LANGUAGE SNAPSHOT</text>
-<path d="M26 82H974" stroke="#283960"/>
-<path d="M490 98V318" stroke="#283960"/>
-<!-- Metric cards: consistent sizing and spacing -->
-<g>
- <rect x="26" y="99" width="210" height="94" rx="10" fill="#101b36" stroke="#263d6c"/>
- <path d="M38 100H96" stroke="#41d7ff" stroke-width="3"/>
- <text x="44" y="148" class="metric">50</text><text x="44" y="174" class="label">PUBLIC REPOSITORIES</text>
- <rect x="256" y="99" width="210" height="94" rx="10" fill="#101b36" stroke="#263d6c"/>
- <path d="M268 100H326" stroke="#a483ff" stroke-width="3"/>
- <text x="274" y="148" class="metric">148</text><text x="274" y="174" class="label">STARS RECEIVED</text>
- <rect x="26" y="205" width="210" height="94" rx="10" fill="#101b36" stroke="#263d6c"/>
- <path d="M38 206H96" stroke="#66e9bd" stroke-width="3"/>
- <text x="44" y="254" class="metric">13</text><text x="44" y="280" class="label">FEATURED PROJECTS</text>
- <rect x="256" y="205" width="210" height="94" rx="10" fill="#101b36" stroke="#263d6c"/>
- <path d="M268 206H326" stroke="#41d7ff" stroke-width="3"/>
- <text x="274" y="254" class="metric">5</text><text x="274" y="280" class="label">FOLLOWERS</text>
-</g>
-<!-- Repository language distribution -->
-<text x="517" y="111" class="lang">Python</text>
-<rect x="695" y="101" width="220" height="10" rx="5" fill="#1a2847"/><rect x="695" y="101" width="220" height="10" rx="5" fill="#41d7ff"/>
-<text x="961" y="111" text-anchor="end" class="count">17</text>
-<text x="517" y="146" class="lang">Jupyter Notebook</text>
-<rect x="695" y="136" width="220" height="10" rx="5" fill="#1a2847"/><rect x="695" y="136" width="155.29" height="10" rx="5" fill="#a483ff"/>
-<text x="961" y="146" text-anchor="end" class="count">12</text>
-<text x="517" y="181" class="lang">HTML</text>
-<rect x="695" y="171" width="220" height="10" rx="5" fill="#1a2847"/><rect x="695" y="171" width="116.47" height="10" rx="5" fill="#66e9bd"/>
-<text x="961" y="181" text-anchor="end" class="count">9</text>
-<text x="517" y="216" class="lang">JavaScript</text>
-<rect x="695" y="206" width="220" height="10" rx="5" fill="#1a2847"/><rect x="695" y="206" width="51.76" height="10" rx="5" fill="#ffcf68"/>
-<text x="961" y="216" text-anchor="end" class="count">4</text>
-<text x="517" y="251" class="lang">CSS</text>
-<rect x="695" y="241" width="220" height="10" rx="5" fill="#1a2847"/><rect x="695" y="241" width="12.94" height="10" rx="5" fill="#e982cf"/>
-<text x="961" y="251" text-anchor="end" class="count">1</text>
-<text x="517" y="286" class="lang">PLpgSQL</text>
-<rect x="695" y="276" width="220" height="10" rx="5" fill="#1a2847"/><rect x="695" y="276" width="12.94" height="10" rx="5" fill="#96acff"/>
-<text x="961" y="286" text-anchor="end" class="count">1</text>
-<text x="517" y="311" class="mono" font-size="11" fill="#899abf">Repository counts · Unspecified: 5</text>
-<text x="27" y="332" class="mono" font-size="10" fill="#8fa4c9">NITESH KUMAR · CODLYTIC</text>
-<text x="973" y="332" text-anchor="end" class="mono" font-size="10" fill="#8fa4c9">PUBLIC DATA · 29 NOV 2026</text>
-</svg>
+<g font-family="DejaVu Sans Mono, Consolas, monospace">
+<text x="26" y="38" fill="#78e7ff" font-size="17" font-weight="700">GITHUB / PUBLIC PROFILE</text>
+<path d="M490 22V286" stroke="#283960"/>
+<text x="517" y="38" fill="#78e7ff" font-size="17" font-weight="700">PRIMARY REPOSITORY LANGUAGES</text><rect x="27" y="61" width="210" height="91" rx="9" fill="#101b36" stroke="#263d6c"/>
+<text x="45" y="108" fill="#f0f5ff" font-size="34" font-weight="700">50</text>
+<text x="45" y="134" fill="#a9b8d9" font-size="11">PUBLIC REPOSITORIES</text><rect x="257" y="61" width="210" height="91" rx="9" fill="#101b36" stroke="#263d6c"/>
+<text x="275" y="108" fill="#f0f5ff" font-size="34" font-weight="700">148</text>
+<text x="275" y="134" fill="#a9b8d9" font-size="11">STARS RECEIVED</text><rect x="27" y="169" width="210" height="91" rx="9" fill="#101b36" stroke="#263d6c"/>
+<text x="45" y="216" fill="#f0f5ff" font-size="34" font-weight="700">13</text>
+<text x="45" y="242" fill="#a9b8d9" font-size="11">FEATURED PROJECTS</text><rect x="257" y="169" width="210" height="91" rx="9" fill="#101b36" stroke="#263d6c"/>
+<text x="275" y="216" fill="#f0f5ff" font-size="34" font-weight="700">5</text>
+<text x="275" y="242" fill="#a9b8d9" font-size="11">FOLLOWERS</text><text x="517" y="77" fill="#cfdbf4" font-size="13">Python</text>
+<rect x="695" y="67" width="220" height="10" rx="5" fill="#1a2847"/>
+<rect x="695" y="67" width="220.0" height="10" rx="5" fill="#41d7ff"/>
+<text x="961" y="77" text-anchor="end" fill="#edf3ff" font-size="14">17</text><text x="517" y="112" fill="#cfdbf4" font-size="13">Jupyter Notebook</text>
+<rect x="695" y="102" width="220" height="10" rx="5" fill="#1a2847"/>
+<rect x="695" y="102" width="155.29" height="10" rx="5" fill="#a483ff"/>
+<text x="961" y="112" text-anchor="end" fill="#edf3ff" font-size="14">12</text><text x="517" y="147" fill="#cfdbf4" font-size="13">HTML</text>
+<rect x="695" y="137" width="220" height="10" rx="5" fill="#1a2847"/>
+<rect x="695" y="137" width="116.47" height="10" rx="5" fill="#66e9bd"/>
+<text x="961" y="147" text-anchor="end" fill="#edf3ff" font-size="14">9</text><text x="517" y="182" fill="#cfdbf4" font-size="13">JavaScript</text>
+<rect x="695" y="172" width="220" height="10" rx="5" fill="#1a2847"/>
+<rect x="695" y="172" width="51.76" height="10" rx="5" fill="#ffcf68"/>
+<text x="961" y="182" text-anchor="end" fill="#edf3ff" font-size="14">4</text><text x="517" y="217" fill="#cfdbf4" font-size="13">CSS</text>
+<rect x="695" y="207" width="220" height="10" rx="5" fill="#1a2847"/>
+<rect x="695" y="207" width="12.94" height="10" rx="5" fill="#e982cf"/>
+<text x="961" y="217" text-anchor="end" fill="#edf3ff" font-size="14">1</text><text x="517" y="252" fill="#cfdbf4" font-size="13">PLpgSQL</text>
+<rect x="695" y="242" width="220" height="10" rx="5" fill="#1a2847"/>
+<rect x="695" y="242" width="12.94" height="10" rx="5" fill="#96acff"/>
+<text x="961" y="252" text-anchor="end" fill="#edf3ff" font-size="14">1</text><text x="517" y="278" fill="#899abf" font-size="11">Repository counts · Unspecified: 5</text>
+<text x="27" y="295" fill="#8fa4c9" font-size="11">Public data · Updated 29 Nov 2026</text></g></svg>
