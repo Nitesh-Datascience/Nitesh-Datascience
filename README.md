@@ -27,7 +27,7 @@
 
 ## 📊 GitHub Signal
 
-![GitHub Signal profile metrics](https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/neon-terminal/metrics.svg?v=1)
+![GitHub Signal profile metrics](https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/neon-terminal/metrics.svg?v=2)
 
 ## 🔥 Current Contribution Streak
 
