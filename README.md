@@ -63,6 +63,12 @@ I enjoy learning by building, solving real problems, and continuously improving 
   <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/profile/streak.svg?v=10" width="100%" alt="Current GitHub contribution streak and longest streak" />
 </p>
 
+## 📈 GitHub Contribution Trend
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/contribution-line-graph.svg?v=1" width="100%" alt="Daily GitHub contribution trend line graph" />
+</p>
+
 ## 📈 3D GitHub Contribution Graph
 
 <p align="center">
