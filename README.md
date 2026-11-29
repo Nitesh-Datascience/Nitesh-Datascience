@@ -66,7 +66,7 @@ I enjoy learning by building, solving real problems, and continuously improving 
 ## 📈 GitHub Contribution Trend
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/contribution-line-graph.svg?v=1" width="100%" alt="Daily GitHub contribution trend line graph" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/contribution-line-graph.svg?v=2" width="100%" alt="Daily GitHub contribution trend line graph" />
 </p>
 
 ## 📈 3D GitHub Contribution Graph
