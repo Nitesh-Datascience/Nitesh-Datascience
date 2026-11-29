@@ -15,13 +15,9 @@
 
 ## 👋 About Me
 
-I'm **Nitesh Kumar**, the creator of **CODLYTIC**, focused on turning raw data into clear insights and practical solutions.
-
-I work across **Data Analytics, Python, SQL, Power BI, and Machine Learning**—exploring datasets, finding meaningful patterns, building dashboards, and developing data-driven applications.
-
-I learn by building real projects, documenting what I discover, and improving each solution through hands-on practice.
-
-**Current focus:** Data Analysis · SQL · Python · Business Intelligence · Applied Machine Learning
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/about-card.svg?v=1" width="100%" alt="About Nitesh Kumar — CODLYTIC, Data Analytics, Python, SQL, Power BI and Machine Learning" />
+</p>
 
 ## 🧰 Technical Toolkit
 
