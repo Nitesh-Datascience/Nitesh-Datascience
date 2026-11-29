@@ -15,10 +15,42 @@
 
 ## 👋 About Me
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/about-card.svg?v=2" width="100%" alt="About Nitesh Kumar — CODLYTIC, Data Analytics, Python, SQL, Power BI and Machine Learning" />
-</p>
+<table>
+<tr>
+<td width="62%" valign="top">
 
+### Nitesh Kumar
+
+**CODLYTIC · Data Analytics & Applied AI**
+
+I enjoy taking messy data and turning it into something people can understand and use. I work on analysis, dashboards and practical applications—bringing together data, code and problem-solving.
+
+**What I build**
+- Data analysis that explains what is happening and why
+- Dashboards that make insights easier to act on
+- Python-based projects exploring machine learning and automation
+
+</td>
+<td width="38%" valign="top">
+
+### TECH STACK
+
+| AREA | TOOLS |
+|:--|:--|
+| **Analytics** | Python · SQL |
+| **BI** | Power BI · Excel |
+| **Machine Learning** | Scikit-learn |
+| **Workflow** | Git · GitHub |
+
+### CURRENT DIRECTION
+
+**Business Intelligence**  
+**Applied Machine Learning**  
+**Real-world projects**
+
+</td>
+</tr>
+</table>
 ## 🧰 Technical Toolkit
 
 <p align="center">
