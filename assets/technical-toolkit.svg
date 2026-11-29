@@ -1,18 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="t d">
-<title id="t">CODLYTIC Technical Toolkit</title>
-<desc id="d">A futuristic cyan and violet skills dashboard grouped into programming, analytics, business intelligence, machine learning and developer tools.</desc>
-<defs><linearGradient id="n" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#72e7ff"/><stop offset=".55" stop-color="#a99aff"/><stop offset="1" stop-color="#d69bff"/></linearGradient><radialGradient id="b"><stop stop-color="#53dfff" stop-opacity=".17"/><stop offset="1" stop-color="#53dfff" stop-opacity="0"/></radialGradient><filter id="s"><feGaussianBlur stdDeviation="14"/></filter></defs>
-<circle cx="1040" cy="120" r="180" fill="url(#b)" filter="url(#s)"/>
-<path d="M42 36h48" stroke="#72e7ff" stroke-width="2.5" stroke-linecap="round"/><circle cx="103" cy="36" r="2.5" fill="#b69aff"/>
-<text x="119" y="41" fill="#9eb1cb" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3">CODLYTIC / CAPABILITIES</text>
-<text x="42" y="91" fill="#f2f6ff" font-family="Arial,sans-serif" font-size="34" font-weight="800" letter-spacing="1">TECHNICAL TOOLKIT</text>
-<text x="44" y="119" fill="#91a8c3" font-family="Arial,sans-serif" font-size="14">Tools I use to explore data, build solutions and bring ideas to life</text>
-<path d="M42 143H1158" stroke="url(#n)" stroke-opacity=".65"/>
-<rect x="42" y="166" width="350" height="218" rx="13" fill="#0a1728" fill-opacity=".56" stroke="#72e7ff" stroke-opacity=".42"/><rect x="425" y="166" width="350" height="218" rx="13" fill="#0a1728" fill-opacity=".56" stroke="#a99aff" stroke-opacity=".42"/><rect x="808" y="166" width="350" height="218" rx="13" fill="#0a1728" fill-opacity=".56" stroke="#72e7ff" stroke-opacity=".42"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">CODLYTIC Technical Toolkit</title>
+<desc id="desc">A minimal, transparent technical skills panel in cyan, blue and violet, with five balanced skill groups.</desc>
+<defs>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#72e7ff"/><stop offset=".55" stop-color="#a99aff"/><stop offset="1" stop-color="#d69bff"/></linearGradient>
+ <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#72e7ff" stop-opacity=".65"/><stop offset="1" stop-color="#a99aff" stop-opacity=".18"/></linearGradient>
+</defs>
+<path d="M42 28h44" stroke="#72e7ff" stroke-width="2.5" stroke-linecap="round"/><circle cx="99" cy="28" r="2.5" fill="#b69aff"/>
+<text x="114" y="32" fill="#91a8c3" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3">CODLYTIC / SKILLS</text>
+<text x="42" y="79" fill="#f2f6ff" font-family="Arial,sans-serif" font-size="31" font-weight="800" letter-spacing=".5">TECHNICAL TOOLKIT</text>
+<text x="1158" y="76" text-anchor="end" fill="#91a8c3" font-family="Arial,sans-serif" font-size="13">DATA · CODE · INSIGHT</text>
+<path d="M42 101H1158" stroke="url(#accent)" stroke-opacity=".7" stroke-width="1.5"/>
 <g font-family="Arial,sans-serif">
-<text x="64" y="198" fill="#83e8ff" font-size="12" font-weight="700" letter-spacing="2">01 / PROGRAMMING &amp; DATA</text><text x="64" y="242" fill="#f2f6ff" font-size="20" font-weight="700">Python</text><text x="64" y="270" fill="#c0cce0" font-size="14">Pandas · NumPy</text><path d="M64 289H368" stroke="#72e7ff" stroke-opacity=".24"/><text x="64" y="323" fill="#f2f6ff" font-size="18" font-weight="700">SQL</text><text x="64" y="350" fill="#c0cce0" font-size="14">MySQL · PostgreSQL</text>
-<text x="447" y="198" fill="#c0b2ff" font-size="12" font-weight="700" letter-spacing="2">02 / ANALYTICS &amp; BI</text><text x="447" y="242" fill="#f2f6ff" font-size="20" font-weight="700">Power BI</text><text x="447" y="270" fill="#c0cce0" font-size="14">Dashboards · Reporting</text><path d="M447 289H751" stroke="#a99aff" stroke-opacity=".24"/><text x="447" y="323" fill="#f2f6ff" font-size="18" font-weight="700">Excel</text><text x="447" y="350" fill="#c0cce0" font-size="14">Analysis · Data preparation</text>
-<text x="830" y="198" fill="#83e8ff" font-size="12" font-weight="700" letter-spacing="2">03 / AI &amp; DEVELOPER TOOLS</text><text x="830" y="242" fill="#f2f6ff" font-size="20" font-weight="700">Machine Learning</text><text x="830" y="270" fill="#c0cce0" font-size="14">Scikit-learn</text><path d="M830 289H1134" stroke="#72e7ff" stroke-opacity=".24"/><text x="830" y="323" fill="#f2f6ff" font-size="18" font-weight="700">Build &amp; ship</text><text x="830" y="350" fill="#c0cce0" font-size="14">Streamlit · Git · GitHub · VS Code</text>
+ <g transform="translate(42 132)">
+  <text fill="#72e7ff" font-size="11" font-weight="700" letter-spacing="2">01  PROGRAMMING</text>
+  <text y="43" fill="#f2f6ff" font-size="19" font-weight="700">Python</text>
+  <text y="72" fill="#b8c8dc" font-size="15">SQL</text>
+  <text y="103" fill="#7f94af" font-size="12">MySQL · PostgreSQL</text>
+ </g>
+ <path d="M263 126V251" stroke="#8aa5c7" stroke-opacity=".22"/>
+ <g transform="translate(300 132)">
+  <text fill="#a99aff" font-size="11" font-weight="700" letter-spacing="2">02  DATA ANALYTICS</text>
+  <text y="43" fill="#f2f6ff" font-size="19" font-weight="700">Pandas · NumPy</text>
+  <text y="72" fill="#b8c8dc" font-size="15">Excel</text>
+  <text y="103" fill="#7f94af" font-size="12">Data cleaning · Analysis</text>
+ </g>
+ <path d="M521 126V251" stroke="#8aa5c7" stroke-opacity=".22"/>
+ <g transform="translate(558 132)">
+  <text fill="#72e7ff" font-size="11" font-weight="700" letter-spacing="2">03  BUSINESS INTELLIGENCE</text>
+  <text y="43" fill="#f2f6ff" font-size="19" font-weight="700">Power BI</text>
+  <text y="72" fill="#b8c8dc" font-size="15">Dashboards</text>
+  <text y="103" fill="#7f94af" font-size="12">Reporting · Visualization</text>
+ </g>
+ <path d="M779 126V251" stroke="#8aa5c7" stroke-opacity=".22"/>
+ <g transform="translate(816 132)">
+  <text fill="#a99aff" font-size="11" font-weight="700" letter-spacing="2">04  AI &amp; MACHINE LEARNING</text>
+  <text y="43" fill="#f2f6ff" font-size="19" font-weight="700">Scikit-learn</text>
+  <text y="72" fill="#b8c8dc" font-size="15">Machine Learning</text>
+  <text y="103" fill="#7f94af" font-size="12">Model building · Evaluation</text>
+ </g>
+ <path d="M1037 126V251" stroke="#8aa5c7" stroke-opacity=".22"/>
+ <g transform="translate(1070 132)">
+  <text fill="#72e7ff" font-size="11" font-weight="700" letter-spacing="2">05  TOOLS</text>
+  <text y="43" fill="#f2f6ff" font-size="18" font-weight="700">Git · GitHub</text>
+  <text y="72" fill="#b8c8dc" font-size="15">VS Code · Streamlit</text>
+  <text y="103" fill="#7f94af" font-size="12">Build · Share</text>
+ </g>
 </g>
-<path d="M42 407H1158" stroke="url(#n)" stroke-opacity=".38"/><text x="44" y="425" fill="#7187a2" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">LEARN / BUILD / ITERATE</text>
+<path d="M42 270H1158" stroke="url(#fade)" stroke-width="1"/>
+<text x="42" y="290" fill="#7187a2" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">CONTINUOUSLY LEARNING · PRACTICALLY BUILDING</text>
 </svg>
