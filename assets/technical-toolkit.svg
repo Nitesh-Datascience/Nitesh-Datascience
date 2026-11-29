@@ -1,57 +1,57 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
 <title id="title">CODLYTIC Technical Toolkit</title>
-<desc id="desc">Five skill groups with every skill name set in the same font size and consistent spacing.</desc>
+<desc id="desc">A balanced toolkit panel with five skill groups, consistent medium-sized text, and subtle cyan and violet accents.</desc>
 <defs>
  <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#72e7ff"/><stop offset=".55" stop-color="#a99aff"/><stop offset="1" stop-color="#d69bff"/></linearGradient>
- <radialGradient id="glow"><stop stop-color="#53dfff" stop-opacity=".16"/><stop offset="1" stop-color="#53dfff" stop-opacity="0"/></radialGradient>
+ <radialGradient id="glow"><stop stop-color="#53dfff" stop-opacity=".12"/><stop offset="1" stop-color="#53dfff" stop-opacity="0"/></radialGradient>
 </defs>
 <circle cx="1040" cy="270" r="300" fill="url(#glow)"/>
 <path d="M54 42h54" stroke="#72e7ff" stroke-width="3" stroke-linecap="round"/><circle cx="119" cy="42" r="3" fill="#b69aff"/>
-<text x="54" y="88" fill="#9eb1cb" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="4">CODLYTIC / SKILLS</text>
-<text x="50" y="148" fill="#f2f6ff" font-family="Arial,sans-serif" font-size="44" font-weight="800">TECHNICAL TOOLKIT</text>
-<text x="1150" y="145" text-anchor="end" fill="#9eb1cb" font-family="Arial,sans-serif" font-size="17" letter-spacing="1.5">DATA · CODE · INSIGHT</text>
-<path d="M54 174H1146" stroke="url(#neon)" stroke-width="2" opacity=".85"/>
+<text x="54" y="88" fill="#9eb1cb" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3.5">CODLYTIC / SKILLS</text>
+<text x="50" y="145" fill="#f2f6ff" font-family="Arial,sans-serif" font-size="38" font-weight="800" letter-spacing=".4">TECHNICAL TOOLKIT</text>
+<text x="1150" y="142" text-anchor="end" fill="#9eb1cb" font-family="Arial,sans-serif" font-size="16" letter-spacing="1.3">DATA · CODE · INSIGHT</text>
+<path d="M54 174H1146" stroke="url(#neon)" stroke-width="1.7" opacity=".75"/>
 <g font-family="Arial,sans-serif" text-anchor="middle">
  <g transform="translate(54 202)">
-  <rect width="350" height="170" rx="18" fill="#101a2a" fill-opacity=".62" stroke="#72e7ff" stroke-opacity=".55"/>
-  <text x="175" y="34" fill="#72e7ff" font-size="18" font-weight="700" letter-spacing="1.5">01 / PROGRAMMING</text>
-  <path d="M28 49H322" stroke="#8aa5c7" stroke-opacity=".25"/>
-  <g fill="#f2f6ff" font-size="25" font-weight="700">
-   <text x="175" y="82">Python</text><text x="175" y="110">SQL</text><text x="175" y="138">MySQL</text><text x="175" y="164">PostgreSQL</text>
+  <rect width="350" height="170" rx="16" fill="#101a2a" fill-opacity=".48" stroke="#72e7ff" stroke-opacity=".42"/>
+  <text x="175" y="34" fill="#72e7ff" font-size="16" font-weight="700" letter-spacing="1.3">01 / PROGRAMMING</text>
+  <path d="M28 49H322" stroke="#8aa5c7" stroke-opacity=".22"/>
+  <g fill="#f2f6ff" font-size="21" font-weight="600">
+   <text x="175" y="82">Python</text><text x="175" y="109">SQL</text><text x="175" y="136">MySQL</text><text x="175" y="163">PostgreSQL</text>
   </g>
  </g>
  <g transform="translate(425 202)">
-  <rect width="350" height="170" rx="18" fill="#101a2a" fill-opacity=".62" stroke="#a99aff" stroke-opacity=".6"/>
-  <text x="175" y="34" fill="#b9aaff" font-size="18" font-weight="700" letter-spacing="1.5">02 / DATA ANALYTICS</text>
-  <path d="M28 49H322" stroke="#8aa5c7" stroke-opacity=".25"/>
-  <g fill="#f2f6ff" font-size="25" font-weight="700">
-   <text x="175" y="82">Pandas</text><text x="175" y="110">NumPy</text><text x="175" y="138">Excel</text><text x="175" y="164">Data Cleaning</text>
+  <rect width="350" height="170" rx="16" fill="#101a2a" fill-opacity=".48" stroke="#a99aff" stroke-opacity=".46"/>
+  <text x="175" y="34" fill="#b9aaff" font-size="16" font-weight="700" letter-spacing="1.3">02 / DATA ANALYTICS</text>
+  <path d="M28 49H322" stroke="#8aa5c7" stroke-opacity=".22"/>
+  <g fill="#f2f6ff" font-size="21" font-weight="600">
+   <text x="175" y="82">Pandas</text><text x="175" y="109">NumPy</text><text x="175" y="136">Excel</text><text x="175" y="163">Data Cleaning</text>
   </g>
  </g>
  <g transform="translate(796 202)">
-  <rect width="350" height="170" rx="18" fill="#101a2a" fill-opacity=".62" stroke="#72e7ff" stroke-opacity=".55"/>
-  <text x="175" y="34" fill="#72e7ff" font-size="18" font-weight="700" letter-spacing="1.2">03 / BUSINESS INTELLIGENCE</text>
-  <path d="M28 49H322" stroke="#8aa5c7" stroke-opacity=".25"/>
-  <g fill="#f2f6ff" font-size="25" font-weight="700">
-   <text x="175" y="82">Power BI</text><text x="175" y="110">Dashboards</text><text x="175" y="138">Reporting</text><text x="175" y="164">Data Visualization</text>
+  <rect width="350" height="170" rx="16" fill="#101a2a" fill-opacity=".48" stroke="#72e7ff" stroke-opacity=".42"/>
+  <text x="175" y="34" fill="#72e7ff" font-size="15" font-weight="700" letter-spacing="1">03 / BUSINESS INTELLIGENCE</text>
+  <path d="M28 49H322" stroke="#8aa5c7" stroke-opacity=".22"/>
+  <g fill="#f2f6ff" font-size="21" font-weight="600">
+   <text x="175" y="82">Power BI</text><text x="175" y="109">Dashboards</text><text x="175" y="136">Reporting</text><text x="175" y="163">Data Visualization</text>
   </g>
  </g>
  <g transform="translate(240 392)">
-  <rect width="350" height="170" rx="18" fill="#101a2a" fill-opacity=".62" stroke="#a99aff" stroke-opacity=".6"/>
-  <text x="175" y="34" fill="#b9aaff" font-size="18" font-weight="700" letter-spacing="1.1">04 / AI &amp; MACHINE LEARNING</text>
-  <path d="M28 49H322" stroke="#8aa5c7" stroke-opacity=".25"/>
-  <g fill="#f2f6ff" font-size="25" font-weight="700">
-   <text x="175" y="82">Scikit-learn</text><text x="175" y="110">Machine Learning</text><text x="175" y="138">Model Building</text><text x="175" y="164">Model Evaluation</text>
+  <rect width="350" height="170" rx="16" fill="#101a2a" fill-opacity=".48" stroke="#a99aff" stroke-opacity=".46"/>
+  <text x="175" y="34" fill="#b9aaff" font-size="15" font-weight="700" letter-spacing=".8">04 / AI &amp; MACHINE LEARNING</text>
+  <path d="M28 49H322" stroke="#8aa5c7" stroke-opacity=".22"/>
+  <g fill="#f2f6ff" font-size="21" font-weight="600">
+   <text x="175" y="82">Scikit-learn</text><text x="175" y="109">Machine Learning</text><text x="175" y="136">Model Building</text><text x="175" y="163">Model Evaluation</text>
   </g>
  </g>
  <g transform="translate(610 392)">
-  <rect width="350" height="170" rx="18" fill="#101a2a" fill-opacity=".62" stroke="#72e7ff" stroke-opacity=".55"/>
-  <text x="175" y="34" fill="#72e7ff" font-size="18" font-weight="700" letter-spacing="1.5">05 / DEVELOPER TOOLS</text>
-  <path d="M28 49H322" stroke="#8aa5c7" stroke-opacity=".25"/>
-  <g fill="#f2f6ff" font-size="25" font-weight="700">
-   <text x="175" y="82">Git</text><text x="175" y="110">GitHub</text><text x="175" y="138">VS Code</text><text x="175" y="164">Streamlit</text>
+  <rect width="350" height="170" rx="16" fill="#101a2a" fill-opacity=".48" stroke="#72e7ff" stroke-opacity=".42"/>
+  <text x="175" y="34" fill="#72e7ff" font-size="16" font-weight="700" letter-spacing="1.2">05 / DEVELOPER TOOLS</text>
+  <path d="M28 49H322" stroke="#8aa5c7" stroke-opacity=".22"/>
+  <g fill="#f2f6ff" font-size="21" font-weight="600">
+   <text x="175" y="82">Git</text><text x="175" y="109">GitHub</text><text x="175" y="136">VS Code</text><text x="175" y="163">Streamlit</text>
   </g>
  </g>
 </g>
-<path d="M54 594H1146" stroke="url(#neon)" stroke-width="1.5" opacity=".65"/>
+<path d="M54 594H1146" stroke="url(#neon)" stroke-width="1.4" opacity=".6"/>
 </svg>
