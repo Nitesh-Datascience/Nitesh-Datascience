@@ -1,120 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="770" viewBox="0 0 1200 770" role="img" aria-labelledby="title desc">
-<title id="title">CODLYTIC — Featured Projects by Nitesh Kumar</title><desc id="desc">Nine featured analytics, AI and developer projects in a colorful neon card grid with live demo and source code links.</desc>
-<defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071326"/><stop offset=".55" stop-color="#11152e"/><stop offset="1" stop-color="#211238"/></linearGradient>
- <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#27e5ff"/><stop offset=".5" stop-color="#9275ff"/><stop offset="1" stop-color="#ff70c8"/></linearGradient>
- <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a9c7ff" stroke-opacity=".065"/></pattern>
- <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#000" flood-opacity=".32"/></filter>
- <style>
- .heading{font:800 31px Arial,sans-serif;letter-spacing:1px;fill:#f4f7ff}
- .sub{font:14px Arial,sans-serif;fill:#c2cee2}
- .eyebrow{font:700 11px Arial,sans-serif;letter-spacing:1.8px;fill:#73eaff}
- .num{font:700 11px Arial,sans-serif;fill:#e7efff}
- .name{font:700 18px Arial,sans-serif;fill:#f5f7ff}
- .detail{font:13px Arial,sans-serif;fill:#c2cee2}
- .cta{font:700 11px Arial,sans-serif;letter-spacing:.5px}
- </style>
-</defs>
-<rect width="1200" height="770" rx="26" fill="url(#bg)"/><rect width="1200" height="770" rx="26" fill="url(#grid)"/>
-<circle cx="1080" cy="110" r="230" fill="#6c55ff" opacity=".10"/><circle cx="90" cy="680" r="220" fill="#13c9e8" opacity=".08"/>
-<rect x="12" y="12" width="1176" height="746" rx="20" fill="none" stroke="url(#edge)" stroke-opacity=".7" stroke-width="2"/>
-<text x="42" y="48" class="eyebrow">CODLYTIC  /  BUILD · ANALYZE · INNOVATE</text>
-<text x="40" y="94" class="heading">FEATURED PROJECTS</text>
-<text x="42" y="122" class="sub">Real-world analytics, AI solutions and developer experiences — explore the work</text>
-<g font-family="Arial,sans-serif" font-size="11" font-weight="700" text-anchor="middle">
- <rect x="42" y="139" width="145" height="27" rx="13" fill="#12384b" stroke="#2b9db6"/><text x="114" y="157" fill="#9ceeff">09 PROJECTS</text>
- <rect x="198" y="139" width="174" height="27" rx="13" fill="#29234f" stroke="#7768c6"/><text x="285" y="157" fill="#d0c5ff">LIVE DEMOS</text>
- <rect x="383" y="139" width="178" height="27" rx="13" fill="#173e3a" stroke="#3a9d86"/><text x="472" y="157" fill="#a8f3dc">OPEN SOURCE</text>
-</g>
-<g transform="translate(36 180)" filter="url(#shadow)">
- <rect width="360" height="174" rx="17" fill="#123d56" fill-opacity=".96" stroke="#36c8e7" stroke-opacity=".85" stroke-width="1.4"/>
- <path d="M18 2H342" stroke="#39e5ff" stroke-width="3" stroke-linecap="round"/>
- <circle cx="322" cy="27" r="16" fill="#071326" fill-opacity=".55" stroke="#36c8e7"/><text x="322" y="31" class="num" text-anchor="middle">01</text>
- <text x="22" y="35" class="eyebrow" fill="#39e5ff">FEATURED PROJECT 01</text>
- <text x="22" y="72" class="name">CARE TRANSITION ANALYTICS</text>
- <text x="22" y="99" class="detail">Healthcare operations · Care pathways</text>
- <path d="M22 114H338" stroke="#d7e6ff" stroke-opacity=".18"/>
- <a href="https://care-transition-efficiency-analytics-knfy8ljtaxyn8ti74zy5ng.streamlit.app/"><rect x="22" y="128" width="135" height="31" rx="8" fill="#071c2d" stroke="#36c8e7"/><text x="34" y="148" class="cta" fill="#c9f7ff">LIVE DEMO ↗</text></a>
- <a href="https://github.com/Nitesh-Datascience/care-transition-efficiency-analytics"><rect x="169" y="128" width="160" height="31" rx="8" fill="#17152f" stroke="#9a83ff"/><text x="181" y="148" class="cta" fill="#e2d8ff">SOURCE CODE ↗</text></a>
- </g><g transform="translate(420 180)" filter="url(#shadow)">
- <rect width="360" height="174" rx="17" fill="#38245e" fill-opacity=".96" stroke="#9a83ff" stroke-opacity=".85" stroke-width="1.4"/>
- <path d="M18 2H342" stroke="#a78bfa" stroke-width="3" stroke-linecap="round"/>
- <circle cx="322" cy="27" r="16" fill="#071326" fill-opacity=".55" stroke="#9a83ff"/><text x="322" y="31" class="num" text-anchor="middle">02</text>
- <text x="22" y="35" class="eyebrow" fill="#a78bfa">FEATURED PROJECT 02</text>
- <text x="22" y="72" class="name">CUSTOMER CHURN PREDICTION</text>
- <text x="22" y="99" class="detail">Predictive analytics · Customer retention</text>
- <path d="M22 114H338" stroke="#d7e6ff" stroke-opacity=".18"/>
- <a href="https://customerchurnprediction-fkpbjib3muyvrhmgchkurb.streamlit.app/"><rect x="22" y="128" width="135" height="31" rx="8" fill="#071c2d" stroke="#9a83ff"/><text x="34" y="148" class="cta" fill="#c9f7ff">LIVE DEMO ↗</text></a>
- <a href="https://github.com/Nitesh-Datascience/Customer_churn_Prediction"><rect x="169" y="128" width="160" height="31" rx="8" fill="#17152f" stroke="#9a83ff"/><text x="181" y="148" class="cta" fill="#e2d8ff">SOURCE CODE ↗</text></a>
- </g><g transform="translate(804 180)" filter="url(#shadow)">
- <rect width="360" height="174" rx="17" fill="#55264d" fill-opacity=".96" stroke="#ef82d0" stroke-opacity=".85" stroke-width="1.4"/>
- <path d="M18 2H342" stroke="#ff7ccc" stroke-width="3" stroke-linecap="round"/>
- <circle cx="322" cy="27" r="16" fill="#071326" fill-opacity=".55" stroke="#ef82d0"/><text x="322" y="31" class="num" text-anchor="middle">03</text>
- <text x="22" y="35" class="eyebrow" fill="#ff7ccc">FEATURED PROJECT 03</text>
- <text x="22" y="72" class="name">EDUPRO LEARNER INTELLIGENCE</text>
- <text x="22" y="99" class="detail">Learner analytics · Model comparison</text>
- <path d="M22 114H338" stroke="#d7e6ff" stroke-opacity=".18"/>
- <a href="https://eduproproject-jkoe6q6tctk5xafa6ggogf.streamlit.app/"><rect x="22" y="128" width="135" height="31" rx="8" fill="#071c2d" stroke="#ef82d0"/><text x="34" y="148" class="cta" fill="#c9f7ff">LIVE DEMO ↗</text></a>
- <a href="https://github.com/Nitesh-Datascience/EduPro_Project"><rect x="169" y="128" width="160" height="31" rx="8" fill="#17152f" stroke="#9a83ff"/><text x="181" y="148" class="cta" fill="#e2d8ff">SOURCE CODE ↗</text></a>
- </g><g transform="translate(36 370)" filter="url(#shadow)">
- <rect width="360" height="174" rx="17" fill="#59421f" fill-opacity=".96" stroke="#e9bd68" stroke-opacity=".85" stroke-width="1.4"/>
- <path d="M18 2H342" stroke="#f4ca75" stroke-width="3" stroke-linecap="round"/>
- <circle cx="322" cy="27" r="16" fill="#071326" fill-opacity=".55" stroke="#e9bd68"/><text x="322" y="31" class="num" text-anchor="middle">04</text>
- <text x="22" y="35" class="eyebrow" fill="#f4ca75">FEATURED PROJECT 04</text>
- <text x="22" y="72" class="name">FINANCIAL FRAUD DETECTION</text>
- <text x="22" y="99" class="detail">Anomaly detection · Risk intelligence</text>
- <path d="M22 114H338" stroke="#d7e6ff" stroke-opacity=".18"/>
- <a href="https://financialfrauddetection-6geni2xkrt3dc8ry2infsf.streamlit.app/"><rect x="22" y="128" width="135" height="31" rx="8" fill="#071c2d" stroke="#e9bd68"/><text x="34" y="148" class="cta" fill="#c9f7ff">LIVE DEMO ↗</text></a>
- <a href="https://github.com/Nitesh-Datascience/Financial_Fraud_Detection"><rect x="169" y="128" width="160" height="31" rx="8" fill="#17152f" stroke="#9a83ff"/><text x="181" y="148" class="cta" fill="#e2d8ff">SOURCE CODE ↗</text></a>
- </g><g transform="translate(420 370)" filter="url(#shadow)">
- <rect width="360" height="174" rx="17" fill="#12463f" fill-opacity=".96" stroke="#58d5ad" stroke-opacity=".85" stroke-width="1.4"/>
- <path d="M18 2H342" stroke="#60e4bb" stroke-width="3" stroke-linecap="round"/>
- <circle cx="322" cy="27" r="16" fill="#071326" fill-opacity=".55" stroke="#58d5ad"/><text x="322" y="31" class="num" text-anchor="middle">05</text>
- <text x="22" y="35" class="eyebrow" fill="#60e4bb">FEATURED PROJECT 05</text>
- <text x="22" y="72" class="name">FORESIGHT · NORTHBAY LIVING</text>
- <text x="22" y="99" class="detail">Business intelligence · Property insights</text>
- <path d="M22 114H338" stroke="#d7e6ff" stroke-opacity=".18"/>
- <a href="https://foresightnorthbay-ufqepslzgzysttnkue79rx.streamlit.app/"><rect x="22" y="128" width="135" height="31" rx="8" fill="#071c2d" stroke="#58d5ad"/><text x="34" y="148" class="cta" fill="#c9f7ff">LIVE DEMO ↗</text></a>
- <a href="https://github.com/Nitesh-Datascience/foresight_northbay"><rect x="169" y="128" width="160" height="31" rx="8" fill="#17152f" stroke="#9a83ff"/><text x="181" y="148" class="cta" fill="#e2d8ff">SOURCE CODE ↗</text></a>
- </g><g transform="translate(804 370)" filter="url(#shadow)">
- <rect width="360" height="174" rx="17" fill="#123d56" fill-opacity=".96" stroke="#36c8e7" stroke-opacity=".85" stroke-width="1.4"/>
- <path d="M18 2H342" stroke="#39e5ff" stroke-width="3" stroke-linecap="round"/>
- <circle cx="322" cy="27" r="16" fill="#071326" fill-opacity=".55" stroke="#36c8e7"/><text x="322" y="31" class="num" text-anchor="middle">06</text>
- <text x="22" y="35" class="eyebrow" fill="#39e5ff">FEATURED PROJECT 06</text>
- <text x="22" y="72" class="name">NASSAU CANDY PROFITABILITY</text>
- <text x="22" y="99" class="detail">Sales analytics · Profit optimization</text>
- <path d="M22 114H338" stroke="#d7e6ff" stroke-opacity=".18"/>
- <a href="https://87v6ndywgm2xvutswekgjm.streamlit.app/"><rect x="22" y="128" width="135" height="31" rx="8" fill="#071c2d" stroke="#36c8e7"/><text x="34" y="148" class="cta" fill="#c9f7ff">LIVE DEMO ↗</text></a>
- <a href="https://github.com/Nitesh-Datascience/Nassau_Candy_Profitability_Project"><rect x="169" y="128" width="160" height="31" rx="8" fill="#17152f" stroke="#9a83ff"/><text x="181" y="148" class="cta" fill="#e2d8ff">SOURCE CODE ↗</text></a>
- </g><g transform="translate(36 560)" filter="url(#shadow)">
- <rect width="360" height="174" rx="17" fill="#38245e" fill-opacity=".96" stroke="#9a83ff" stroke-opacity=".85" stroke-width="1.4"/>
- <path d="M18 2H342" stroke="#a78bfa" stroke-width="3" stroke-linecap="round"/>
- <circle cx="322" cy="27" r="16" fill="#071326" fill-opacity=".55" stroke="#9a83ff"/><text x="322" y="31" class="num" text-anchor="middle">07</text>
- <text x="22" y="35" class="eyebrow" fill="#a78bfa">FEATURED PROJECT 07</text>
- <text x="22" y="72" class="name">RESTAURANT GROWTH ANALYTICS</text>
- <text x="22" y="99" class="detail">Restaurant performance · Growth insights</text>
- <path d="M22 114H338" stroke="#d7e6ff" stroke-opacity=".18"/>
- <a href="https://restaurantgrowthproject-jealfjvy6prolwkmv47cen.streamlit.app/"><rect x="22" y="128" width="135" height="31" rx="8" fill="#071c2d" stroke="#9a83ff"/><text x="34" y="148" class="cta" fill="#c9f7ff">LIVE DEMO ↗</text></a>
- <a href="https://github.com/Nitesh-Datascience/restaurant_growth_project"><rect x="169" y="128" width="160" height="31" rx="8" fill="#17152f" stroke="#9a83ff"/><text x="181" y="148" class="cta" fill="#e2d8ff">SOURCE CODE ↗</text></a>
- </g><g transform="translate(420 560)" filter="url(#shadow)">
- <rect width="360" height="174" rx="17" fill="#55264d" fill-opacity=".96" stroke="#ef82d0" stroke-opacity=".85" stroke-width="1.4"/>
- <path d="M18 2H342" stroke="#ff7ccc" stroke-width="3" stroke-linecap="round"/>
- <circle cx="322" cy="27" r="16" fill="#071326" fill-opacity=".55" stroke="#ef82d0"/><text x="322" y="31" class="num" text-anchor="middle">08</text>
- <text x="22" y="35" class="eyebrow" fill="#ff7ccc">FEATURED PROJECT 08</text>
- <text x="22" y="72" class="name">PRIVYSCAN AI</text>
- <text x="22" y="99" class="detail">AI-powered privacy scanning</text>
- <path d="M22 114H338" stroke="#d7e6ff" stroke-opacity=".18"/>
- <a href="https://privyscan-ai-starter-afe9ltswbslgt9vkczfvxx.streamlit.app/"><rect x="22" y="128" width="135" height="31" rx="8" fill="#071c2d" stroke="#ef82d0"/><text x="34" y="148" class="cta" fill="#c9f7ff">LIVE DEMO ↗</text></a>
- <a href="https://github.com/Nitesh-Datascience/PrivyScan-AI-Starter"><rect x="169" y="128" width="160" height="31" rx="8" fill="#17152f" stroke="#9a83ff"/><text x="181" y="148" class="cta" fill="#e2d8ff">SOURCE CODE ↗</text></a>
- </g><g transform="translate(804 560)" filter="url(#shadow)">
- <rect width="360" height="174" rx="17" fill="#59421f" fill-opacity=".96" stroke="#e9bd68" stroke-opacity=".85" stroke-width="1.4"/>
- <path d="M18 2H342" stroke="#f4ca75" stroke-width="3" stroke-linecap="round"/>
- <circle cx="322" cy="27" r="16" fill="#071326" fill-opacity=".55" stroke="#e9bd68"/><text x="322" y="31" class="num" text-anchor="middle">09</text>
- <text x="22" y="35" class="eyebrow" fill="#f4ca75">FEATURED PROJECT 09</text>
- <text x="22" y="72" class="name">NITESH TREE PORTFOLIO</text>
- <text x="22" y="99" class="detail">Personal brand · Interactive portfolio</text>
- <path d="M22 114H338" stroke="#d7e6ff" stroke-opacity=".18"/>
- <a href="https://nitesh-datascience.github.io/Nitesh-Tree-Portfolio/"><rect x="22" y="128" width="135" height="31" rx="8" fill="#071c2d" stroke="#e9bd68"/><text x="34" y="148" class="cta" fill="#c9f7ff">LIVE DEMO ↗</text></a>
- <a href="https://github.com/Nitesh-Datascience/Nitesh-Tree-Portfolio"><rect x="169" y="128" width="160" height="31" rx="8" fill="#17152f" stroke="#9a83ff"/><text x="181" y="148" class="cta" fill="#e2d8ff">SOURCE CODE ↗</text></a>
- </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="790" viewBox="0 0 1200 790" role="img" aria-labelledby="title desc">
+<title id="title">CODLYTIC — PROJECT SHOWCASE</title><desc id="desc">Nine CODLYTIC project cards with matching live demo and source links.</desc>
+<defs><linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#72e7ff"/><stop offset=".55" stop-color="#a99aff"/><stop offset="1" stop-color="#d69bff"/></linearGradient><radialGradient id="haze"><stop stop-color="#72e7ff" stop-opacity=".10"/><stop offset="1" stop-color="#72e7ff" stop-opacity="0"/></radialGradient><style>
+.heading{font:800 36px Arial,sans-serif;letter-spacing:1px;fill:#f2f6ff}.eyebrow{font:700 11px Arial,sans-serif;letter-spacing:1.7px;fill:#83e8ff}.sub{font:14px Arial,sans-serif;fill:#aebed5}.name{font:700 18px Arial,sans-serif;fill:#f2f6ff}.detail{font:13px Arial,sans-serif;fill:#bdcbe0}.num{font:700 10px Arial,sans-serif;fill:#e7efff}.meta{font:700 10px Arial,sans-serif;letter-spacing:1px;fill:#91a6c8}.id{font:11px monospace;fill:#c6d7f0}.link{font:700 11px Arial,sans-serif;letter-spacing:.5px;fill:#83e8ff}.link2{font:700 11px Arial,sans-serif;letter-spacing:.5px;fill:#c0b2ff}
+</style></defs>
+<circle cx="1080" cy="250" r="260" fill="url(#haze)"/><circle cx="100" cy="700" r="240" fill="url(#haze)"/>
+<path d="M44 42h52" stroke="#72e7ff" stroke-width="2.5" stroke-linecap="round"/><circle cx="108" cy="42" r="2.5" fill="#b69aff"/>
+<text x="44" y="76" class="eyebrow">CODLYTIC / BUILD · ANALYZE · INNOVATE</text>
+<text x="42" y="124" class="heading">PROJECT SHOWCASE</text><text x="44" y="148" class="sub">Selected data, AI and developer projects — clean cards, direct links</text>
+<path d="M42 158H1158" stroke="url(#edge)" stroke-opacity=".6"/>
+<g transform="translate(42 164)"><rect width="356" height="180" rx="17" fill="#14243a" fill-opacity=".12" stroke="#72e7ff" stroke-opacity=".72" stroke-width="1.35"/><path d="M18 1.5H118" stroke="#72e7ff" stroke-width="3" stroke-linecap="round"/><circle cx="326" cy="25" r="14" fill="#14243a" fill-opacity=".22" stroke="#72e7ff" stroke-opacity=".7"/><text x="326" y="29" class="num" text-anchor="middle">01</text><text x="22" y="40" class="eyebrow">PROJECT / 01</text><text x="22" y="79" class="name" font-size="15">CARE TRANSITION ANALYTICS</text><text x="22" y="105" class="detail">Healthcare operations · Care pathways</text><path d="M22 121H334" stroke="#b9c8e4" stroke-opacity=".24"/><a href="https://care-transition-efficiency-analytics-knfy8ljtaxyn8ti74zy5ng.streamlit.app/"><text x="22" y="151" class="link">↗ LIVE DEMO</text></a><a href="https://github.com/Nitesh-Datascience/care-transition-efficiency-analytics"><text x="180" y="151" class="link2">↗ SOURCE CODE</text></a></g>
+<g transform="translate(420 164)"><rect width="356" height="180" rx="17" fill="#14243a" fill-opacity=".12" stroke="#a99aff" stroke-opacity=".72" stroke-width="1.35"/><path d="M18 1.5H118" stroke="#a99aff" stroke-width="3" stroke-linecap="round"/><circle cx="326" cy="25" r="14" fill="#14243a" fill-opacity=".22" stroke="#a99aff" stroke-opacity=".7"/><text x="326" y="29" class="num" text-anchor="middle">02</text><text x="22" y="40" class="eyebrow">PROJECT / 02</text><text x="22" y="79" class="name" font-size="15">CUSTOMER CHURN PREDICTION</text><text x="22" y="105" class="detail">Predictive analytics · Retention</text><path d="M22 121H334" stroke="#b9c8e4" stroke-opacity=".24"/><a href="https://customerchurnprediction-fkpbjib3muyvrhmgchkurb.streamlit.app/"><text x="22" y="151" class="link">↗ LIVE DEMO</text></a><a href="https://github.com/Nitesh-Datascience/Customer_churn_Prediction"><text x="180" y="151" class="link2">↗ SOURCE CODE</text></a></g>
+<g transform="translate(798 164)"><rect width="356" height="180" rx="17" fill="#14243a" fill-opacity=".12" stroke="#d69bff" stroke-opacity=".72" stroke-width="1.35"/><path d="M18 1.5H118" stroke="#d69bff" stroke-width="3" stroke-linecap="round"/><circle cx="326" cy="25" r="14" fill="#14243a" fill-opacity=".22" stroke="#d69bff" stroke-opacity=".7"/><text x="326" y="29" class="num" text-anchor="middle">03</text><text x="22" y="40" class="eyebrow">PROJECT / 03</text><text x="22" y="79" class="name" font-size="15">EDUPRO LEARNER INTELLIGENCE</text><text x="22" y="105" class="detail">Learner analytics · Model comparison</text><path d="M22 121H334" stroke="#b9c8e4" stroke-opacity=".24"/><a href="https://eduproproject-jkoe6q6tctk5xafa6ggogf.streamlit.app/"><text x="22" y="151" class="link">↗ LIVE DEMO</text></a><a href="https://github.com/Nitesh-Datascience/EduPro_Project"><text x="180" y="151" class="link2">↗ SOURCE CODE</text></a></g>
+<g transform="translate(42 362)"><rect width="356" height="180" rx="17" fill="#14243a" fill-opacity=".12" stroke="#72e7ff" stroke-opacity=".72" stroke-width="1.35"/><path d="M18 1.5H118" stroke="#72e7ff" stroke-width="3" stroke-linecap="round"/><circle cx="326" cy="25" r="14" fill="#14243a" fill-opacity=".22" stroke="#72e7ff" stroke-opacity=".7"/><text x="326" y="29" class="num" text-anchor="middle">04</text><text x="22" y="40" class="eyebrow">PROJECT / 04</text><text x="22" y="79" class="name" font-size="15">FINANCIAL FRAUD DETECTION</text><text x="22" y="105" class="detail">Anomaly detection · Risk intelligence</text><path d="M22 121H334" stroke="#b9c8e4" stroke-opacity=".24"/><a href="https://financialfrauddetection-6geni2xkrt3dc8ry2infsf.streamlit.app/"><text x="22" y="151" class="link">↗ LIVE DEMO</text></a><a href="https://github.com/Nitesh-Datascience/Financial_Fraud_Detection"><text x="180" y="151" class="link2">↗ SOURCE CODE</text></a></g>
+<g transform="translate(420 362)"><rect width="356" height="180" rx="17" fill="#14243a" fill-opacity=".12" stroke="#a99aff" stroke-opacity=".72" stroke-width="1.35"/><path d="M18 1.5H118" stroke="#a99aff" stroke-width="3" stroke-linecap="round"/><circle cx="326" cy="25" r="14" fill="#14243a" fill-opacity=".22" stroke="#a99aff" stroke-opacity=".7"/><text x="326" y="29" class="num" text-anchor="middle">05</text><text x="22" y="40" class="eyebrow">PROJECT / 05</text><text x="22" y="79" class="name" font-size="15">FORESIGHT · NORTHBAY LIVING</text><text x="22" y="105" class="detail">Business intelligence · Property insights</text><path d="M22 121H334" stroke="#b9c8e4" stroke-opacity=".24"/><a href="https://foresightnorthbay-ufqepslzgzysttnkue79rx.streamlit.app/"><text x="22" y="151" class="link">↗ LIVE DEMO</text></a><a href="https://github.com/Nitesh-Datascience/foresight_northbay"><text x="180" y="151" class="link2">↗ SOURCE CODE</text></a></g>
+<g transform="translate(798 362)"><rect width="356" height="180" rx="17" fill="#14243a" fill-opacity=".12" stroke="#d69bff" stroke-opacity=".72" stroke-width="1.35"/><path d="M18 1.5H118" stroke="#d69bff" stroke-width="3" stroke-linecap="round"/><circle cx="326" cy="25" r="14" fill="#14243a" fill-opacity=".22" stroke="#d69bff" stroke-opacity=".7"/><text x="326" y="29" class="num" text-anchor="middle">06</text><text x="22" y="40" class="eyebrow">PROJECT / 06</text><text x="22" y="79" class="name" font-size="15">NASSAU CANDY PROFITABILITY</text><text x="22" y="105" class="detail">Sales analytics · Profit optimization</text><path d="M22 121H334" stroke="#b9c8e4" stroke-opacity=".24"/><a href="https://87v6ndywgm2xvutswekgjm.streamlit.app/"><text x="22" y="151" class="link">↗ LIVE DEMO</text></a><a href="https://github.com/Nitesh-Datascience/Nassau_Candy_Profitability_Project"><text x="180" y="151" class="link2">↗ SOURCE CODE</text></a></g>
+<g transform="translate(42 560)"><rect width="356" height="180" rx="17" fill="#14243a" fill-opacity=".12" stroke="#72e7ff" stroke-opacity=".72" stroke-width="1.35"/><path d="M18 1.5H118" stroke="#72e7ff" stroke-width="3" stroke-linecap="round"/><circle cx="326" cy="25" r="14" fill="#14243a" fill-opacity=".22" stroke="#72e7ff" stroke-opacity=".7"/><text x="326" y="29" class="num" text-anchor="middle">07</text><text x="22" y="40" class="eyebrow">PROJECT / 07</text><text x="22" y="79" class="name" font-size="15">RESTAURANT GROWTH ANALYTICS</text><text x="22" y="105" class="detail">Performance analytics · Growth insights</text><path d="M22 121H334" stroke="#b9c8e4" stroke-opacity=".24"/><a href="https://restaurantgrowthproject-jealfjvy6prolwkmv47cen.streamlit.app/"><text x="22" y="151" class="link">↗ LIVE DEMO</text></a><a href="https://github.com/Nitesh-Datascience/restaurant_growth_project"><text x="180" y="151" class="link2">↗ SOURCE CODE</text></a></g>
+<g transform="translate(420 560)"><rect width="356" height="180" rx="17" fill="#14243a" fill-opacity=".12" stroke="#a99aff" stroke-opacity=".72" stroke-width="1.35"/><path d="M18 1.5H118" stroke="#a99aff" stroke-width="3" stroke-linecap="round"/><circle cx="326" cy="25" r="14" fill="#14243a" fill-opacity=".22" stroke="#a99aff" stroke-opacity=".7"/><text x="326" y="29" class="num" text-anchor="middle">08</text><text x="22" y="40" class="eyebrow">PROJECT / 08</text><text x="22" y="79" class="name" >PRIVYSCAN AI</text><text x="22" y="105" class="detail">AI-powered privacy scanning</text><path d="M22 121H334" stroke="#b9c8e4" stroke-opacity=".24"/><a href="https://privyscan-ai-starter-afe9ltswbslgt9vkczfvxx.streamlit.app/"><text x="22" y="151" class="link">↗ LIVE DEMO</text></a><a href="https://github.com/Nitesh-Datascience/PrivyScan-AI-Starter"><text x="180" y="151" class="link2">↗ SOURCE CODE</text></a></g>
+<g transform="translate(798 560)"><rect width="356" height="180" rx="17" fill="#14243a" fill-opacity=".12" stroke="#d69bff" stroke-opacity=".72" stroke-width="1.35"/><path d="M18 1.5H118" stroke="#d69bff" stroke-width="3" stroke-linecap="round"/><circle cx="326" cy="25" r="14" fill="#14243a" fill-opacity=".22" stroke="#d69bff" stroke-opacity=".7"/><text x="326" y="29" class="num" text-anchor="middle">09</text><text x="22" y="40" class="eyebrow">PROJECT / 09</text><text x="22" y="79" class="name" >NITESH TREE PORTFOLIO</text><text x="22" y="105" class="detail">Personal brand · Interactive portfolio</text><path d="M22 121H334" stroke="#b9c8e4" stroke-opacity=".24"/><a href="https://nitesh-datascience.github.io/Nitesh-Tree-Portfolio/"><text x="22" y="151" class="link">↗ LIVE DEMO</text></a><a href="https://github.com/Nitesh-Datascience/Nitesh-Tree-Portfolio"><text x="180" y="151" class="link2">↗ SOURCE CODE</text></a></g>
+<text x="600" y="774" text-anchor="middle" class="eyebrow">NITESH KUMAR · CODLYTIC</text></svg>
