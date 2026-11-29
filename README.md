@@ -13,18 +13,6 @@
 
 ---
 
-## 👋 About Me
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/about-card.svg?v=3" width="100%" alt="Nitesh Kumar — CODLYTIC, data analytics, Python, SQL, Power BI and machine learning" />
-</p>
-
-## 🧰 Technical Toolkit
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/technical-toolkit.svg?v=2" width="100%" alt="CODLYTIC Technical Toolkit: programming, data analytics, business intelligence, machine learning and developer tools" />
-</p>
-
 ## 🚀 Featured Projects
 
 <p align="center">
