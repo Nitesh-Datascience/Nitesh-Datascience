@@ -87,6 +87,12 @@ A three-month internship experience as part of my ongoing learning in data scien
   <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/neon-terminal/metrics.svg?v=1" width="100%" alt="GitHub Signal profile metrics" />
 </p>
 
+## 🔥 Current Contribution Streak
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/profile/streak.svg?v=10" width="100%" alt="Current GitHub contribution streak and longest streak" />
+</p>
+
 ## 📈 Contribution Activity
 
 <p align="center">
