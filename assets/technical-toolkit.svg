@@ -54,7 +54,8 @@
  <circle cx="94" cy="498" r="22" fill="#a99aff" fill-opacity=".12" stroke="#a99aff" stroke-opacity=".55"/>
  <text x="94" y="505" text-anchor="middle" fill="#c8bdff" font-size="18" font-weight="800">04</text>
  <text x="132" y="482" fill="#c5baff" font-size="14" font-weight="700" letter-spacing="1.6">AI / MACHINE LEARNING</text>
- <text x="132" y="516" fill="#f2f6ff" font-size="19" font-weight="600">Scikit-learn · Model Building · Evaluation</text>
+ <text x="132" y="512" fill="#f2f6ff" font-size="18" font-weight="600">Scikit-learn · Machine Learning</text>
+ <text x="132" y="537" fill="#cbd6e8" font-size="17" font-weight="500">Model Building · Model Evaluation</text>
  <rect x="608" y="442" width="538" height="112" rx="19" fill="#102438" fill-opacity=".78" stroke="#72e7ff" stroke-opacity=".58"/>
  <circle cx="648" cy="498" r="22" fill="#72e7ff" fill-opacity=".1" stroke="#72e7ff" stroke-opacity=".55"/>
  <text x="648" y="505" text-anchor="middle" fill="#83e8ff" font-size="18" font-weight="800">05</text>
