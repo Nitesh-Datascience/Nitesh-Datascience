@@ -23,7 +23,7 @@
 
 ## 🏅 Certifications
 
-![CODLYTIC Certifications — nine cards matching the GitHub Signal visual system](https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/certifications-grid.svg?v=13)
+![CODLYTIC Certifications — seven credential cards and a four-month internship in the matching CODLYTIC card layout](https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/certifications-grid.svg?v=14)
 
 ## 📊 GitHub Signal
 
