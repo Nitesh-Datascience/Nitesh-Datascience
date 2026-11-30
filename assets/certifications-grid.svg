@@ -1,38 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700" role="img" aria-labelledby="title desc">
-<title id="title">CODLYTIC — Certifications and Credentials</title>
-<desc id="desc">Nine evenly sized certification cards in the same dark navy, blue border and cyan violet green gradient visual system as the GitHub Signal panel.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">CODLYTIC — Certifications and Experience</title>
+<desc id="desc">Seven verified learning credentials and a four-month Data Science and Analytics internship, in the same transparent cyan-violet card system as the profile toolkit and project sections.</desc>
 <defs>
- <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#885dff"/><stop offset=".5" stop-color="#35deff"/><stop offset="1" stop-color="#65efbc"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#72e7ff"/><stop offset=".55" stop-color="#a99aff"/><stop offset="1" stop-color="#d69bff"/></linearGradient>
+ <radialGradient id="haze"><stop stop-color="#72e7ff" stop-opacity=".10"/><stop offset="1" stop-color="#72e7ff" stop-opacity="0"/></radialGradient>
  <style>
- .mono{font-family:"DejaVu Sans Mono",Consolas,monospace}
- .head{font:700 21px "DejaVu Sans Mono",Consolas,monospace;fill:#78e7ff}
- .sub{font:12px "DejaVu Sans Mono",Consolas,monospace;fill:#a9b8d9}
- .num{font:700 11px "DejaVu Sans Mono",Consolas,monospace;fill:#78e7ff}
- .name{font:700 16px "DejaVu Sans",Arial,sans-serif;fill:#f0f5ff}
- .provider{font:12px "DejaVu Sans Mono",Consolas,monospace;fill:#cfdbf4}
- .tag{font:700 10px "DejaVu Sans Mono",Consolas,monospace;letter-spacing:.6px;fill:#8fa4c9}
+ .heading{font:800 36px Arial,sans-serif;letter-spacing:1px;fill:#f2f6ff}
+ .eyebrow{font:700 11px Arial,sans-serif;letter-spacing:1.7px;fill:#83e8ff}
+ .sub{font:14px Arial,sans-serif;fill:#aebed5}
+ .name{font:700 18px Arial,sans-serif;fill:#f2f6ff}
+ .detail{font:13px Arial,sans-serif;fill:#bdcbe0}
+ .num{font:700 10px Arial,sans-serif;fill:#e7efff}
+ .meta{font:700 10px Arial,sans-serif;letter-spacing:1px;fill:#91a6c8}
  </style>
 </defs>
-<rect width="1000" height="700" rx="16" fill="#071024"/>
-<rect x="1" y="1" width="998" height="698" rx="15" fill="none" stroke="#345185"/>
-<path d="M18 2H982" stroke="url(#edge)" stroke-width="3"/>
-<g class="mono">
- <text x="26" y="40" class="head">CODLYTIC / CERTIFICATIONS</text>
- <text x="27" y="64" class="sub">LEARNING PATHWAYS · INDUSTRY SIMULATIONS · TECHNICAL SKILLS</text>
-</g>
-<path d="M26 82H974" stroke="#283960"/>
-<!-- Row 1 -->
-<g transform="translate(26 101)"><rect width="304" height="166" rx="10" fill="#101b36" stroke="#263d6c"/><path d="M12 1H82" stroke="#41d7ff" stroke-width="3"/><text x="18" y="31" class="num">01 / FINANCE</text><text x="18" y="67" class="name">Quantitative Research</text><text x="18" y="94" class="provider">J.P. Morgan · Forage</text><path d="M18 113H286" stroke="#283960"/><text x="18" y="139" class="tag">JOB SIMULATION</text></g>
-<g transform="translate(348 101)"><rect width="304" height="166" rx="10" fill="#101b36" stroke="#263d6c"/><path d="M12 1H82" stroke="#a483ff" stroke-width="3"/><text x="18" y="31" class="num">02 / DATA SCIENCE</text><text x="18" y="67" class="name" font-size="14">Introduction to Data Science</text><text x="18" y="94" class="provider">Commonwealth Bank · Forage</text><path d="M18 113H286" stroke="#283960"/><text x="18" y="139" class="tag">JOB SIMULATION</text></g>
-<g transform="translate(670 101)"><rect width="304" height="166" rx="10" fill="#101b36" stroke="#263d6c"/><path d="M12 1H82" stroke="#66e9bd" stroke-width="3"/><text x="18" y="31" class="num">03 / GENERATIVE AI</text><text x="18" y="67" class="name" font-size="14">GenAI Powered Data Analytics</text><text x="18" y="94" class="provider">Tata · Forage</text><path d="M18 113H286" stroke="#283960"/><text x="18" y="139" class="tag">JOB SIMULATION</text></g>
-<!-- Row 2 -->
-<g transform="translate(26 283)"><rect width="304" height="166" rx="10" fill="#101b36" stroke="#263d6c"/><path d="M12 1H82" stroke="#41d7ff" stroke-width="3"/><text x="18" y="31" class="num">04 / CLOUD</text><text x="18" y="67" class="name">Solutions Architecture</text><text x="18" y="94" class="provider">AWS · Forage</text><path d="M18 113H286" stroke="#283960"/><text x="18" y="139" class="tag">JOB SIMULATION</text></g>
-<g transform="translate(348 283)"><rect width="304" height="166" rx="10" fill="#101b36" stroke="#263d6c"/><path d="M12 1H82" stroke="#a483ff" stroke-width="3"/><text x="18" y="31" class="num">05 / AI DATA</text><text x="18" y="67" class="name">Data Labeling</text><text x="18" y="94" class="provider">Forage Academy</text><path d="M18 113H286" stroke="#283960"/><text x="18" y="139" class="tag">JOB SIMULATION</text></g>
-<g transform="translate(670 283)"><rect width="304" height="166" rx="10" fill="#101b36" stroke="#263d6c"/><path d="M12 1H82" stroke="#66e9bd" stroke-width="3"/><text x="18" y="31" class="num">06 / PRODUCTIVITY</text><text x="18" y="67" class="name">Microsoft Excel with A.I.</text><text x="18" y="94" class="provider">SkillCourse</text><path d="M18 113H286" stroke="#283960"/><text x="18" y="139" class="tag">MASTERCLASS</text></g>
-<!-- Row 3 -->
-<g transform="translate(26 465)"><rect width="304" height="166" rx="10" fill="#101b36" stroke="#263d6c"/><path d="M12 1H82" stroke="#41d7ff" stroke-width="3"/><text x="18" y="31" class="num">07 / ARTIFICIAL INTELLIGENCE</text><text x="18" y="67" class="name" font-size="14">AI Fundamentals</text><text x="18" y="94" class="provider">IBM SkillsBuild</text><path d="M18 113H286" stroke="#283960"/><text x="18" y="139" class="tag">LEARNING CREDENTIAL</text></g>
-<g transform="translate(348 465)"><rect width="304" height="166" rx="10" fill="#101b36" stroke="#263d6c"/><path d="M12 1H82" stroke="#a483ff" stroke-width="3"/><text x="18" y="31" class="num">08 / ANALYTICS</text><text x="18" y="67" class="name">Data Analytics</text><text x="18" y="94" class="provider">Deloitte · Forage</text><path d="M18 113H286" stroke="#283960"/><text x="18" y="139" class="tag">JOB SIMULATION</text></g>
-<g transform="translate(670 465)"><rect width="304" height="166" rx="10" fill="#101b36" stroke="#263d6c"/><path d="M12 1H82" stroke="#66e9bd" stroke-width="3"/><text x="18" y="31" class="num">09 / CREATIVE</text><text x="18" y="67" class="name">Canva Essentials</text><text x="18" y="94" class="provider">Canva</text><path d="M18 113H286" stroke="#283960"/><text x="18" y="139" class="tag">CREATIVE SKILLS</text></g>
-<text x="27" y="674" class="mono" font-size="10" fill="#8fa4c9">NITESH KUMAR · CODLYTIC</text>
-<text x="973" y="674" text-anchor="end" class="mono" font-size="10" fill="#8fa4c9">09 CREDENTIALS</text>
+<circle cx="1080" cy="220" r="250" fill="url(#haze)"/><circle cx="120" cy="660" r="220" fill="url(#haze)"/>
+<path d="M44 42h52" stroke="#72e7ff" stroke-width="2.5" stroke-linecap="round"/><circle cx="108" cy="42" r="2.5" fill="#b69aff"/>
+<text x="44" y="76" class="eyebrow">CODLYTIC / LEARNING · CREDENTIALS · EXPERIENCE</text>
+<text x="42" y="124" class="heading">CERTIFICATIONS &amp; EXPERIENCE</text>
+<text x="44" y="148" class="sub">Professional simulations, technical learning and hands-on experience</text>
+<path d="M42 158H1158" stroke="url(#edge)" stroke-opacity=".6"/>
+<g transform="translate(42 180)"><rect width="356" height="150" rx="17" fill="#14243a" fill-opacity=".22" stroke="#72e7ff" stroke-opacity=".72" stroke-width="1.35"/><path d="M18 1.5H118" stroke="#72e7ff" stroke-width="3" stroke-linecap="round"/><circle cx="326" cy="25" r="14" fill="#14243a" fill-opacity=".3" stroke="#72e7ff" stroke-opacity=".7"/><text x="326" y="29" class="num" text-anchor="middle">01</text><text x="22" y="40" class="eyebrow">FINANCE / FORAGE</text><text x="22" y="76" class="name">Quantitative Research</text><text x="22" y="101" class="detail">J.P. Morgan</text><path d="M22 116H334" stroke="#b9c8e4" stroke-opacity=".24"/><text x="22" y="137" class="meta">JOB SIMULATION</text></g>
+<g transform="translate(422 180)"><rect width="356" height="150" rx="17" fill="#14243a" fill-opacity=".22" stroke="#a99aff" stroke-opacity=".72" stroke-width="1.35"/><path d="M18 1.5H118" stroke="#a99aff" stroke-width="3" stroke-linecap="round"/><circle cx="326" cy="25" r="14" fill="#14243a" fill-opacity=".3" stroke="#a99aff" stroke-opacity=".7"/><text x="326" y="29" class="num" text-anchor="middle">02</text><text x="22" y="40" class="eyebrow">DATA SCIENCE / FORAGE</text><text x="22" y="76" class="name">Introduction to Data Science</text><text x="22" y="101" class="detail">Commonwealth Bank</text><path d="M22 116H334" stroke="#b9c8e4" stroke-opacity=".24"/><text x="22" y="137" class="meta">JOB SIMULATION</text></g>
+<g transform="translate(802 180)"><rect width="356" height="150" rx="17" fill="#14243a" fill-opacity=".22" stroke="#d69bff" stroke-opacity=".72" stroke-width="1.35"/><path d="M18 1.5H118" stroke="#d69bff" stroke-width="3" stroke-linecap="round"/><circle cx="326" cy="25" r="14" fill="#14243a" fill-opacity=".3" stroke="#d69bff" stroke-opacity=".7"/><text x="326" y="29" class="num" text-anchor="middle">03</text><text x="22" y="40" class="eyebrow">GENERATIVE AI / FORAGE</text><text x="22" y="76" class="name">GenAI Powered Data Analytics</text><text x="22" y="101" class="detail">Tata</text><path d="M22 116H334" stroke="#b9c8e4" stroke-opacity=".24"/><text x="22" y="137" class="meta">JOB SIMULATION</text></g>
+<g transform="translate(42 350)"><rect width="356" height="150" rx="17" fill="#14243a" fill-opacity=".22" stroke="#72e7ff" stroke-opacity=".72" stroke-width="1.35"/><path d="M18 1.5H118" stroke="#72e7ff" stroke-width="3" stroke-linecap="round"/><circle cx="326" cy="25" r="14" fill="#14243a" fill-opacity=".3" stroke="#72e7ff" stroke-opacity=".7"/><text x="326" y="29" class="num" text-anchor="middle">04</text><text x="22" y="40" class="eyebrow">CLOUD / FORAGE</text><text x="22" y="76" class="name">Solutions Architecture</text><text x="22" y="101" class="detail">Amazon Web Services (AWS)</text><path d="M22 116H334" stroke="#b9c8e4" stroke-opacity=".24"/><text x="22" y="137" class="meta">JOB SIMULATION</text></g>
+<g transform="translate(422 350)"><rect width="356" height="150" rx="17" fill="#14243a" fill-opacity=".22" stroke="#a99aff" stroke-opacity=".72" stroke-width="1.35"/><path d="M18 1.5H118" stroke="#a99aff" stroke-width="3" stroke-linecap="round"/><circle cx="326" cy="25" r="14" fill="#14243a" fill-opacity=".3" stroke="#a99aff" stroke-opacity=".7"/><text x="326" y="29" class="num" text-anchor="middle">05</text><text x="22" y="40" class="eyebrow">DATA / FORAGE</text><text x="22" y="76" class="name">Data Labeling</text><text x="22" y="101" class="detail">Forage</text><path d="M22 116H334" stroke="#b9c8e4" stroke-opacity=".24"/><text x="22" y="137" class="meta">JOB SIMULATION</text></g>
+<g transform="translate(802 350)"><rect width="356" height="150" rx="17" fill="#14243a" fill-opacity=".22" stroke="#d69bff" stroke-opacity=".72" stroke-width="1.35"/><path d="M18 1.5H118" stroke="#d69bff" stroke-width="3" stroke-linecap="round"/><circle cx="326" cy="25" r="14" fill="#14243a" fill-opacity=".3" stroke="#d69bff" stroke-opacity=".7"/><text x="326" y="29" class="num" text-anchor="middle">06</text><text x="22" y="40" class="eyebrow">PRODUCTIVITY / SKILLCOURSE</text><text x="22" y="76" class="name">Excel with AI Masterclass</text><text x="22" y="101" class="detail">SkillCourse</text><path d="M22 116H334" stroke="#b9c8e4" stroke-opacity=".24"/><text x="22" y="137" class="meta">MASTERCLASS</text></g>
+<g transform="translate(422 520)"><rect width="356" height="150" rx="17" fill="#14243a" fill-opacity=".22" stroke="#72e7ff" stroke-opacity=".72" stroke-width="1.35"/><path d="M18 1.5H118" stroke="#72e7ff" stroke-width="3" stroke-linecap="round"/><circle cx="326" cy="25" r="14" fill="#14243a" fill-opacity=".3" stroke="#72e7ff" stroke-opacity=".7"/><text x="326" y="29" class="num" text-anchor="middle">07</text><text x="22" y="40" class="eyebrow">INTERNSHIP / 4 MONTHS</text><text x="22" y="76" class="name">Data Science &amp; Analytics</text><text x="22" y="101" class="detail">Studio Development Internship</text><path d="M22 116H334" stroke="#b9c8e4" stroke-opacity=".24"/><text x="22" y="137" class="meta">PROFESSIONAL EXPERIENCE</text></g>
+<text x="600" y="730" text-anchor="middle" class="eyebrow">NITESH KUMAR · CODLYTIC</text>
 </svg>
