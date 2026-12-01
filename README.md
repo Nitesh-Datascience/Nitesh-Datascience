@@ -79,6 +79,16 @@
   <sub>2D daily activity · 2D weekly trend · Animated 3D contribution landscape</sub>
 </p>
 
+## ✦ CONTRIBUTION SNAKE ANIMATION
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/output/github-contribution-grid-snake.svg" alt="Animated snake moving across the GitHub contribution grid" width="100%" />
+  </picture>
+</p>
+
 ## ✦ EXPLORE MY WORK
 
 <p align="center">
