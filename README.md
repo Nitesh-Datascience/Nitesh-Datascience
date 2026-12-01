@@ -1,59 +1,49 @@
-<!-- CODLYTIC | GitHub Profile README -->
+<!-- CODLYTIC | Visual GitHub Profile -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/profile-banner.svg?v=9" alt="Nitesh Kumar — CODLYTIC" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/profile-banner.svg?v=10" alt="Nitesh Kumar — CODLYTIC" width="100%" />
 </p>
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&pause=1000&color=62DFFF&center=true&vCenter=true&width=650&lines=Python+%7C+Data+Analytics+%7C+AI;Turning+data+into+clear+insights;Building+practical+projects+with+purpose" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=21&pause=1000&color=72E7FF&center=true&vCenter=true&width=760&lines=PYTHON+%7C+DATA+ANALYTICS+%7C+AI;BUILDING+PRACTICAL+PROJECTS;TURNING+DATA+INTO+INSIGHTS" alt="Animated profile tagline" />
 </p>
+
 <p align="center">
-  <a href="https://github.com/Nitesh-Datascience"><img src="https://img.shields.io/badge/GitHub-Nitesh--Datascience-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://nitesh-datascience.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/niteshkumar-codlytic"><img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/Nitesh-Datascience"><img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://nitesh-datascience.github.io/portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-087E9B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/niteshkumar-codlytic"><img src="https://img.shields.io/badge/LINKEDIN-5141A8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 ---
 
-## 👋 About Me
-
-I'm **Nitesh Kumar**, creator of **CODLYTIC**. I enjoy working with data, building useful applications, and exploring how AI can solve practical problems.
-
-- 📊 Interested in data analytics, dashboards, and machine learning
-- 🐍 Building with Python, SQL, Excel, and Power BI
-- 🤖 Exploring AI projects and practical automation
-- 🌱 Learning by building, experimenting, and improving
-
-## 🧰 Tech Stack
+## ✦ ABOUT ME
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,postgres,git,github,vscode&perline=6" alt="Python, MySQL, PostgreSQL, Git, GitHub and VS Code" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/about-card.svg?v=4" alt="About Nitesh Kumar — CODLYTIC" width="100%" />
 </p>
+
+## ✦ TECHNICAL TOOLKIT
+
 <p align="center">
-  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=111827" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/technical-toolkit.svg?v=21" alt="CODLYTIC technical toolkit" width="100%" />
 </p>
 
-## 🚀 Featured Projects
+## ✦ FEATURED PROJECTS
 
-| Project | What it explores | Links |
-|---|---|---|
-| **Care Transition Analytics** | Healthcare operations and care pathways | [Live demo](https://care-transition-efficiency-analytics-knfy8ljtaxyn8ti74zy5ng.streamlit.app/) · [Code](https://github.com/Nitesh-Datascience/care-transition-efficiency-analytics) |
-| **Customer Churn Prediction** | Predictive analytics and customer retention | [Live demo](https://customerchurnprediction-fkpbjib3muyvrhmgchkurb.streamlit.app/) · [Code](https://github.com/Nitesh-Datascience/Customer_churn_Prediction) |
-| **EduPro Learner Intelligence** | Learner analytics and model comparison | [Live demo](https://eduproproject-jkoe6q6tctk5xafa6ggogf.streamlit.app/) · [Code](https://github.com/Nitesh-Datascience/EduPro_Project) |
-| **Financial Fraud Detection** | Anomaly detection and risk intelligence | [Live demo](https://financialfrauddetection-6geni2xkrt3dc8ry2infsf.streamlit.app/) · [Code](https://github.com/Nitesh-Datascience/Financial_Fraud_Detection) |
-| **Foresight · NorthBay Living** | Business intelligence and property insights | [Live demo](https://foresightnorthbay-ufqepslzgzysttnkue79rx.streamlit.app/) · [Code](https://github.com/Nitesh-Datascience) |
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/projects-grid.svg?v=15" alt="CODLYTIC project showcase with project cards and links" width="100%" />
+</p>
 
-[Explore all repositories →](https://github.com/Nitesh-Datascience?tab=repositories)
+<p align="center">
+  <a href="https://github.com/Nitesh-Datascience?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-0B1728?style=for-the-badge&logo=github&logoColor=72E7FF" alt="Explore all projects" /></a>
+</p>
 
-## 🏅 Certifications
+## ✦ CERTIFICATIONS
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/certifications-grid.svg?v=15" alt="CODLYTIC certifications" width="100%" />
 </p>
 
-## 📊 GitHub Activity
+## ✦ GITHUB ACTIVITY
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/neon-terminal/metrics.svg?v=3" alt="GitHub profile metrics" width="100%" />
@@ -65,24 +55,25 @@ I'm **Nitesh Kumar**, creator of **CODLYTIC**. I enjoy working with data, buildi
   <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/contribution-line-graph.svg?v=4" alt="GitHub contribution trend" width="100%" />
 </p>
 
-## 🌐 More About My Work
-
-- [Universe Portfolio](https://nitesh-datascience.github.io/universe-portfolio/)
-- [Main Portfolio](https://nitesh-datascience.github.io/portfolio/)
-- [Tree Portfolio](https://nitesh-datascience.github.io/Nitesh-Tree-Portfolio/)
-- [Portfolio source code](https://github.com/Nitesh-Datascience/universe-portfolio)
-
-## 🤝 Connect
+## ✦ EXPLORE MY WORK
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/niteshkumar-codlytic"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="32" height="32" alt="LinkedIn" /></a>&nbsp;&nbsp;
-  <a href="https://youtube.com/@codlytic"><img src="https://cdn.simpleicons.org/youtube/FF0033" width="32" height="32" alt="YouTube" /></a>&nbsp;&nbsp;
-  <a href="https://instagram.com/codlytic"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="32" height="32" alt="Instagram" /></a>&nbsp;&nbsp;
-  <a href="https://x.com/HeyNiteshh"><img src="https://cdn.simpleicons.org/x/111827" width="32" height="32" alt="X" /></a>&nbsp;&nbsp;
-  <a href="mailto:ns0762005@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="32" height="32" alt="Email" /></a>
+  <a href="https://nitesh-datascience.github.io/universe-portfolio/"><img src="https://img.shields.io/badge/UNIVERSE_PORTFOLIO-18233A?style=for-the-badge&logo=googlechrome&logoColor=72E7FF" alt="Universe Portfolio" /></a>
+  <a href="https://nitesh-datascience.github.io/portfolio/"><img src="https://img.shields.io/badge/MAIN_PORTFOLIO-18233A?style=for-the-badge&logo=googlechrome&logoColor=A99AFF" alt="Main Portfolio" /></a>
+  <a href="https://nitesh-datascience.github.io/Nitesh-Tree-Portfolio/"><img src="https://img.shields.io/badge/TREE_PORTFOLIO-18233A?style=for-the-badge&logo=googlechrome&logoColor=D69BFF" alt="Tree Portfolio" /></a>
 </p>
 
-<p align="center"><strong>CONTINUOUS LEARNING · PRACTICAL PROJECTS · DATA-DRIVEN THINKING</strong></p>
+## ✦ LET'S CONNECT
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/footer-neon.svg?v=4" alt="CODLYTIC — Data, Code, Innovate" width="100%" />
+  <a href="https://www.linkedin.com/in/niteshkumar-codlytic"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="38" height="38" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://youtube.com/@codlytic"><img src="https://cdn.simpleicons.org/youtube/FF0033" width="38" height="38" alt="YouTube" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://instagram.com/codlytic"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="38" height="38" alt="Instagram" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/HeyNiteshh"><img src="https://cdn.simpleicons.org/x/FFFFFF" width="38" height="38" alt="X" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="mailto:ns0762005@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="38" height="38" alt="Email" /></a>
+</p>
+
+<p align="center"><strong>BUILD · LEARN · ANALYZE · INNOVATE</strong></p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/footer-neon.svg?v=5" alt="CODLYTIC — Data, Code, Innovate" width="100%" />
 </p>
