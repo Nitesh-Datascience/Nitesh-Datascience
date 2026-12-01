@@ -4,6 +4,10 @@
 
 ![Python | Data Science | Analytics](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1100&color=62DFFF&center=true&vCenter=true&width=720&lines=Python+%7C+Data+Science+%7C+Analytics;Building+practical+AI+projects;Learning%2C+building%2C+and+improving)
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/profile-orbit.svg?v=1" alt="Nitesh Kumar animated neon profile portrait" width="100%"/>
+</p>
+
 ---
 
 ## 👨‍💻 About Me
