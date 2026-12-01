@@ -61,22 +61,18 @@
   <sub>Live original green contribution calendar · GitHub-style activity squares</sub>
 </p>
 
-## ✦ 2D & 3D CONTRIBUTION GRAPHS
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/contribution-activity.svg?v=1" alt="2D daily GitHub contribution heatmap" width="100%" />
-</p>
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/contribution-line-graph.svg?v=5" alt="2D weekly GitHub contribution graph and trend line" width="100%" />
 </p>
+
+## ✦ 3D CONTRIBUTION GRAPH
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/profile-3d-contrib/profile-green-animate.svg?v=1" alt="Animated 3D GitHub contribution graph" width="100%" />
 </p>
 
 <p align="center">
-  <sub>2D daily activity · 2D weekly trend · Animated 3D contribution landscape</sub>
+  <sub>2D weekly trend · Animated 3D contribution landscape</sub>
 </p>
 
 ## ✦ CONTRIBUTION SNAKE ANIMATION
