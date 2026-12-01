@@ -61,6 +61,8 @@
   <sub>Live original green contribution calendar · GitHub-style activity squares</sub>
 </p>
 
+## ✦ 2D CONTRIBUTION GRAPH
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/contribution-line-graph.svg?v=5" alt="2D weekly GitHub contribution graph and trend line" width="100%" />
 </p>
