@@ -46,13 +46,11 @@
 ## ✦ GITHUB ACTIVITY
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/neon-terminal/metrics.svg?v=3" alt="GitHub profile metrics" width="100%" />
+  <img src="https://ghchart.rshah.org/Nitesh-Datascience" alt="GitHub contribution calendar for Nitesh-Datascience" width="100%" />
 </p>
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/profile/streak.svg?v=11" alt="GitHub contribution streak" width="100%" />
-</p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/contribution-line-graph.svg?v=4" alt="GitHub contribution trend" width="100%" />
+  <sub>Live contribution calendar · GitHub-style green activity squares</sub>
 </p>
 
 ## ✦ EXPLORE MY WORK
