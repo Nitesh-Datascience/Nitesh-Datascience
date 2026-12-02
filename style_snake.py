@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Give the generated contribution snake a polished cyan-blue-violet gradient skin."""
+"""Give the generated contribution snake a polished CODLYTIC gold-and-navy gradient skin."""
 from pathlib import Path
 import re
 import sys
@@ -7,25 +7,25 @@ import sys
 DEFS = """
 <defs>
   <linearGradient id="pythonBody" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#99F6E4"/>
-    <stop offset=".38" stop-color="#14B8A6"/>
-    <stop offset=".72" stop-color="#0EA5E9"/>
-    <stop offset="1" stop-color="#6366F1"/>
+    <stop offset="0" stop-color="#FFE18A"/>
+    <stop offset=".38" stop-color="#F5A623"/>
+    <stop offset=".72" stop-color="#C58A25"/>
+    <stop offset="1" stop-color="#9A6B18"/>
   </linearGradient>
   <linearGradient id="pythonHead" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#ECFEFF"/>
-    <stop offset=".38" stop-color="#2DD4BF"/>
-    <stop offset=".72" stop-color="#0EA5E9"/>
-    <stop offset="1" stop-color="#818CF8"/>
+    <stop offset="0" stop-color="#FFF8E8"/>
+    <stop offset=".38" stop-color="#F5B942"/>
+    <stop offset=".72" stop-color="#C58A25"/>
+    <stop offset="1" stop-color="#FFE18A"/>
   </linearGradient>
   <pattern id="pythonScales" width="8" height="7" patternUnits="userSpaceOnUse">
     <rect width="8" height="7" fill="url(#pythonBody)"/>
-    <path d="M0 2 Q2 0 4 2 Q6 4 8 2 M-4 5 Q-2 3 0 5 Q2 7 4 5 Q6 3 8 5" fill="none" stroke="#F0FDFA" stroke-opacity=".58" stroke-width=".8"/>
-    <path d="M0 2 Q2 4 4 2" fill="none" stroke="#164E63" stroke-opacity=".38" stroke-width=".6"/>
+    <path d="M0 2 Q2 0 4 2 Q6 4 8 2 M-4 5 Q-2 3 0 5 Q2 7 4 5 Q6 3 8 5" fill="none" stroke="#FFF8E8" stroke-opacity=".58" stroke-width=".8"/>
+    <path d="M0 2 Q2 4 4 2" fill="none" stroke="#6B4A13" stroke-opacity=".38" stroke-width=".6"/>
   </pattern>
   <filter id="pythonShadow" x="-55%" y="-55%" width="210%" height="210%">
     <feGaussianBlur in="SourceAlpha" stdDeviation="1.8" result="blur"/>
-    <feFlood flood-color="#2DD4BF" flood-opacity=".48" result="glow"/>
+    <feFlood flood-color="#F5B942" flood-opacity=".48" result="glow"/>
     <feComposite in="glow" in2="blur" operator="in" result="softGlow"/>
     <feOffset dy="1" in="blur" result="offset"/>
     <feComponentTransfer in="offset" result="shadow"><feFuncA type="linear" slope=".42"/></feComponentTransfer>
@@ -33,14 +33,14 @@ DEFS = """
   </filter>
 </defs>
 <style>
-  .s { fill: url(#pythonScales) !important; stroke: #0F766E; stroke-width: 1.05px; filter: url(#pythonShadow); }
+  .s { fill: url(#pythonScales) !important; stroke: #9A6B18; stroke-width: 1.05px; filter: url(#pythonShadow); }
   rect.s { rx: 5px; ry: 5px; }
-  .snake-head { fill: url(#pythonHead); stroke: #A5F3FC; stroke-width: 1px; filter: url(#pythonShadow); }
+  .snake-head { fill: url(#pythonHead); stroke: #FFE18A; stroke-width: 1px; filter: url(#pythonShadow); }
   .snake-scales { fill: url(#pythonScales); opacity: .94; }
-  .snake-eye { fill: #F8FAFC; stroke: #134E4A; stroke-width: .7px; }
-  .snake-pupil { fill: #111827; }
-  .snake-nostril { fill: #E0F2FE; }
-  .snake-tongue { fill: none; stroke: #A5B4FC; stroke-width: 1.5px; stroke-linecap: round; stroke-linejoin: round; }
+  .snake-eye { fill: #F8FAFC; stroke: #6B4A13; stroke-width: .7px; }
+  .snake-pupil { fill: #080F20; }
+  .snake-nostril { fill: #FFF8E8; }
+  .snake-tongue { fill: none; stroke: #FFE18A; stroke-width: 1.5px; stroke-linecap: round; stroke-linejoin: round; }
 </style>
 """
 
