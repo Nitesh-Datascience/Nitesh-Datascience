@@ -47,18 +47,13 @@
 ## ✦ TROPHY CABINET
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Nitesh-Datascience&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=7" alt="GitHub achievement trophies" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/trophy-cabinet.svg?v=1" alt="CODLYTIC trophy cabinet with verified public GitHub milestones" width="100%" />
 </p>
 
 ## ✦ GITHUB SIGNAL
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Nitesh-Datascience&show_icons=true&hide_border=true&bg_color=080F20&title_color=F5B942&text_color=D8E1F0&icon_color=F5A623&ring_color=F5A623" alt="GitHub public profile statistics" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nitesh-Datascience&layout=compact&hide_border=true&bg_color=080F20&title_color=F5B942&text_color=D8E1F0" alt="Most used programming languages" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/neon-terminal/metrics.svg?v=4" alt="GitHub public repository statistics and language overview" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/github-signal.svg?v=1" alt="GitHub public statistics and primary repository languages" width="100%" />
 </p>
 
 ## ✦ CONTRIBUTION OVERVIEW
