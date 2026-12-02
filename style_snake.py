@@ -59,8 +59,16 @@ HEAD = """
 
 def style(path: Path) -> None:
     svg = path.read_text(encoding="utf-8")
+    # Match the rounded navy-and-gold cards used by Trophy Cabinet and GitHub Signal.
+    if 'id="codlyticSnakeCard"' not in svg:
+        svg = re.sub(
+            r'(<svg\\b[^>]*>)',
+            r'\\1<rect id="codlyticSnakeCard" x="-16" y="-32" width="880" height="192" rx="16" fill="#080F20" stroke="#806020" stroke-width="1.5"/><path d="M0 -31 H848" stroke="#F5B942" stroke-width="2"/>',
+            svg,
+            count=1,
+        )
     if 'id="pythonScales"' in svg:
-        svg = re.sub(r"<defs>.*?</defs>\s*<style>.*?</style>", DEFS.strip(), svg, count=1, flags=re.S)
+        svg = re.sub(r"<defs>.*?</defs>\\s*<style>.*?</style>", DEFS.strip(), svg, count=1, flags=re.S)
         path.write_text(svg, encoding="utf-8")
         return
     svg = svg.replace(">", ">" + DEFS, 1)
