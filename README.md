@@ -18,7 +18,7 @@
 ## ✦ ABOUT ME
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/about-card.svg?v=4" alt="About Nitesh Kumar — CODLYTIC" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/about-card.svg?v=5" alt="About Nitesh Kumar — CODLYTIC" width="100%" />
 </p>
 
 ## ✦ TECHNICAL TOOLKIT
@@ -30,7 +30,7 @@
 ## ✦ FEATURED PROJECTS
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/projects-grid.svg?v=15" alt="CODLYTIC project showcase with project cards and links" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/projects-grid.svg?v=16" alt="CODLYTIC project showcase with project cards and links" width="100%" />
 </p>
 
 <p align="center">
@@ -40,7 +40,7 @@
 ## ✦ CERTIFICATIONS
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/certifications-grid.svg?v=15" alt="CODLYTIC certifications" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/certifications-grid.svg?v=16" alt="CODLYTIC certifications" width="100%" />
 </p>
 
 
@@ -121,5 +121,5 @@
 
 <p align="center"><strong>BUILD · LEARN · ANALYZE · INNOVATE</strong></p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/footer-neon.svg?v=5" alt="CODLYTIC — Data, Code, Innovate" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/footer-neon.svg?v=6" alt="CODLYTIC — Data, Code, Innovate" width="100%" />
 </p>
