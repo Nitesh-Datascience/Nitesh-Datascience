@@ -62,8 +62,8 @@ def style(path: Path) -> None:
     # A premium navy panel with restrained gold detailing and a clear title strip.
     if 'id="codlyticSnakeCard"' not in svg:
         svg = re.sub(
-            r'(<svg\\b[^>]*>)',
-            r'\\1<defs><linearGradient id="snakeCardBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101D35"/><stop offset=".55" stop-color="#080F20"/><stop offset="1" stop-color="#111A2D"/></linearGradient><linearGradient id="snakeGoldLine"><stop stop-color="#9A6B18"/><stop offset=".5" stop-color="#FFE18A"/><stop offset="1" stop-color="#9A6B18"/></linearGradient></defs><rect id="codlyticSnakeCard" x="-16" y="-32" width="880" height="192" rx="16" fill="url(#snakeCardBg)" stroke="#806020" stroke-width="1.5"/>',
+            r'(<svg\b[^>]*>)',
+            r'\1<defs><linearGradient id="snakeCardBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101D35"/><stop offset=".55" stop-color="#080F20"/><stop offset="1" stop-color="#111A2D"/></linearGradient><radialGradient id="snakeNebula"><stop offset="0" stop-color="#315078" stop-opacity=".32"/><stop offset="1" stop-color="#315078" stop-opacity="0"/></radialGradient><linearGradient id="snakeGoldLine"><stop stop-color="#9A6B18"/><stop offset=".5" stop-color="#FFE18A"/><stop offset="1" stop-color="#9A6B18"/></linearGradient></defs><rect id="codlyticSnakeCard" x="-16" y="-32" width="880" height="192" rx="16" fill="url(#snakeCardBg)" stroke="#806020" stroke-width="1.5"/><ellipse cx="190" cy="65" rx="210" ry="105" fill="url(#snakeNebula)"/><ellipse cx="690" cy="105" rx="190" ry="95" fill="url(#snakeNebula)"/><g id="codlyticStars" fill="#FFE8A6"><circle cx="58" cy="18" r="1.1" opacity=".65"/><circle cx="136" cy="117" r=".8" opacity=".5"/><circle cx="248" cy="12" r=".9" opacity=".55"/><circle cx="334" cy="138" r="1" opacity=".5"/><circle cx="478" cy="15" r=".8" opacity=".6"/><circle cx="592" cy="128" r="1.1" opacity=".45"/><circle cx="728" cy="26" r=".9" opacity=".55"/><circle cx="808" cy="116" r="1" opacity=".55"/><path d="M405 22v5m-2.5-2.5h5M770 75v4m-2-2h4" stroke="#FFE8A6" stroke-width=".65" opacity=".42"/></g>',
             svg,
             count=1,
         )
