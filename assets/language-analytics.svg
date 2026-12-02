@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="520" viewBox="0 0 1120 520" role="img" aria-labelledby="t d">
+<title id="t">CODLYTIC GitHub language analytics</title>
+<desc id="d">Distribution of primary languages across 50 public repositories, based on repository counts, not source-code bytes. Python 17, Jupyter Notebook 12, HTML 9, JavaScript 4, CSS 1, PLpgSQL 1, other or unspecified 6.</desc>
+<defs>
+ <linearGradient id="top"><stop stop-color="#35d9ff"/><stop offset=".52" stop-color="#8b7cff"/><stop offset="1" stop-color="#f5b942"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1120" height="520" rx="22" fill="#080f20"/><rect x="1" y="1" width="1118" height="518" rx="21" fill="none" stroke="#35415d"/>
+<path d="M20 2H1100" stroke="url(#top)" stroke-width="3"/>
+<g font-family="Arial,sans-serif">
+ <text x="34" y="44" fill="#ffe18a" font-size="21" font-weight="700" letter-spacing="1.5">CODLYTIC / LANGUAGE ANALYTICS</text>
+ <text x="34" y="69" fill="#9eb1cb" font-size="12">PUBLIC REPOSITORY LANGUAGE MIX · 50 REPOSITORIES</text>
+ <rect x="28" y="92" width="510" height="390" rx="16" fill="#0d1930" stroke="#263b5d"/>
+ <rect x="556" y="92" width="536" height="390" rx="16" fill="#0d1930" stroke="#263b5d"/>
+ <text x="54" y="128" fill="#dce7fb" font-size="15" font-weight="700">LANGUAGE SHARE</text>
+ <text x="582" y="128" fill="#dce7fb" font-size="15" font-weight="700">MOST USED LANGUAGES · REPOSITORY COUNT</text>
+</g>
+<g transform="translate(280 286) rotate(-90)" fill="none" stroke-width="28">
+ <circle r="104" stroke="#1b2b49"/>
+ <circle r="104" stroke="#35d9ff" stroke-dasharray="222.16 431.20" stroke-dashoffset="0" filter="url(#glow)"/>
+ <circle r="104" stroke="#8b7cff" stroke-dasharray="156.77 496.59" stroke-dashoffset="-222.16"/>
+ <circle r="104" stroke="#55dfb1" stroke-dasharray="117.58 535.78" stroke-dashoffset="-378.93"/>
+ <circle r="104" stroke="#f5b942" stroke-dasharray="52.26 601.10" stroke-dashoffset="-496.51"/>
+ <circle r="104" stroke="#ff8ac8" stroke-dasharray="13.07 640.29" stroke-dashoffset="-548.77"/>
+ <circle r="104" stroke="#a8d66d" stroke-dasharray="13.07 640.29" stroke-dashoffset="-561.84"/>
+ <circle r="104" stroke="#50627f" stroke-dasharray="78.40 574.96" stroke-dashoffset="-574.91"/>
+</g>
+<g font-family="Arial,sans-serif" text-anchor="middle"><text x="280" y="278" fill="#fff" font-size="34" font-weight="700">50</text><text x="280" y="303" fill="#9eb1cb" font-size="12">REPOSITORIES</text><text x="280" y="327" fill="#f5c451" font-size="11">PRIMARY LANGUAGE</text></g>
+<g font-family="Arial,sans-serif" font-size="13">
+ <g fill="#35d9ff"><circle cx="58" cy="430" r="5"/><text x="72" y="435" fill="#dce7fb">Python · 17 · 34%</text></g>
+ <g fill="#8b7cff"><circle cx="245" cy="430" r="5"/><text x="259" y="435" fill="#dce7fb">Jupyter · 12 · 24%</text></g>
+ <g fill="#55dfb1"><circle cx="58" cy="458" r="5"/><text x="72" y="463" fill="#dce7fb">HTML · 9 · 18%</text></g>
+ <g fill="#f5b942"><circle cx="245" cy="458" r="5"/><text x="259" y="463" fill="#dce7fb">JavaScript · 4 · 8%</text></g>
+ <text x="582" y="157" fill="#9eb1cb" font-size="11">Each bar represents the number of repositories whose primary language is listed.</text>
+</g>
+<g font-family="Arial,sans-serif" font-size="13">
+ <g fill="#35d9ff"><text x="584" y="202" fill="#dce7fb">Python</text><rect x="720" y="186" width="280" height="15" rx="7" fill="#1a2945"/><rect x="720" y="186" width="280" height="15" rx="7" fill="#35d9ff"/><text x="1035" y="199" text-anchor="end" fill="#fff">17</text></g>
+ <g fill="#8b7cff"><text x="584" y="246" fill="#dce7fb">Jupyter Notebook</text><rect x="720" y="230" width="280" height="15" rx="7" fill="#1a2945"/><rect x="720" y="230" width="197.65" height="15" rx="7" fill="#8b7cff"/><text x="1035" y="243" text-anchor="end" fill="#fff">12</text></g>
+ <g fill="#55dfb1"><text x="584" y="290" fill="#dce7fb">HTML</text><rect x="720" y="274" width="280" height="15" rx="7" fill="#1a2945"/><rect x="720" y="274" width="148.24" height="15" rx="7" fill="#55dfb1"/><text x="1035" y="287" text-anchor="end" fill="#fff">9</text></g>
+ <g fill="#f5b942"><text x="584" y="334" fill="#dce7fb">JavaScript</text><rect x="720" y="318" width="280" height="15" rx="7" fill="#1a2945"/><rect x="720" y="318" width="65.88" height="15" rx="7" fill="#f5b942"/><text x="1035" y="331" text-anchor="end" fill="#fff">4</text></g>
+ <g fill="#ff8ac8"><text x="584" y="378" fill="#dce7fb">CSS</text><rect x="720" y="362" width="280" height="15" rx="7" fill="#1a2945"/><rect x="720" y="362" width="16.47" height="15" rx="7" fill="#ff8ac8"/><text x="1035" y="375" text-anchor="end" fill="#fff">1</text></g>
+ <g fill="#a8d66d"><text x="584" y="422" fill="#dce7fb">PLpgSQL</text><rect x="720" y="406" width="280" height="15" rx="7" fill="#1a2945"/><rect x="720" y="406" width="16.47" height="15" rx="7" fill="#a8d66d"/><text x="1035" y="419" text-anchor="end" fill="#fff">1</text></g>
+ <text x="584" y="459" fill="#9eb1cb" font-size="11">Other / unspecified primary language: 6 repositories · 12%</text>
+</g>
+<text x="34" y="502" fill="#7f91b1" font-family="Arial,sans-serif" font-size="10">Repository-count distribution, not language byte share · Refresh source data before interpreting as code-volume percentages.</text>
+</svg>
