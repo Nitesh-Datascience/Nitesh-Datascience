@@ -1,4 +1,4 @@
-name: Refresh contribution activity graph
+name: Refresh contribution overview and activity
 
 on:
   workflow_dispatch:
@@ -25,21 +25,21 @@ jobs:
     steps:
       - name: Check out profile
         uses: actions/checkout@v4
-      - name: Generate contribution heatmap from GitHub
+      - name: Generate contribution overview and activity chart from GitHub
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          PROFILE_USERNAME: ${{ github.repository_owner }}
+          GITHUB_TOKEN: \${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USERNAME: \${{ github.repository_owner }}
         run: python3 tools/refresh_contribution_graph.py
-      - name: Publish graph
+      - name: Publish graphs
         shell: bash
         run: |
-          git add assets/contribution-activity.svg
+          git add assets/contribution-overview.svg assets/contribution-activity.svg
           if git diff --cached --quiet; then
-            echo "Contribution graph is already up to date."
+            echo "Contribution graphs are already up to date."
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh contribution activity graph'
+          git commit -m 'Refresh contribution overview and activity chart'
           git pull --rebase origin main
           git push origin HEAD:main
