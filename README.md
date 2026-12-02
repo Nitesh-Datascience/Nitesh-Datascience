@@ -1,6 +1,6 @@
 <!-- CODLYTIC | Visual GitHub Profile -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/profile-banner.svg?v=10" alt="Nitesh Kumar — CODLYTIC" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/codlytic-galaxy-hero.svg?v=1" alt="Nitesh Kumar — CODLYTIC" width="100%" />
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 ## ✦ TECHNICAL TOOLKIT
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/technical-toolkit.svg?v=21" alt="CODLYTIC technical toolkit" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/codlytic-skills-orbit.svg?v=1" alt="CODLYTIC technical toolkit" width="100%" />
 </p>
 
 ## ✦ FEATURED PROJECTS
