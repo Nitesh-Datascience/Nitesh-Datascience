@@ -66,13 +66,13 @@
 ## ✦ CONTRIBUTION OVERVIEW
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/contribution-overview.svg?v=1" alt="Live contribution totals, current streak, longest streak and yearly heatmap" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/contribution-overview.svg?v=2" alt="Live contribution totals, current streak, longest streak and yearly heatmap" width="100%" />
 </p>
 
 ## ✦ CONTRIBUTION ACTIVITY
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/contribution-activity.svg?v=1" alt="Live weekly GitHub contribution activity bar chart" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/contribution-activity.svg?v=2" alt="Live weekly GitHub contribution activity bar chart" width="100%" />
 </p>
 
 ## ✦ 3D CONTRIBUTION GRAPH
