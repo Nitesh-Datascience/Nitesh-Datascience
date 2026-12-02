@@ -41,4 +41,22 @@
  <g fill="#f5a623" stroke="none"><circle cx="0" cy="-102" r="5"/><circle cx="102" cy="0" r="5"/><circle cx="0" cy="102" r="5"/><circle cx="-102" cy="0" r="5"/></g>
  <g transform="translate(-32 -22)" stroke="none" fill="#ffe18a"><rect x="0" y="40" width="13" height="26" rx="3"/><rect x="21" y="22" width="13" height="44" rx="3"/><rect x="42" y="0" width="13" height="66" rx="3"/></g>
 </g>
+
+<!-- Floating skill orbs -->
+<g font-family="Arial,sans-serif" font-size="10" font-weight="700" text-anchor="middle">
+ <g transform="translate(48 95)"><circle r="22" fill="#101d34" stroke="#59b9ff" stroke-width="2"/><text y="4" fill="#9bdcff">PY</text></g>
+ <g transform="translate(290 105)"><circle r="22" fill="#101d34" stroke="#f5b942" stroke-width="2"/><text y="4" fill="#ffe18a">SQL</text></g>
+ <g transform="translate(45 310)"><circle r="22" fill="#101d34" stroke="#65d6bd" stroke-width="2"/><text y="4" fill="#9af0dc">BI</text></g>
+ <g transform="translate(290 310)"><circle r="22" fill="#101d34" stroke="#a78bfa" stroke-width="2"/><text y="4" fill="#d7c7ff">ML</text></g>
+</g>
+<!-- Compact capability stats: descriptive, not fabricated counters -->
+<g font-family="Arial,sans-serif" text-anchor="middle">
+ <g transform="translate(365 388)">
+  <rect width="132" height="28" rx="8" fill="#14233d" stroke="#355071"/><text x="66" y="18" fill="#dce8fa" font-size="10" font-weight="700" letter-spacing="1">DATA ANALYTICS</text>
+  <rect x="142" width="108" height="28" rx="8" fill="#14233d" stroke="#355071"/><text x="196" y="18" fill="#dce8fa" font-size="10" font-weight="700" letter-spacing="1">PYTHON</text>
+  <rect x="260" width="108" height="28" rx="8" fill="#14233d" stroke="#355071"/><text x="314" y="18" fill="#dce8fa" font-size="10" font-weight="700" letter-spacing="1">SQL & BI</text>
+  <rect x="378" width="150" height="28" rx="8" fill="#14233d" stroke="#355071"/><text x="453" y="18" fill="#dce8fa" font-size="10" font-weight="700" letter-spacing="1">MACHINE LEARNING</text>
+ </g>
+</g>
+
 </svg>
