@@ -56,6 +56,12 @@
   <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/github-signal.svg?v=1" alt="GitHub public statistics and primary repository languages" width="100%" />
 </p>
 
+## ✦ LANGUAGE ANALYTICS
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/language-analytics.svg?v=1" alt="CODLYTIC language distribution donut chart and most-used language bars" width="100%" />
+</p>
+
 ## ✦ CONTRIBUTION OVERVIEW
 
 <p align="center">
