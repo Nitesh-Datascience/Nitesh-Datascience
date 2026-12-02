@@ -28,9 +28,9 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%232DD4BF&color_dots=%23F0FDFA%2C%2399F6E4%2C%2314B8A6%2C%230EA5E9%2C%23818CF8
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%232DD4BF&color_dots=%23F0FDFA%2C%2399F6E4%2C%2314B8A6%2C%230EA5E9%2C%23818CF8
-      - name: Apply python-inspired moving snake skin
+            dist/github-contribution-grid-snake.svg?color_snake=%23F5B942&color_dots=%230B1728%2C%231C2944%2C%239A6B18%2C%23F5A623%2C%23FFE18A
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23F5B942&color_dots=%230B1728%2C%231C2944%2C%239A6B18%2C%23F5A623%2C%23FFE18A
+      - name: Apply CODLYTIC gold-and-navy moving snake skin
         run: |
           sudo chmod -R a+rwX dist
           python style_snake.py dist/github-contribution-grid-snake.svg dist/github-contribution-grid-snake-dark.svg
