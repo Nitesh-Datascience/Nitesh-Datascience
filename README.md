@@ -43,6 +43,20 @@
   <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/certifications-grid.svg?v=15" alt="CODLYTIC certifications" width="100%" />
 </p>
 
+
+## ✦ GITHUB TROPHIES
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Nitesh-Datascience&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=7" alt="GitHub achievement trophies" width="100%" />
+</p>
+
+## ✦ CONTRIBUTION OVERVIEW
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Nitesh-Datascience&show_icons=true&hide_border=true&bg_color=080F20&title_color=F5B942&text_color=D8E1F0&icon_color=F5A623&ring_color=F5A623" alt="GitHub profile statistics" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nitesh-Datascience&layout=compact&hide_border=true&bg_color=080F20&title_color=F5B942&text_color=D8E1F0" alt="Most used programming languages" width="49%" />
+</p>
+
 ## ✦ GITHUB ACTIVITY
 
 <p align="center">
