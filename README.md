@@ -75,7 +75,13 @@
   <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/contribution-activity.svg?v=2" alt="Live weekly GitHub contribution activity bar chart" width="100%" />
 </p>
 
-## ✦ 3D CONTRIBUTION LANDSCAPE
+## ✦ GOLDEN 3D CONTRIBUTION LANDSCAPE
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/contribution-mountain-gold.svg?v=1" alt="CODLYTIC golden 3D mountain-style contribution landscape" width="100%" />
+</p>
+
+## ✦ ANIMATED 3D CONTRIBUTION GRAPH
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/profile-3d-contrib/profile-green-animate.svg?v=1" alt="Animated 3D GitHub contribution graph" width="100%" />
@@ -106,10 +112,12 @@
 ## ✦ LET'S CONNECT
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/niteshkumar-codlytic"><img src="https://cdn.simpleicons.org/linkedin/F5B942" width="34" height="34" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://youtube.com/@codlytic"><img src="https://cdn.simpleicons.org/youtube/F5B942" width="38" height="38" alt="YouTube" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/Nitesh-Datascience"><img src="https://cdn.simpleicons.org/github/FFE18A" width="38" height="38" alt="GitHub" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/niteshkumar-codlytic"><img src="https://cdn.simpleicons.org/linkedin/F5B942" width="38" height="38" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://youtube.com/@codlytic"><img src="https://cdn.simpleicons.org/youtube/F5B942" width="40" height="40" alt="YouTube" /></a>&nbsp;&nbsp;&nbsp;
   <a href="https://instagram.com/codlytic"><img src="https://cdn.simpleicons.org/instagram/F5B942" width="38" height="38" alt="Instagram" /></a>&nbsp;&nbsp;&nbsp;
   <a href="https://x.com/HeyNiteshh"><img src="https://cdn.simpleicons.org/x/FFE18A" width="38" height="38" alt="X" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://nitesh-datascience.github.io/universe-portfolio/"><img src="https://cdn.simpleicons.org/googlechrome/F5B942" width="38" height="38" alt="Portfolio" /></a>&nbsp;&nbsp;&nbsp;
   <a href="mailto:ns0762005@gmail.com"><img src="https://cdn.simpleicons.org/gmail/F5B942" width="38" height="38" alt="Email" /></a>
 </p>
 
