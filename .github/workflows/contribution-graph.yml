@@ -13,7 +13,6 @@ on:
 
 permissions:
   contents: write
-  read:user
 
 concurrency:
   group: profile-content-writes
