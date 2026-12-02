@@ -59,22 +59,33 @@ HEAD = """
 
 def style(path: Path) -> None:
     svg = path.read_text(encoding="utf-8")
-    # Match the rounded navy-and-gold cards used by Trophy Cabinet and GitHub Signal.
+    # A premium navy panel with restrained gold detailing and a clear title strip.
     if 'id="codlyticSnakeCard"' not in svg:
         svg = re.sub(
             r'(<svg\\b[^>]*>)',
-            r'\\1<rect id="codlyticSnakeCard" x="-16" y="-32" width="880" height="192" rx="16" fill="#080F20" stroke="#806020" stroke-width="1.5"/><path d="M0 -31 H848" stroke="#F5B942" stroke-width="2"/>',
+            r'\\1<defs><linearGradient id="snakeCardBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101D35"/><stop offset=".55" stop-color="#080F20"/><stop offset="1" stop-color="#111A2D"/></linearGradient><linearGradient id="snakeGoldLine"><stop stop-color="#9A6B18"/><stop offset=".5" stop-color="#FFE18A"/><stop offset="1" stop-color="#9A6B18"/></linearGradient></defs><rect id="codlyticSnakeCard" x="-16" y="-32" width="880" height="192" rx="16" fill="url(#snakeCardBg)" stroke="#806020" stroke-width="1.5"/>',
             svg,
             count=1,
         )
     if 'id="pythonScales"' in svg:
         svg = re.sub(r"<defs>.*?</defs>\\s*<style>.*?</style>", DEFS.strip(), svg, count=1, flags=re.S)
-        path.write_text(svg, encoding="utf-8")
-        return
-    svg = svg.replace(">", ">" + DEFS, 1)
-    svg, count = re.subn(r'<rect class="s s0"[^>]*/>', HEAD, svg, count=1)
-    if count != 1:
-        raise SystemExit(f"Could not find moving snake head in {path}")
+    else:
+        svg = svg.replace(">", ">" + DEFS, 1)
+        svg, count = re.subn(r'<rect class="s s0"[^>]*/>', HEAD, svg, count=1)
+        if count != 1:
+            raise SystemExit(f"Could not find moving snake head in {path}")
+    # Draw the title and small glints last so they sit above the animated grid.
+    if 'id="codlyticSnakeHeader"' not in svg:
+        header = '''
+<g id="codlyticSnakeHeader" font-family="Segoe UI, Arial, sans-serif">
+  <path d="M0 -25 H848" stroke="url(#snakeGoldLine)" stroke-opacity=".65" stroke-width="1"/>
+  <circle cx="14" cy="-14" r="2.4" fill="#FFE18A"/>
+  <text x="24" y="-10" fill="#FFE18A" font-size="10" font-weight="700" letter-spacing="2.1">CODLYTIC  /  CONTRIBUTION TRAIL</text>
+  <text x="846" y="-10" fill="#B9C4D8" font-size="8" text-anchor="end" letter-spacing="1.1">KEEP BUILDING</text>
+  <path d="M12 151 H852" stroke="#9A6B18" stroke-opacity=".35" stroke-width=".8"/>
+  <circle cx="852" cy="151" r="2" fill="#F5B942"/>
+</g>'''
+        svg = svg.replace("</svg>", header + "\n</svg>")
     path.write_text(svg, encoding="utf-8")
 
 if __name__ == "__main__":
