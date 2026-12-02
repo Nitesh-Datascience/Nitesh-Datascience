@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="430" viewBox="0 0 1120 430" role="img" aria-labelledby="t d">
+<title id="t">CODLYTIC analytics dashboard</title>
+<desc id="d">Decorative navy and gold dashboard inspired by the supplied reference: dimensional bar chart, central analytics emblem, and segmented technology ring. No fabricated statistics are displayed.</desc>
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0ad"/><stop offset=".48" stop-color="#f3bd4d"/><stop offset="1" stop-color="#956018"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#78e7ff"/><stop offset="1" stop-color="#3474b8"/></linearGradient>
+ <radialGradient id="bg"><stop stop-color="#172742"/><stop offset="1" stop-color="#070d1b"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1120" height="430" rx="24" fill="url(#bg)"/><rect x="1" y="1" width="1118" height="428" rx="23" fill="none" stroke="#8e6a2d"/>
+<path d="M22 2H1098" stroke="url(#gold)" stroke-width="3"/>
+<g font-family="Arial,sans-serif">
+ <text x="34" y="43" fill="#ffe5a0" font-size="17" font-weight="700" letter-spacing="3">CODLYTIC / ANALYTICS CORE</text>
+ <text x="1084" y="43" text-anchor="end" fill="#91a6c6" font-size="11" letter-spacing="2">DATA · CODE · INSIGHT</text>
+ <!-- histogram panel -->
+ <rect x="28" y="68" width="390" height="326" rx="18" fill="#0c172a" stroke="#31435f"/>
+ <text x="52" y="102" fill="#e9eef8" font-size="14" font-weight="700" letter-spacing="2">ACTIVITY MATRIX</text>
+ <g stroke="#2d405d" stroke-width="1" opacity=".8"><path d="M58 330H388M58 280H388M58 230H388M58 180H388"/></g>
+ <g>
+  <path d="M72 330V255L91 244V330Z" fill="#8e5f18"/><path d="M91 244L109 255V330H91Z" fill="#d59a35"/><path d="M72 255L91 244L109 255L90 267Z" fill="#ffe18a"/>
+  <path d="M126 330V205L145 194V330Z" fill="#8e5f18"/><path d="M145 194L163 205V330H145Z" fill="#d59a35"/><path d="M126 205L145 194L163 205L144 217Z" fill="#ffe18a"/>
+  <path d="M180 330V226L199 215V330Z" fill="#245c86"/><path d="M199 215L217 226V330H199Z" fill="#398dc0"/><path d="M180 226L199 215L217 226L198 238Z" fill="#8ce8ff"/>
+  <path d="M234 330V158L253 147V330Z" fill="#8e5f18"/><path d="M253 147L271 158V330H253Z" fill="#d59a35"/><path d="M234 158L253 147L271 158L252 170Z" fill="#ffe18a"/>
+  <path d="M288 330V185L307 174V330Z" fill="#245c86"/><path d="M307 174L325 185V330H307Z" fill="#398dc0"/><path d="M288 185L307 174L325 185L306 197Z" fill="#8ce8ff"/>
+  <path d="M342 330V125L361 114V330Z" fill="#8e5f18"/><path d="M361 114L379 125V330H361Z" fill="#d59a35"/><path d="M342 125L361 114L379 125L360 137Z" fill="#ffe18a"/>
+ </g>
+ <text x="58" y="365" fill="#879ab8" font-size="10" letter-spacing="1">VISUAL ACTIVITY PROFILE</text>
+ <!-- center emblem -->
+ <circle cx="568" cy="230" r="139" fill="#0b1528" stroke="#31445f" stroke-width="2"/>
+ <circle cx="568" cy="230" r="116" fill="none" stroke="#c28b32" stroke-opacity=".3" stroke-width="2" stroke-dasharray="3 9"/>
+ <circle cx="568" cy="230" r="91" fill="none" stroke="url(#gold)" stroke-width="10" stroke-dasharray="410 162" transform="rotate(-90 568 230)" filter="url(#glow)"/>
+ <circle cx="568" cy="230" r="72" fill="#101f36" stroke="#526783"/>
+ <text x="568" y="217" fill="#ffe5a0" font-size="19" font-weight="800" text-anchor="middle" letter-spacing="2">CODLYTIC</text>
+ <text x="568" y="245" fill="#9fb3d0" font-size="11" text-anchor="middle" letter-spacing="2">DATA SIGNAL</text>
+ <path d="M526 269H610" stroke="url(#gold)" stroke-width="2"/>
+ <text x="568" y="291" fill="#78dfff" font-size="10" text-anchor="middle" letter-spacing="2">ANALYZE · BUILD</text>
+ <!-- donut -->
+ <rect x="718" y="68" width="374" height="326" rx="18" fill="#0c172a" stroke="#31435f"/>
+ <text x="744" y="102" fill="#e9eef8" font-size="14" font-weight="700" letter-spacing="2">TECH ECOSYSTEM</text>
+ <circle cx="905" cy="224" r="100" fill="none" stroke="#233650" stroke-width="27"/>
+ <circle cx="905" cy="224" r="100" fill="none" stroke="url(#gold)" stroke-width="27" stroke-dasharray="155 473" transform="rotate(-90 905 224)" filter="url(#glow)"/>
+ <circle cx="905" cy="224" r="100" fill="none" stroke="url(#blue)" stroke-width="27" stroke-dasharray="116 512" stroke-dashoffset="-165" transform="rotate(-90 905 224)"/>
+ <circle cx="905" cy="224" r="100" fill="none" stroke="#b9a0ff" stroke-width="27" stroke-dasharray="90 538" stroke-dashoffset="-291" transform="rotate(-90 905 224)"/>
+ <circle cx="905" cy="224" r="100" fill="none" stroke="#df9c56" stroke-width="27" stroke-dasharray="68 560" stroke-dashoffset="-390" transform="rotate(-90 905 224)"/>
+ <circle cx="905" cy="224" r="68" fill="#101f36"/>
+ <text x="905" y="220" fill="#ffe5a0" font-size="14" font-weight="700" text-anchor="middle">TECH</text>
+ <text x="905" y="242" fill="#9fb3d0" font-size="11" text-anchor="middle">STACK</text>
+ <g font-size="10" fill="#aebbd0"><circle cx="763" cy="354" r="5" fill="#f3bd4d"/><text x="775" y="358">DATA</text><circle cx="844" cy="354" r="5" fill="#78dfff"/><text x="856" y="358">CODE</text><circle cx="923" cy="354" r="5" fill="#b9a0ff"/><text x="935" y="358">AI / ML</text><circle cx="1014" cy="354" r="5" fill="#df9c56"/><text x="1026" y="358">BI</text></g>
+</g></svg>
