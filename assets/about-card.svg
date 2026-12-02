@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
 <title id="title">About Nitesh Kumar — CODLYTIC</title>
-<desc id="desc">Transparent CODLYTIC profile section matching the cyan and violet banner, with a bold introduction on the left and orbiting skill nodes on the right.</desc>
+<desc id="desc">Transparent CODLYTIC profile section matching the gold and navy theme, with a bold introduction on the left and orbiting skill nodes on the right.</desc>
 <defs>
  <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f5b942"/><stop offset=".55" stop-color="#ffcf5a"/><stop offset="1" stop-color="#ffe18a"/></linearGradient>
  <radialGradient id="blue"><stop stop-color="#f5a623" stop-opacity=".22"/><stop offset="1" stop-color="#f5a623" stop-opacity="0"/></radialGradient>
- <radialGradient id="violet"><stop stop-color="#a58aff" stop-opacity=".18"/><stop offset="1" stop-color="#a58aff" stop-opacity="0"/></radialGradient>
+ <radialGradient id="violet"><stop stop-color="#f5b942" stop-opacity=".18"/><stop offset="1" stop-color="#f5b942" stop-opacity="0"/></radialGradient>
  <filter id="soft"><feGaussianBlur stdDeviation="13"/></filter>
 </defs>
 <circle cx="945" cy="178" r="190" fill="url(#blue)" filter="url(#soft)"/>
-<circle cx="1085" cy="88" r="120" fill="url(#violet)" filter="url(#soft)"/>
+<circle cx="1085" cy="88" r="120" fill="url(#goldGlow)" filter="url(#soft)"/>
 <path d="M54 48h54" stroke="#f5b942" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
 <circle cx="119" cy="48" r="2.5" fill="#f5a623"/>
 <text x="54" y="87" fill="#9eb1cb" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="4">ABOUT / THE PERSON BEHIND CODLYTIC</text>
