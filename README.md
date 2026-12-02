@@ -33,6 +33,12 @@
   <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/codlytic-analytics-core.svg?v=1" alt="CODLYTIC 3D-style activity histogram, central data signal and technology donut dashboard" width="100%" />
 </p>
 
+## ✦ CURRENT STREAK & CONTRIBUTION OVERVIEW
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/contribution-overview.svg?v=4" alt="Total contributions, current streak, longest streak and yearly contribution heatmap" width="100%" />
+</p>
+
 ## ✦ FEATURED PROJECTS
 
 <p align="center">
@@ -62,12 +68,6 @@
   <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/github-signal.svg?v=1" alt="GitHub public statistics and primary repository languages" width="100%" />
 </p>
 
-
-## ✦ CURRENT STREAK & CONTRIBUTION OVERVIEW
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/contribution-overview.svg?v=3" alt="Total contributions, current streak, longest streak and yearly contribution heatmap" width="100%" />
-</p>
 
 ## ✦ CONTRIBUTION ACTIVITY
 
