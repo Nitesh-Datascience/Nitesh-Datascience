@@ -57,28 +57,22 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nitesh-Datascience&layout=compact&hide_border=true&bg_color=080F20&title_color=F5B942&text_color=D8E1F0" alt="Most used programming languages" width="49%" />
 </p>
 
-## ✦ GITHUB ACTIVITY
+## ✦ GITHUB PUBLIC STATS
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/neon-terminal/metrics.svg?v=4" alt="GitHub statistics and language overview" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/neon-terminal/metrics.svg?v=4" alt="GitHub public repository statistics and language overview" width="100%" />
 </p>
 
+## ✦ CONTRIBUTION OVERVIEW
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/profile/streak.svg?v=12" alt="GitHub contribution streak" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/contribution-overview.svg?v=1" alt="Live contribution totals, current streak, longest streak and yearly heatmap" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/Nitesh-Datascience" alt="Live GitHub contribution calendar for Nitesh-Datascience" width="100%" />
-</p>
+## ✦ CONTRIBUTION ACTIVITY
 
 <p align="center">
-  <sub>Live original green contribution calendar · GitHub-style activity squares</sub>
-</p>
-
-## ✦ 2D CONTRIBUTION GRAPH
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/contribution-line-graph.svg?v=5" alt="2D weekly GitHub contribution graph and trend line" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/contribution-activity.svg?v=1" alt="Live weekly GitHub contribution activity bar chart" width="100%" />
 </p>
 
 ## ✦ 3D CONTRIBUTION GRAPH
