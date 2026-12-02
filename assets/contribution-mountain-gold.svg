@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="360" viewBox="0 0 1120 360" role="img" aria-labelledby="t d">
+<title id="t">CODLYTIC golden 3D contribution landscape</title>
+<desc id="d">Decorative golden three-dimensional mountain landscape representing a year of coding activity. It is a visual motif, not a numeric contribution scale.</desc>
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#111d35"/><stop offset="1" stop-color="#070d1b"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0a8"/><stop offset=".45" stop-color="#eab543"/><stop offset="1" stop-color="#805014"/></linearGradient>
+ <linearGradient id="side" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d99b2b"/><stop offset="1" stop-color="#49300f"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1120" height="360" rx="20" fill="url(#bg)"/><rect x="1" y="1" width="1118" height="358" rx="19" fill="none" stroke="#72551f"/>
+<text x="34" y="42" fill="#ffe18a" font-family="Arial" font-size="18" font-weight="700" letter-spacing="2">CODLYTIC / CONTRIBUTION LANDSCAPE</text>
+<text x="1084" y="42" text-anchor="end" fill="#91a3c2" font-family="Arial" font-size="11">GOLDEN 3D VISUAL</text>
+<g opacity=".25" stroke="#53617b" stroke-width="1"><path d="M70 90H1050M70 140H1050M70 190H1050M70 240H1050M70 290H1050"/></g>
+<g transform="translate(100 70)" filter="url(#glow)">
+ <path d="M0 220L70 188 125 195 190 125 250 157 320 85 380 135 450 55 510 112 575 72 635 140 700 100 760 155 820 118 900 220Z" fill="url(#gold)" stroke="#ffe18a" stroke-width="2"/>
+ <path d="M0 220L70 188 125 195 190 125 250 157 320 85 380 135 450 55 510 112 575 72 635 140 700 100 760 155 820 118 900 220L900 250H0Z" fill="url(#side)" opacity=".95"/>
+ <path d="M70 188L125 195 190 125 250 157 320 85 380 135 450 55 510 112 575 72 635 140 700 100 760 155 820 118" fill="none" stroke="#fff0a8" stroke-width="3" stroke-linejoin="round"/>
+ <g stroke="#ffe18a" stroke-opacity=".5" fill="none"><path d="M70 188L70 220M190 125L190 220M320 85L320 220M450 55L450 220M575 72L575 220M700 100L700 220M820 118L820 220"/></g>
+</g>
+<g fill="#ffe18a" font-family="Arial" font-size="11"><text x="100" y="330">DEC</text><text x="325" y="330">MAR</text><text x="550" y="330">JUN</text><text x="775" y="330">SEP</text><text x="1000" y="330">DEC</text></g>
+<text x="560" y="350" text-anchor="middle" fill="#7f91b0" font-family="Arial" font-size="9">Decorative activity terrain · Not a numeric contribution scale</text>
+</svg>
