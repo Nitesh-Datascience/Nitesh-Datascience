@@ -104,11 +104,11 @@
 ## ✦ LET'S CONNECT
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/niteshkumar-codlytic"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="34" height="34" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://youtube.com/@codlytic"><img src="https://cdn.simpleicons.org/youtube/FF0033" width="38" height="38" alt="YouTube" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://instagram.com/codlytic"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="38" height="38" alt="Instagram" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://x.com/HeyNiteshh"><img src="https://cdn.simpleicons.org/x/FFFFFF" width="38" height="38" alt="X" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="mailto:ns0762005@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="38" height="38" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/niteshkumar-codlytic"><img src="https://cdn.simpleicons.org/linkedin/F5B942" width="34" height="34" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://youtube.com/@codlytic"><img src="https://cdn.simpleicons.org/youtube/F5B942" width="38" height="38" alt="YouTube" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://instagram.com/codlytic"><img src="https://cdn.simpleicons.org/instagram/F5B942" width="38" height="38" alt="Instagram" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/HeyNiteshh"><img src="https://cdn.simpleicons.org/x/FFE18A" width="38" height="38" alt="X" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="mailto:ns0762005@gmail.com"><img src="https://cdn.simpleicons.org/gmail/F5B942" width="38" height="38" alt="Email" /></a>
 </p>
 
 <p align="center"><strong>BUILD · LEARN · ANALYZE · INNOVATE</strong></p>
