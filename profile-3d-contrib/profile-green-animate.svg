@@ -8,8 +8,8 @@
 .stroke-weak { stroke: gray; }
 .radar {
 stroke-width: 4px;
-stroke: #47a042;
-fill: #47a042;
+stroke: #f5b942;
+fill: #f5b942;
 fill-opacity: 0.5;
 }
 .cont-top-0 { fill: rgb(239, 239, 239); }
