@@ -18,7 +18,7 @@
 ## ✦ ABOUT ME
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/about-card.svg?v=5" alt="About Nitesh Kumar — CODLYTIC" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/about-card.svg?v=6" alt="About Nitesh Kumar — CODLYTIC" width="100%" />
 </p>
 
 ## ✦ TECHNICAL TOOLKIT
@@ -114,5 +114,5 @@
 <p align="center"><strong>BUILD · LEARN · ANALYZE · INNOVATE</strong></p>
 <p align="center"><img src="https://komarev.com/ghpvc/?username=Nitesh-Datascience&style=for-the-badge&color=9A6B18&label=PROFILE+VISITS" alt="Profile visits" /></p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/footer-neon.svg?v=6" alt="CODLYTIC — Data, Code, Innovate" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/footer-neon.svg?v=7" alt="CODLYTIC — Data, Code, Innovate" width="100%" />
 </p>
