@@ -27,6 +27,12 @@
   <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/codlytic-skills-orbit.svg?v=1" alt="CODLYTIC technical toolkit" width="100%" />
 </p>
 
+## ✦ ANALYTICS DASHBOARD
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/codlytic-analytics-core.svg?v=1" alt="CODLYTIC 3D-style activity histogram, central data signal and technology donut dashboard" width="100%" />
+</p>
+
 ## ✦ FEATURED PROJECTS
 
 <p align="center">
