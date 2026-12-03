@@ -68,7 +68,7 @@ def style(path: Path) -> None:
             count=1,
         )
     if 'id="pythonScales"' in svg:
-        svg = re.sub(r"<defs>.*?</defs>\\s*<style>.*?</style>", DEFS.strip(), svg, count=1, flags=re.S)
+        svg = re.sub(r"<defs>.*?</defs>\s*<style>.*?</style>", DEFS.strip(), svg, count=1, flags=re.S)
     else:
         svg = svg.replace(">", ">" + DEFS, 1)
         svg, count = re.subn(r'<rect class="s s0"[^>]*/>', HEAD, svg, count=1)
