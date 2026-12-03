@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/Nitesh-Datascience"><img src="https://img.shields.io/badge/GITHUB-0B1728?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://nitesh-datascience.github.io/portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-9A6B18?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://codlytic-galaxy-portfolio.vercel.app/"><img src="https://img.shields.io/badge/GALAXY_PORTFOLIO-9A6B18?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Codlytic Galaxy Portfolio" /></a>
   <a href="https://www.linkedin.com/in/niteshkumar-codlytic"><img src="https://img.shields.io/badge/LINKEDIN-8A641E?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
@@ -104,6 +104,7 @@
 ## ✦ EXPLORE MY WORK
 
 <p align="center">
+  <a href="https://codlytic-galaxy-portfolio.vercel.app/"><img src="https://img.shields.io/badge/CODLYTIC_GALAXY-18233A?style=for-the-badge&logo=googlechrome&logoColor=FFE18A" alt="Codlytic Galaxy Portfolio" /></a>
   <a href="https://nitesh-datascience.github.io/universe-portfolio/"><img src="https://img.shields.io/badge/UNIVERSE_PORTFOLIO-18233A?style=for-the-badge&logo=googlechrome&logoColor=72E7FF" alt="Universe Portfolio" /></a>
   <a href="https://nitesh-datascience.github.io/portfolio/"><img src="https://img.shields.io/badge/MAIN_PORTFOLIO-18233A?style=for-the-badge&logo=googlechrome&logoColor=FFE18A" alt="Main Portfolio" /></a>
   <a href="https://nitesh-datascience.github.io/Nitesh-Tree-Portfolio/"><img src="https://img.shields.io/badge/TREE_PORTFOLIO-18233A?style=for-the-badge&logo=googlechrome&logoColor=F5B942" alt="Tree Portfolio" /></a>
@@ -117,6 +118,7 @@
   <a href="https://youtube.com/@codlytic"><img src="https://cdn.simpleicons.org/youtube/F5B942" width="40" height="40" alt="YouTube" /></a>&nbsp;&nbsp;&nbsp;
   <a href="https://instagram.com/codlytic"><img src="https://cdn.simpleicons.org/instagram/F5B942" width="38" height="38" alt="Instagram" /></a>&nbsp;&nbsp;&nbsp;
   <a href="https://x.com/HeyNiteshh"><img src="https://cdn.simpleicons.org/x/FFE18A" width="38" height="38" alt="X" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.facebook.com/share/1J7a5fWJVQ/"><img src="https://cdn.simpleicons.org/facebook/FFE18A" width="38" height="38" alt="Facebook" /></a>&nbsp;&nbsp;&nbsp;
   <a href="https://nitesh-datascience.github.io/universe-portfolio/"><img src="https://cdn.simpleicons.org/googlechrome/F5B942" width="38" height="38" alt="Portfolio" /></a>&nbsp;&nbsp;&nbsp;
   <a href="mailto:ns0762005@gmail.com"><img src="https://cdn.simpleicons.org/gmail/F5B942" width="38" height="38" alt="Email" /></a>
 </p>
