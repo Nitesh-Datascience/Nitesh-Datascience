@@ -24,7 +24,7 @@
 <circle class="orbit1" cx="172" cy="207" r="132" fill="none" stroke="url(#violet)" stroke-width="2.4" filter="url(#softGlow)"/>
 <ellipse class="orbit2" cx="172" cy="207" rx="151" ry="119" fill="none" stroke="#9b7cff" stroke-opacity=".68" stroke-width="1.5" stroke-dasharray="3 9"/>
 <circle cx="172" cy="207" r="113" fill="#0d1025" stroke="#c4b5fd" stroke-width="2.5" filter="url(#softGlow)"/>
-<image href="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/nitesh-profile-photo.jpg" x="68" y="103" width="208" height="208" clip-path="url(#portrait)" preserveAspectRatio="xMidYMid slice"/>
+<image href="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/nitesh-profile-photo.png.png" x="68" y="103" width="208" height="208" clip-path="url(#portrait)" preserveAspectRatio="xMidYMid slice"/>
 <circle cx="172" cy="207" r="104" fill="none" stroke="#d8c8ff" stroke-opacity=".9" stroke-width="2"/>
 <g fill="#d9c7ff" filter="url(#softGlow)">
 <circle class="p" cx="172" cy="62" r="3.5"/><circle class="p p2" cx="302" cy="145" r="3"/><circle class="p p3" cx="286" cy="291" r="4"/><circle class="p p4" cx="73" cy="321" r="3"/><circle class="p p5" cx="31" cy="178" r="4"/><circle class="p p3" cx="225" cy="79" r="2.5"/><circle class="p p4" cx="45" cy="265" r="2.5"/><circle class="p p2" cx="315" cy="229" r="2.5"/>
