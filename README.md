@@ -1,6 +1,6 @@
 <!-- CODLYTIC | Visual GitHub Profile -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/codlytic-galaxy-hero.svg?v=3" alt="Nitesh Kumar — CODLYTIC" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/codlytic-galaxy-hero.svg?v=4" alt="Nitesh Kumar — CODLYTIC" width="100%" />
 </p>
 
 <p align="center">
@@ -113,14 +113,14 @@
 ## ✦ LET'S CONNECT
 
 <p align="center">
-  <a href="https://github.com/Nitesh-Datascience"><img src="https://cdn.simpleicons.org/github/FFE18A" width="38" height="38" alt="GitHub" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/niteshkumar-codlytic"><img src="https://cdn.simpleicons.org/linkedin/F5B942" width="38" height="38" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://youtube.com/@codlytic"><img src="https://cdn.simpleicons.org/youtube/F5B942" width="40" height="40" alt="YouTube" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://instagram.com/codlytic"><img src="https://cdn.simpleicons.org/instagram/F5B942" width="38" height="38" alt="Instagram" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://x.com/HeyNiteshh"><img src="https://cdn.simpleicons.org/x/FFE18A" width="38" height="38" alt="X" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.facebook.com/share/1J7a5fWJVQ/"><img src="https://cdn.simpleicons.org/facebook/FFE18A" width="38" height="38" alt="Facebook" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://nitesh-datascience.github.io/universe-portfolio/"><img src="https://cdn.simpleicons.org/googlechrome/F5B942" width="38" height="38" alt="Portfolio" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="mailto:ns0762005@gmail.com"><img src="https://cdn.simpleicons.org/gmail/F5B942" width="38" height="38" alt="Email" /></a>
+  <a href="https://github.com/Nitesh-Datascience"><img src="https://img.shields.io/badge/GitHub-18233A?style=for-the-badge&logo=github&logoColor=FFE18A" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/niteshkumar-codlytic"><img src="https://img.shields.io/badge/LinkedIn-18233A?style=for-the-badge&logo=linkedin&logoColor=F5B942" alt="LinkedIn" /></a>
+  <a href="https://youtube.com/@codlytic"><img src="https://img.shields.io/badge/YouTube-18233A?style=for-the-badge&logo=youtube&logoColor=F5B942" alt="YouTube" /></a>
+  <a href="https://instagram.com/codlytic"><img src="https://img.shields.io/badge/Instagram-18233A?style=for-the-badge&logo=instagram&logoColor=F5B942" alt="Instagram" /></a>
+  <a href="https://x.com/HeyNiteshh"><img src="https://img.shields.io/badge/X-18233A?style=for-the-badge&logo=x&logoColor=FFE18A" alt="X" /></a>
+  <a href="https://www.facebook.com/share/1J7a5fWJVQ/"><img src="https://img.shields.io/badge/Facebook-18233A?style=for-the-badge&logo=facebook&logoColor=FFE18A" alt="Facebook" /></a>
+  <a href="https://nitesh-datascience.github.io/universe-portfolio/"><img src="https://img.shields.io/badge/Portfolio-18233A?style=for-the-badge&logo=googlechrome&logoColor=F5B942" alt="Portfolio" /></a>
+  <a href="mailto:ns0762005@gmail.com"><img src="https://img.shields.io/badge/Email-18233A?style=for-the-badge&logo=gmail&logoColor=F5B942" alt="Email" /></a>
 </p>
 
 <p align="center"><strong>BUILD · LEARN · ANALYZE · INNOVATE</strong></p>
