@@ -24,6 +24,8 @@
 <circle class="orbit1" cx="172" cy="207" r="132" fill="none" stroke="url(#violet)" stroke-width="2.4" filter="url(#softGlow)"/>
 <ellipse class="orbit2" cx="172" cy="207" rx="151" ry="119" fill="none" stroke="#9b7cff" stroke-opacity=".68" stroke-width="1.5" stroke-dasharray="3 9"/>
 <circle cx="172" cy="207" r="113" fill="#0d1025" stroke="#c4b5fd" stroke-width="2.5" filter="url(#softGlow)"/>
+<circle cx="172" cy="207" r="104" fill="#241b43"/>
+<text x="172" y="225" text-anchor="middle" font-family="Arial,sans-serif" font-size="58" font-weight="800" fill="#d8c8ff" letter-spacing="2">NK</text>
 <image href="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/nitesh-profile-photo.png.png?v=3" x="68" y="103" width="208" height="208" clip-path="url(#portrait)" preserveAspectRatio="xMidYMid slice"/>
 <circle cx="172" cy="207" r="104" fill="none" stroke="#d8c8ff" stroke-opacity=".9" stroke-width="2"/>
 <g fill="#d9c7ff" filter="url(#softGlow)">
