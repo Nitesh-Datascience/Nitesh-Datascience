@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="t d">
 <title id="t">Nitesh Kumar — CODLYTIC</title>
-<desc id="d">Dark navy profile banner with a real portrait inside a glowing violet orb, animated orbit rings and drifting particles.</desc>
+<desc id="d">Dark navy profile banner with NK initials inside a glowing violet orb, animated orbit rings and drifting particles.</desc>
 <style>
 @keyframes spin{to{transform:rotate(360deg)}} @keyframes reverse{to{transform:rotate(-360deg)}}
 @keyframes twinkle{0%,100%{opacity:.22;transform:scale(.65)}50%{opacity:1;transform:scale(1.35)}}
@@ -26,7 +26,6 @@
 <circle cx="172" cy="207" r="113" fill="#0d1025" stroke="#c4b5fd" stroke-width="2.5" filter="url(#softGlow)"/>
 <circle cx="172" cy="207" r="104" fill="#241b43"/>
 <text x="172" y="225" text-anchor="middle" font-family="Arial,sans-serif" font-size="58" font-weight="800" fill="#d8c8ff" letter-spacing="2">NK</text>
-<image href="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/nitesh-profile-photo.png.png?v=3" x="68" y="103" width="208" height="208" clip-path="url(#portrait)" preserveAspectRatio="xMidYMid slice"/>
 <circle cx="172" cy="207" r="104" fill="none" stroke="#d8c8ff" stroke-opacity=".9" stroke-width="2"/>
 <g fill="#d9c7ff" filter="url(#softGlow)">
 <circle class="p" cx="172" cy="62" r="3.5"/><circle class="p p2" cx="302" cy="145" r="3"/><circle class="p p3" cx="286" cy="291" r="4"/><circle class="p p4" cx="73" cy="321" r="3"/><circle class="p p5" cx="31" cy="178" r="4"/><circle class="p p3" cx="225" cy="79" r="2.5"/><circle class="p p4" cx="45" cy="265" r="2.5"/><circle class="p p2" cx="315" cy="229" r="2.5"/>
