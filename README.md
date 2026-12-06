@@ -36,7 +36,7 @@
 ## ✦ CURRENT STREAK & CONTRIBUTION OVERVIEW
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/contribution-overview.svg?v=4" alt="Total contributions, current streak, longest streak and yearly contribution heatmap" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/contribution-overview.svg?v=5" alt="Total contributions, current streak, longest streak and yearly contribution heatmap" width="100%" />
 </p>
 
 ## ✦ FEATURED PROJECTS
