@@ -18,13 +18,13 @@
 ## ✦ ABOUT ME
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/about-card.svg?v=6" alt="About Nitesh Kumar — CODLYTIC" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/about-card.svg?v=7" alt="About Nitesh Kumar — CODLYTIC" width="100%" />
 </p>
 
 ## ✦ TECHNICAL TOOLKIT
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/codlytic-skills-orbit.svg?v=1" alt="CODLYTIC technical toolkit" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/codlytic-skills-orbit.svg?v=2" alt="CODLYTIC technical toolkit" width="100%" />
 </p>
 
 ## ✦ ANALYTICS DASHBOARD
