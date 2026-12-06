@@ -37,14 +37,6 @@
       "origin": "curated"
     },
     {
-      "title": "APL Logistics Analytics",
-      "summary": "Delivery performance and delay-risk reporting; access required.",
-      "demo": "https://https---appcom-nitesh-datascience-apllogistics-464avyacan3btze.streamlit.app/",
-      "repository": "Nitesh-Datascience/https---github.com-Nitesh-Datascience-APL_Logistics",
-      "origin": "curated",
-      "access": "restricted"
-    },
-    {
       "title": "Nassau Candy Profitability",
       "summary": "Product economics, margin risk and division performance.",
       "demo": "https://87v6ndywgm2xvutswekgjm.streamlit.app/",
