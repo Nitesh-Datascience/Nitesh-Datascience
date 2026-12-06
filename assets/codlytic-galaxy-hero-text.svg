@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" role="img" aria-labelledby="t d">
+<title id="t">Nitesh Kumar — CODLYTIC</title>
+<desc id="d">Animated purple galaxy banner for Nitesh Kumar, featuring data and technology themes.</desc>
+<style>
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes reverse{to{transform:rotate(-360deg)}}@keyframes twinkle{0%,100%{opacity:.2;transform:scale(.65)}50%{opacity:1;transform:scale(1.3)}}@keyframes breathe{0%,100%{opacity:.4}50%{opacity:.9}}
+.orbit1{transform-origin:720px 210px;animation:spin 28s linear infinite}.orbit2{transform-origin:720px 210px;animation:reverse 36s linear infinite}
+.star{transform-box:fill-box;transform-origin:center;animation:twinkle 2.8s ease-in-out infinite}.s2{animation-delay:.5s}.s3{animation-delay:1s}.s4{animation-delay:1.5s}.s5{animation-delay:2s}.glow{animation:breathe 4s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.orbit1,.orbit2,.star,.glow{animation:none}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10142d"/><stop offset=".55" stop-color="#171333"/><stop offset="1" stop-color="#080d1d"/></linearGradient>
+<linearGradient id="violet"><stop stop-color="#e4d7ff"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#7046d6"/></linearGradient>
+<radialGradient id="nebula"><stop stop-color="#9b6cff" stop-opacity=".25"/><stop offset="1" stop-color="#7046d6" stop-opacity="0"/></radialGradient>
+<filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="900" height="430" rx="22" fill="url(#bg)"/>
+<ellipse cx="710" cy="220" rx="270" ry="210" fill="url(#nebula)" class="glow"/>
+<path d="M0 350Q220 290 430 365T900 330" fill="none" stroke="#9b7cff" stroke-opacity=".14" stroke-width="2"/>
+<g fill="#d9c7ff" filter="url(#glow)">
+<circle class="star" cx="42" cy="56" r="2.8"/><circle class="star s2" cx="245" cy="45" r="2.2"/><circle class="star s3" cx="420" cy="70" r="3"/><circle class="star s4" cx="560" cy="35" r="2.2"/><circle class="star s5" cx="850" cy="82" r="3"/><circle class="star s2" cx="80" cy="310" r="2.5"/><circle class="star s3" cx="330" cy="390" r="2.4"/><circle class="star s4" cx="505" cy="330" r="2.8"/><circle class="star s5" cx="835" cy="360" r="2.2"/>
+</g>
+<g font-family="Arial,sans-serif">
+<text x="62" y="98" fill="#bca7ff" font-size="14" font-weight="700" letter-spacing="5">DATA • TECHNOLOGY • INNOVATION</text>
+<text x="58" y="177" fill="#f5f1ff" font-size="57" font-weight="800">NITESH KUMAR</text>
+<text x="62" y="225" fill="url(#violet)" font-size="27" font-weight="800" letter-spacing="8">[ CODLYTIC ]</text>
+<text x="62" y="269" fill="#c6c9e3" font-size="17" letter-spacing="1.2">DATA ANALYST  ·  PYTHON  ·  SQL  ·  BI</text>
+<text x="62" y="307" fill="#9299bd" font-size="14">Building practical analytics, AI and machine-learning projects</text>
+<g transform="translate(62 342)" font-size="11" font-weight="700">
+<rect width="108" height="32" rx="16" fill="#8b5cf6" fill-opacity=".14" stroke="#a78bfa"/><text x="54" y="21" fill="#d8c8ff" text-anchor="middle">PYTHON</text>
+<rect x="120" width="82" height="32" rx="16" fill="#8b5cf6" fill-opacity=".14" stroke="#a78bfa"/><text x="161" y="21" fill="#d8c8ff" text-anchor="middle">SQL</text>
+<rect x="214" width="112" height="32" rx="16" fill="#8b5cf6" fill-opacity=".14" stroke="#a78bfa"/><text x="270" y="21" fill="#d8c8ff" text-anchor="middle">POWER BI</text>
+<rect x="338" width="178" height="32" rx="16" fill="#8b5cf6" fill-opacity=".14" stroke="#a78bfa"/><text x="427" y="21" fill="#d8c8ff" text-anchor="middle">MACHINE LEARNING</text>
+</g></g>
+<g class="orbit1" fill="none" stroke="url(#violet)" stroke-width="2" filter="url(#glow)"><ellipse cx="720" cy="210" rx="142" ry="70"/><ellipse cx="720" cy="210" rx="142" ry="70" transform="rotate(60 720 210)"/></g>
+<g class="orbit2" fill="none" stroke="#b79aff" stroke-opacity=".65" stroke-width="1.5" stroke-dasharray="4 9"><ellipse cx="720" cy="210" rx="170" ry="105"/></g>
+<circle cx="720" cy="210" r="43" fill="#241b43" stroke="#c4b5fd" stroke-width="2" filter="url(#glow)"/>
+<text x="720" y="218" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="800" fill="#d8c8ff">AI</text>
+<g fill="#d9c7ff" filter="url(#glow)"><circle cx="720" cy="40" r="4"/><circle cx="890" cy="210" r="4"/><circle cx="550" cy="210" r="4"/><circle cx="720" cy="380" r="4"/></g>
+</svg>
