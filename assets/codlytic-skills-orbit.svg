@@ -1,53 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="570" viewBox="0 0 1200 570" role="img" aria-labelledby="title desc">
-<title id="title">CODLYTIC Technical Toolkit</title>
-<desc id="desc">A polished dark navy technical toolkit dashboard with clearly grouped programming, data analytics, and AI and machine learning skills.</desc>
+<title id="title">CODLYTIC Technology Orbits</title>
+<desc id="desc">A refined wide-format technology orbit illustration with slim elliptical paths and compact flat skill labels.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111d35"/><stop offset=".55" stop-color="#091426"/><stop offset="1" stop-color="#10152b"/></linearGradient>
- <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe5a0"/><stop offset="1" stop-color="#d99532"/></linearGradient>
- <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9cf2ff"/><stop offset="1" stop-color="#3caecb"/></linearGradient>
- <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9caff"/><stop offset="1" stop-color="#8668e8"/></linearGradient>
- <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur in="SourceAlpha" stdDeviation="8"/><feOffset dy="5"/><feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101d35"/><stop offset=".55" stop-color="#091426"/><stop offset="1" stop-color="#17172e"/></linearGradient>
+ <linearGradient id="gold"><stop stop-color="#d99a38"/><stop offset="1" stop-color="#ffe4a1"/></linearGradient>
+ <linearGradient id="cyan"><stop stop-color="#45c9e5"/><stop offset="1" stop-color="#a0edff"/></linearGradient>
+ <linearGradient id="violet"><stop stop-color="#8874e9"/><stop offset="1" stop-color="#d2c4ff"/></linearGradient>
+ <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<rect width="1200" height="570" rx="26" fill="url(#bg)" stroke="#d9a441" stroke-opacity=".42"/>
-<path d="M0 155H1200" stroke="#9eb5d6" stroke-opacity=".13"/>
-<g fill="#d8e9ff" opacity=".65"><circle cx="1090" cy="65" r="2"/><circle cx="1120" cy="92" r="1.3"/><circle cx="1040" cy="110" r="1.4"/><circle cx="88" cy="500" r="1.5"/><circle cx="1100" cy="500" r="1.4"/></g>
-<text x="58" y="58" fill="#f5c65d" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="4">CODLYTIC / TECHNICAL TOOLKIT</text>
-<text x="56" y="112" fill="#f6f8ff" font-family="Arial,sans-serif" font-size="39" font-weight="800">Tools I Use to Build with Data</text>
-<text x="59" y="139" fill="#9fb3ce" font-family="Arial,sans-serif" font-size="15">A focused collection across programming, analytics and intelligent systems.</text>
-<!-- category panels -->
-<g filter="url(#shadow)">
- <rect x="55" y="185" width="345" height="300" rx="20" fill="#14243b" stroke="#55c6e2" stroke-opacity=".55"/>
- <rect x="427" y="185" width="345" height="300" rx="20" fill="#18243a" stroke="#e0ad4c" stroke-opacity=".58"/>
- <rect x="799" y="185" width="345" height="300" rx="20" fill="#201d3c" stroke="#a995ff" stroke-opacity=".58"/>
+<rect width="1200" height="570" rx="24" fill="url(#bg)" stroke="#d9aa56" stroke-opacity=".48"/>
+<g fill="#dceaff" opacity=".58"><circle cx="74" cy="175" r="1.5"/><circle cx="1120" cy="140" r="1.4"/><circle cx="1060" cy="475" r="1.4"/><circle cx="155" cy="480" r="1.2"/><circle cx="940" cy="66" r="1.2"/><circle cx="300" cy="95" r="1"/></g>
+<text x="54" y="53" fill="#f3c66b" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="4">CODLYTIC  /  TECHNICAL TOOLKIT</text>
+<text x="54" y="99" fill="#f5f7ff" font-family="Arial,sans-serif" font-size="34" font-weight="800">TECHNOLOGY ORBITS</text>
+<text x="56" y="126" fill="#9fb3ce" font-family="Arial,sans-serif" font-size="14">Tools and skills connected through one creative workflow</text>
+<path d="M54 148H1146" stroke="#9fb5d6" stroke-opacity=".18"/>
+<!-- restrained, wide elliptical orbit paths; no spherical/planet styling -->
+<g fill="none" stroke-linecap="round">
+ <ellipse cx="600" cy="345" rx="180" ry="78" transform="rotate(-9 600 345)" stroke="#b9a5ff" stroke-width="1.5" stroke-opacity=".7" stroke-dasharray="2 8"/>
+ <ellipse cx="600" cy="345" rx="320" ry="132" transform="rotate(-9 600 345)" stroke="#5bd5ed" stroke-width="1.7" stroke-opacity=".62" stroke-dasharray="5 9"/>
+ <ellipse cx="600" cy="345" rx="490" ry="190" transform="rotate(-9 600 345)" stroke="#e8b85b" stroke-width="1.5" stroke-opacity=".48" stroke-dasharray="3 11"/>
 </g>
-<!-- headers -->
-<g font-family="Arial,sans-serif">
- <circle cx="91" cy="224" r="17" fill="#153b4b" stroke="url(#cyan)" stroke-width="1.5"/><path d="M84 218l-5 6 5 6m14-12 5 6-5 6m-5-15-4 18" fill="none" stroke="#9cf2ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
- <text x="121" y="222" fill="#eaf8ff" font-size="18" font-weight="800">PROGRAMMING</text><text x="121" y="242" fill="#83bdd0" font-size="11" letter-spacing="1.5">CODE &amp; DEVELOPMENT</text>
- <circle cx="463" cy="224" r="17" fill="#44351e" stroke="url(#gold)" stroke-width="1.5"/><path d="M454 231v-10h5v10m4 0v-16h5v16m4 0v-6h5v6" fill="none" stroke="#ffe5a0" stroke-width="1.8" stroke-linecap="round"/>
- <text x="493" y="222" fill="#fff7e6" font-size="18" font-weight="800">DATA ANALYTICS</text><text x="493" y="242" fill="#d5b878" font-size="11" letter-spacing="1.5">QUERY • ANALYZE • VISUALIZE</text>
- <circle cx="835" cy="224" r="17" fill="#332b58" stroke="url(#violet)" stroke-width="1.5"/><path d="M835 211l3.2 8 8.5.6-6.5 5.5 2 8.2-7.2-4.5-7.2 4.5 2-8.2-6.5-5.5 8.5-.6z" fill="none" stroke="#d9caff" stroke-width="1.5" stroke-linejoin="round"/>
- <text x="865" y="222" fill="#f5f0ff" font-size="18" font-weight="800">AI &amp; MACHINE LEARNING</text><text x="865" y="242" fill="#b6a9ed" font-size="11" letter-spacing="1.2">MODELS &amp; INTELLIGENCE</text>
+<!-- small flat orbit markers -->
+<g fill="#b9a5ff" filter="url(#softGlow)"><circle cx="600" cy="267" r="3"/><circle cx="600" cy="423" r="3"/></g>
+<g fill="#5bd5ed"><circle cx="285" cy="345" r="3"/><circle cx="915" cy="345" r="3"/></g>
+<g fill="#e8b85b"><circle cx="155" cy="345" r="2.5"/><circle cx="1045" cy="345" r="2.5"/></g>
+<!-- central hub -->
+<rect x="492" y="307" width="216" height="76" rx="16" fill="#172a43" stroke="#e8bd68" stroke-width="1.5"/>
+<path d="M514 330h20v29h-20zM519 336h10M519 343h10M519 350h10" fill="none" stroke="#f2c76e" stroke-width="1.6" stroke-linecap="round"/>
+<text x="615" y="339" text-anchor="middle" fill="#fff0c4" font-family="Arial,sans-serif" font-size="18" font-weight="800" letter-spacing="2">CODLYTIC</text>
+<text x="615" y="359" text-anchor="middle" fill="#a9bed9" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.5">BUILD • ANALYZE • CREATE</text>
+<!-- orbit labels: flat, rounded rectangles, evenly spaced -->
+<g font-family="Arial,sans-serif" font-weight="700" text-anchor="middle">
+ <g fill="#292345" stroke="#ad9af7" stroke-width="1.4"><rect x="565" y="220" width="70" height="32" rx="9"/><rect x="565" y="438" width="70" height="32" rx="9"/></g>
+ <g fill="#e2d8ff" font-size="13"><text x="600" y="241">AI</text><text x="600" y="459">ML</text></g>
+ <g fill="#123344" stroke="#59d6ec" stroke-width="1.4"><rect x="282" y="326" width="92" height="36" rx="10"/><rect x="826" y="326" width="92" height="36" rx="10"/><rect x="482" y="185" width="90" height="34" rx="9"/><rect x="628" y="470" width="90" height="34" rx="9"/></g>
+ <g fill="#b8f2ff" font-size="13"><text x="328" y="349">Python</text><text x="872" y="349">SQL</text><text x="527" y="207">Pandas</text><text x="673" y="492">NumPy</text></g>
+ <g fill="#392b19" stroke="#e8b85b" stroke-width="1.4"><rect x="104" y="326" width="112" height="36" rx="10"/><rect x="984" y="326" width="112" height="36" rx="10"/><rect x="345" y="182" width="104" height="34" rx="9"/><rect x="751" y="182" width="104" height="34" rx="9"/><rect x="345" y="470" width="104" height="34" rx="9"/><rect x="751" y="470" width="104" height="34" rx="9"/></g>
+ <g fill="#ffe5a4" font-size="13"><text x="160" y="349">Power BI</text><text x="1040" y="349">GitHub</text><text x="397" y="204">Jupyter</text><text x="803" y="204">PyCharm</text><text x="397" y="492">Analytics</text><text x="803" y="492">Models</text></g>
 </g>
-<!-- programming skill tiles -->
-<g font-family="Arial,sans-serif" font-weight="700">
- <rect x="78" y="278" width="137" height="66" rx="13" fill="#1c4050" stroke="#55c6e2" stroke-opacity=".8"/><text x="146" y="307" text-anchor="middle" fill="#a9f2ff" font-size="19">Python</text><text x="146" y="328" text-anchor="middle" fill="#83bdd0" font-size="10" letter-spacing="1">LANGUAGE</text>
- <rect x="230" y="278" width="145" height="66" rx="13" fill="#1c344b" stroke="#55c6e2" stroke-opacity=".55"/><text x="302" y="307" text-anchor="middle" fill="#c4eefa" font-size="18">PyCharm</text><text x="302" y="328" text-anchor="middle" fill="#83bdd0" font-size="10" letter-spacing="1">IDE</text>
- <rect x="78" y="360" width="137" height="66" rx="13" fill="#1c344b" stroke="#55c6e2" stroke-opacity=".55"/><text x="146" y="389" text-anchor="middle" fill="#c4eefa" font-size="19">GitHub</text><text x="146" y="410" text-anchor="middle" fill="#83bdd0" font-size="10" letter-spacing="1">VERSION CONTROL</text>
- <rect x="230" y="360" width="145" height="66" rx="13" fill="#1c344b" stroke="#55c6e2" stroke-opacity=".55"/><text x="302" y="389" text-anchor="middle" fill="#c4eefa" font-size="19">Jupyter</text><text x="302" y="410" text-anchor="middle" fill="#83bdd0" font-size="10" letter-spacing="1">NOTEBOOKS</text>
- <text x="78" y="461" fill="#8fb6c5" font-size="11" font-weight="400">Building, testing and exploring code</text>
-<!-- analytics skill tiles -->
- <rect x="450" y="278" width="137" height="66" rx="13" fill="#49391f" stroke="#e0ad4c" stroke-opacity=".8"/><text x="518" y="307" text-anchor="middle" fill="#ffe5a0" font-size="19">SQL</text><text x="518" y="328" text-anchor="middle" fill="#d5b878" font-size="10" letter-spacing="1">QUERYING</text>
- <rect x="602" y="278" width="145" height="66" rx="13" fill="#3a321f" stroke="#e0ad4c" stroke-opacity=".55"/><text x="674" y="307" text-anchor="middle" fill="#ffe9b7" font-size="18">Power BI</text><text x="674" y="328" text-anchor="middle" fill="#d5b878" font-size="10" letter-spacing="1">DASHBOARDS</text>
- <rect x="450" y="360" width="137" height="66" rx="13" fill="#3a321f" stroke="#e0ad4c" stroke-opacity=".55"/><text x="518" y="389" text-anchor="middle" fill="#ffe9b7" font-size="19">Pandas</text><text x="518" y="410" text-anchor="middle" fill="#d5b878" font-size="10" letter-spacing="1">DATAFRAMES</text>
- <rect x="602" y="360" width="145" height="66" rx="13" fill="#3a321f" stroke="#e0ad4c" stroke-opacity=".55"/><text x="674" y="389" text-anchor="middle" fill="#ffe9b7" font-size="19">NumPy</text><text x="674" y="410" text-anchor="middle" fill="#d5b878" font-size="10" letter-spacing="1">NUMERICAL</text>
- <text x="450" y="461" fill="#c5ae7a" font-size="11" font-weight="400">Turning raw information into insight</text>
-<!-- AI skills -->
- <rect x="822" y="278" width="137" height="66" rx="13" fill="#382e5b" stroke="#a995ff" stroke-opacity=".8"/><text x="890" y="307" text-anchor="middle" fill="#e1d8ff" font-size="20">AI</text><text x="890" y="328" text-anchor="middle" fill="#b6a9ed" font-size="10" letter-spacing="1">INTELLIGENCE</text>
- <rect x="974" y="278" width="145" height="66" rx="13" fill="#30294e" stroke="#a995ff" stroke-opacity=".55"/><text x="1046" y="307" text-anchor="middle" fill="#e1d8ff" font-size="18">Machine</text><text x="1046" y="328" text-anchor="middle" fill="#b6a9ed" font-size="10" letter-spacing="1">LEARNING</text>
- <rect x="822" y="360" width="297" height="66" rx="13" fill="#30294e" stroke="#a995ff" stroke-opacity=".42"/><path d="M850 393h34m-17-17v34m0-17 11-11m-11 11 11 11" stroke="#bcaeff" stroke-width="2" fill="none" stroke-linecap="round"/><text x="1000" y="389" text-anchor="middle" fill="#d8ceff" font-size="16">Predictive Thinking</text><text x="1000" y="410" text-anchor="middle" fill="#b6a9ed" font-size="10" letter-spacing="1">DATA-DRIVEN MODELS</text>
- <text x="822" y="461" fill="#b6a9ed" font-size="11" font-weight="400">Learning patterns and building models</text>
-</g>
-<path d="M58 515H1142" stroke="#a9bad3" stroke-opacity=".18"/>
-<text x="600" y="543" text-anchor="middle" fill="#aabbd2" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="3">PROGRAMMING  •  ANALYTICS  •  ARTIFICIAL INTELLIGENCE</text>
+<path d="M54 528H1146" stroke="#9fb5d6" stroke-opacity=".14"/>
+<text x="600" y="550" text-anchor="middle" fill="#91a9c8" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="3">PROGRAMMING  •  DATA ANALYTICS  •  AI &amp; MACHINE LEARNING</text>
 </svg>
