@@ -8,11 +8,7 @@
  <linearGradient id="violet"><stop stop-color="#8874e9"/><stop offset="1" stop-color="#d2c4ff"/></linearGradient>
  <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<style>
- .orbit-dots { transform-box: view-box; transform-origin: 600px 345px; animation: orbit-spin 12s linear infinite; }
- @keyframes orbit-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
- @media (prefers-reduced-motion: reduce) { .orbit-dots { animation: none; } }
-</style>
+
 <rect width="1200" height="570" rx="24" fill="url(#bg)" stroke="#d9aa56" stroke-opacity=".48"/>
 <g fill="#dceaff" opacity=".58"><circle cx="74" cy="175" r="1.5"/><circle cx="1120" cy="140" r="1.4"/><circle cx="1060" cy="475" r="1.4"/><circle cx="155" cy="480" r="1.2"/><circle cx="940" cy="66" r="1.2"/><circle cx="300" cy="95" r="1"/></g>
 <text x="54" y="53" fill="#f3c66b" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="4">CODLYTIC  /  TECHNICAL TOOLKIT</text>
@@ -26,7 +22,7 @@
  <ellipse cx="600" cy="345" rx="490" ry="190" transform="rotate(-9 600 345)" stroke="#e8b85b" stroke-width="1.5" stroke-opacity=".48" stroke-dasharray="3 11"/>
 </g>
 <!-- small flat orbit markers -->
-<g class="orbit-dots" filter="url(#softGlow)"><circle cx="600" cy="155" r="5" fill="#e8b85b"/><circle cx="920" cy="345" r="4" fill="#5bd5ed"/><circle cx="300" cy="345" r="3.5" fill="#b9a5ff"/></g>
+<g class="orbit-dots" filter="url(#softGlow)"><animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 600 345" to="360 600 345" dur="12s" repeatCount="indefinite"/><circle cx="600" cy="155" r="5" fill="#e8b85b"/><circle cx="920" cy="345" r="4" fill="#5bd5ed"/><circle cx="300" cy="345" r="3.5" fill="#b9a5ff"/></g>
 
 
 <!-- central hub -->
