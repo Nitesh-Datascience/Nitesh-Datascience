@@ -1,77 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="570" viewBox="0 0 1200 570" role="img" aria-labelledby="title desc">
-<title id="title">CODLYTIC Circular Technology Solar System</title>
-<desc id="desc">Ten technology planets travel along three clearly visible concentric circular tracks around a glowing central data sun.</desc>
+<title id="title">CODLYTIC Technical Toolkit</title>
+<desc id="desc">A polished dark navy technical toolkit dashboard with clearly grouped programming, data analytics, and AI and machine learning skills.</desc>
 <defs>
- <radialGradient id="space"><stop stop-color="#142b46"/><stop offset=".72" stop-color="#091426"/><stop offset="1" stop-color="#070e1c"/></radialGradient>
- <radialGradient id="sun"><stop stop-color="#fff4c4"/><stop offset=".28" stop-color="#ffd36c"/><stop offset=".72" stop-color="#f59e24"/><stop offset="1" stop-color="#a94d18"/></radialGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111d35"/><stop offset=".55" stop-color="#091426"/><stop offset="1" stop-color="#10152b"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe5a0"/><stop offset="1" stop-color="#d99532"/></linearGradient>
+ <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9cf2ff"/><stop offset="1" stop-color="#3caecb"/></linearGradient>
+ <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9caff"/><stop offset="1" stop-color="#8668e8"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur in="SourceAlpha" stdDeviation="8"/><feOffset dy="5"/><feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<rect width="1200" height="570" rx="26" fill="url(#space)" stroke="#f5b942" stroke-opacity=".38"/>
-<g fill="#d8e9ff"><circle cx="90" cy="90" r="1.8"/><circle cx="210" cy="430" r="1.4"/><circle cx="1060" cy="95" r="1.6"/><circle cx="1100" cy="430" r="1.8"/><circle cx="345" cy="72" r="1.2"/><circle cx="880" cy="500" r="1.5"/><circle cx="720" cy="65" r="1.3"/><circle cx="500" cy="500" r="1.5"/></g>
-<text x="54" y="58" fill="#f5c65d" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="4">CODLYTIC / SKILLS CONSTELLATION</text>
-<text x="54" y="99" fill="#f6f8ff" font-family="Arial,sans-serif" font-size="34" font-weight="800" letter-spacing="1">CIRCULAR TECHNOLOGY ORBITS</text>
-<text x="56" y="126" fill="#9fb3ce" font-family="Arial,sans-serif" font-size="14">Every skill follows a visible circular path around the Data Core.</text>
-<g fill="none" stroke-width="1.7">
- <circle cx="600" cy="310" r="120" stroke="#b7adff" stroke-opacity=".58" stroke-dasharray="3 7"/>
- <circle cx="600" cy="310" r="205" stroke="#63e7ff" stroke-opacity=".48" stroke-dasharray="4 8"/>
- <circle cx="600" cy="310" r="300" stroke="#f5b942" stroke-opacity=".42" stroke-dasharray="5 9"/>
+<rect width="1200" height="570" rx="26" fill="url(#bg)" stroke="#d9a441" stroke-opacity=".42"/>
+<path d="M0 155H1200" stroke="#9eb5d6" stroke-opacity=".13"/>
+<g fill="#d8e9ff" opacity=".65"><circle cx="1090" cy="65" r="2"/><circle cx="1120" cy="92" r="1.3"/><circle cx="1040" cy="110" r="1.4"/><circle cx="88" cy="500" r="1.5"/><circle cx="1100" cy="500" r="1.4"/></g>
+<text x="58" y="58" fill="#f5c65d" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="4">CODLYTIC / TECHNICAL TOOLKIT</text>
+<text x="56" y="112" fill="#f6f8ff" font-family="Arial,sans-serif" font-size="39" font-weight="800">Tools I Use to Build with Data</text>
+<text x="59" y="139" fill="#9fb3ce" font-family="Arial,sans-serif" font-size="15">A focused collection across programming, analytics and intelligent systems.</text>
+<!-- category panels -->
+<g filter="url(#shadow)">
+ <rect x="55" y="185" width="345" height="300" rx="20" fill="#14243b" stroke="#55c6e2" stroke-opacity=".55"/>
+ <rect x="427" y="185" width="345" height="300" rx="20" fill="#18243a" stroke="#e0ad4c" stroke-opacity=".58"/>
+ <rect x="799" y="185" width="345" height="300" rx="20" fill="#201d3c" stroke="#a995ff" stroke-opacity=".58"/>
 </g>
-<g fill="none" stroke-width="1">
- <circle cx="600" cy="310" r="120" stroke="#b7adff" stroke-opacity=".12"/>
- <circle cx="600" cy="310" r="205" stroke="#63e7ff" stroke-opacity=".10"/>
- <circle cx="600" cy="310" r="300" stroke="#f5b942" stroke-opacity=".10"/>
+<!-- headers -->
+<g font-family="Arial,sans-serif">
+ <circle cx="91" cy="224" r="17" fill="#153b4b" stroke="url(#cyan)" stroke-width="1.5"/><path d="M84 218l-5 6 5 6m14-12 5 6-5 6m-5-15-4 18" fill="none" stroke="#9cf2ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="121" y="222" fill="#eaf8ff" font-size="18" font-weight="800">PROGRAMMING</text><text x="121" y="242" fill="#83bdd0" font-size="11" letter-spacing="1.5">CODE &amp; DEVELOPMENT</text>
+ <circle cx="463" cy="224" r="17" fill="#44351e" stroke="url(#gold)" stroke-width="1.5"/><path d="M454 231v-10h5v10m4 0v-16h5v16m4 0v-6h5v6" fill="none" stroke="#ffe5a0" stroke-width="1.8" stroke-linecap="round"/>
+ <text x="493" y="222" fill="#fff7e6" font-size="18" font-weight="800">DATA ANALYTICS</text><text x="493" y="242" fill="#d5b878" font-size="11" letter-spacing="1.5">QUERY • ANALYZE • VISUALIZE</text>
+ <circle cx="835" cy="224" r="17" fill="#332b58" stroke="url(#violet)" stroke-width="1.5"/><path d="M835 211l3.2 8 8.5.6-6.5 5.5 2 8.2-7.2-4.5-7.2 4.5 2-8.2-6.5-5.5 8.5-.6z" fill="none" stroke="#d9caff" stroke-width="1.5" stroke-linejoin="round"/>
+ <text x="865" y="222" fill="#f5f0ff" font-size="18" font-weight="800">AI &amp; MACHINE LEARNING</text><text x="865" y="242" fill="#b6a9ed" font-size="11" letter-spacing="1.2">MODELS &amp; INTELLIGENCE</text>
 </g>
-<circle cx="600" cy="310" r="90" fill="#f5a623" fill-opacity=".13" filter="url(#soft)"/>
-<!-- Inner circular track: AI and ML -->
-<g font-family="Arial,sans-serif" font-weight="800" text-anchor="middle">
- <g>
-  <animateTransform attributeName="transform" type="rotate" from="0 600 310" to="360 600 310" dur="18s" repeatCount="indefinite"/>
-  <circle cx="720" cy="310" r="29" fill="#171b38" stroke="#b7adff" stroke-width="2" filter="url(#glow)"/><text x="720" y="315" fill="#d6d0ff" font-size="14">AI</text>
- </g>
- <g transform="rotate(180 600 310)">
-  <animateTransform attributeName="transform" additive="sum" type="rotate" from="0 600 310" to="360 600 310" dur="18s" repeatCount="indefinite"/>
-  <circle cx="720" cy="310" r="29" fill="#171b38" stroke="#b7adff" stroke-width="2"/><text x="720" y="315" fill="#d6d0ff" font-size="14">ML</text>
- </g>
- <!-- Middle circular track: Python, PyCharm, SQL -->
- <g>
-  <animateTransform attributeName="transform" type="rotate" from="0 600 310" to="360 600 310" dur="27s" repeatCount="indefinite"/>
-  <circle cx="805" cy="310" r="32" fill="#152b3d" stroke="#63e7ff" stroke-width="2" filter="url(#glow)"/><text x="805" y="315" fill="#a8f0ff" font-size="14">Py</text>
- </g>
- <g transform="rotate(120 600 310)">
-  <animateTransform attributeName="transform" additive="sum" type="rotate" from="0 600 310" to="360 600 310" dur="27s" repeatCount="indefinite"/>
-  <circle cx="805" cy="310" r="36" fill="#152b3d" stroke="#63e7ff" stroke-width="2"/><text x="805" y="314" fill="#a8f0ff" font-size="12">PyCharm</text>
- </g>
- <g transform="rotate(240 600 310)">
-  <animateTransform attributeName="transform" additive="sum" type="rotate" from="0 600 310" to="360 600 310" dur="27s" repeatCount="indefinite"/>
-  <circle cx="805" cy="310" r="30" fill="#152b3d" stroke="#63e7ff" stroke-width="2"/><text x="805" y="315" fill="#a8f0ff" font-size="14">SQL</text>
- </g>
- <!-- Outer circular track: five analytics tools -->
- <g>
-  <animateTransform attributeName="transform" type="rotate" from="0 600 310" to="360 600 310" dur="38s" repeatCount="indefinite"/>
-  <circle cx="900" cy="310" r="33" fill="#302519" stroke="#f5b942" stroke-width="2" filter="url(#glow)"/><text x="900" y="315" fill="#ffe4a2" font-size="12">Power BI</text>
- </g>
- <g transform="rotate(72 600 310)">
-  <animateTransform attributeName="transform" additive="sum" type="rotate" from="0 600 310" to="360 600 310" dur="38s" repeatCount="indefinite"/>
-  <circle cx="900" cy="310" r="32" fill="#302519" stroke="#f5b942" stroke-width="2"/><text x="900" y="315" fill="#ffe4a2" font-size="12">GitHub</text>
- </g>
- <g transform="rotate(144 600 310)">
-  <animateTransform attributeName="transform" additive="sum" type="rotate" from="0 600 310" to="360 600 310" dur="38s" repeatCount="indefinite"/>
-  <circle cx="900" cy="310" r="33" fill="#302519" stroke="#f5b942" stroke-width="2"/><text x="900" y="315" fill="#ffe4a2" font-size="12">Jupyter</text>
- </g>
- <g transform="rotate(216 600 310)">
-  <animateTransform attributeName="transform" additive="sum" type="rotate" from="0 600 310" to="360 600 310" dur="38s" repeatCount="indefinite"/>
-  <circle cx="900" cy="310" r="33" fill="#302519" stroke="#f5b942" stroke-width="2"/><text x="900" y="315" fill="#ffe4a2" font-size="13">Pandas</text>
- </g>
- <g transform="rotate(288 600 310)">
-  <animateTransform attributeName="transform" additive="sum" type="rotate" from="0 600 310" to="360 600 310" dur="38s" repeatCount="indefinite"/>
-  <circle cx="900" cy="310" r="31" fill="#302519" stroke="#f5b942" stroke-width="2"/><text x="900" y="315" fill="#ffe4a2" font-size="13">NumPy</text>
- </g>
+<!-- programming skill tiles -->
+<g font-family="Arial,sans-serif" font-weight="700">
+ <rect x="78" y="278" width="137" height="66" rx="13" fill="#1c4050" stroke="#55c6e2" stroke-opacity=".8"/><text x="146" y="307" text-anchor="middle" fill="#a9f2ff" font-size="19">Python</text><text x="146" y="328" text-anchor="middle" fill="#83bdd0" font-size="10" letter-spacing="1">LANGUAGE</text>
+ <rect x="230" y="278" width="145" height="66" rx="13" fill="#1c344b" stroke="#55c6e2" stroke-opacity=".55"/><text x="302" y="307" text-anchor="middle" fill="#c4eefa" font-size="18">PyCharm</text><text x="302" y="328" text-anchor="middle" fill="#83bdd0" font-size="10" letter-spacing="1">IDE</text>
+ <rect x="78" y="360" width="137" height="66" rx="13" fill="#1c344b" stroke="#55c6e2" stroke-opacity=".55"/><text x="146" y="389" text-anchor="middle" fill="#c4eefa" font-size="19">GitHub</text><text x="146" y="410" text-anchor="middle" fill="#83bdd0" font-size="10" letter-spacing="1">VERSION CONTROL</text>
+ <rect x="230" y="360" width="145" height="66" rx="13" fill="#1c344b" stroke="#55c6e2" stroke-opacity=".55"/><text x="302" y="389" text-anchor="middle" fill="#c4eefa" font-size="19">Jupyter</text><text x="302" y="410" text-anchor="middle" fill="#83bdd0" font-size="10" letter-spacing="1">NOTEBOOKS</text>
+ <text x="78" y="461" fill="#8fb6c5" font-size="11" font-weight="400">Building, testing and exploring code</text>
+<!-- analytics skill tiles -->
+ <rect x="450" y="278" width="137" height="66" rx="13" fill="#49391f" stroke="#e0ad4c" stroke-opacity=".8"/><text x="518" y="307" text-anchor="middle" fill="#ffe5a0" font-size="19">SQL</text><text x="518" y="328" text-anchor="middle" fill="#d5b878" font-size="10" letter-spacing="1">QUERYING</text>
+ <rect x="602" y="278" width="145" height="66" rx="13" fill="#3a321f" stroke="#e0ad4c" stroke-opacity=".55"/><text x="674" y="307" text-anchor="middle" fill="#ffe9b7" font-size="18">Power BI</text><text x="674" y="328" text-anchor="middle" fill="#d5b878" font-size="10" letter-spacing="1">DASHBOARDS</text>
+ <rect x="450" y="360" width="137" height="66" rx="13" fill="#3a321f" stroke="#e0ad4c" stroke-opacity=".55"/><text x="518" y="389" text-anchor="middle" fill="#ffe9b7" font-size="19">Pandas</text><text x="518" y="410" text-anchor="middle" fill="#d5b878" font-size="10" letter-spacing="1">DATAFRAMES</text>
+ <rect x="602" y="360" width="145" height="66" rx="13" fill="#3a321f" stroke="#e0ad4c" stroke-opacity=".55"/><text x="674" y="389" text-anchor="middle" fill="#ffe9b7" font-size="19">NumPy</text><text x="674" y="410" text-anchor="middle" fill="#d5b878" font-size="10" letter-spacing="1">NUMERICAL</text>
+ <text x="450" y="461" fill="#c5ae7a" font-size="11" font-weight="400">Turning raw information into insight</text>
+<!-- AI skills -->
+ <rect x="822" y="278" width="137" height="66" rx="13" fill="#382e5b" stroke="#a995ff" stroke-opacity=".8"/><text x="890" y="307" text-anchor="middle" fill="#e1d8ff" font-size="20">AI</text><text x="890" y="328" text-anchor="middle" fill="#b6a9ed" font-size="10" letter-spacing="1">INTELLIGENCE</text>
+ <rect x="974" y="278" width="145" height="66" rx="13" fill="#30294e" stroke="#a995ff" stroke-opacity=".55"/><text x="1046" y="307" text-anchor="middle" fill="#e1d8ff" font-size="18">Machine</text><text x="1046" y="328" text-anchor="middle" fill="#b6a9ed" font-size="10" letter-spacing="1">LEARNING</text>
+ <rect x="822" y="360" width="297" height="66" rx="13" fill="#30294e" stroke="#a995ff" stroke-opacity=".42"/><path d="M850 393h34m-17-17v34m0-17 11-11m-11 11 11 11" stroke="#bcaeff" stroke-width="2" fill="none" stroke-linecap="round"/><text x="1000" y="389" text-anchor="middle" fill="#d8ceff" font-size="16">Predictive Thinking</text><text x="1000" y="410" text-anchor="middle" fill="#b6a9ed" font-size="10" letter-spacing="1">DATA-DRIVEN MODELS</text>
+ <text x="822" y="461" fill="#b6a9ed" font-size="11" font-weight="400">Learning patterns and building models</text>
 </g>
-<circle cx="600" cy="310" r="74" fill="#f5a623" fill-opacity=".2" filter="url(#soft)"/>
-<circle cx="600" cy="310" r="58" fill="url(#sun)" stroke="#fff0b4" stroke-width="2" filter="url(#glow)"/>
-<circle cx="600" cy="310" r="44" fill="#121a2b" fill-opacity=".88" stroke="#ffe8a6" stroke-opacity=".8"/>
-<text x="600" y="305" text-anchor="middle" fill="#fff1c8" font-family="Arial,sans-serif" font-size="17" font-weight="900" letter-spacing="2">DATA</text>
-<text x="600" y="326" text-anchor="middle" fill="#f5c65d" font-family="Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="2">CORE</text>
-<text x="600" y="535" text-anchor="middle" fill="#93a9c7" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="3">PYTHON • ANALYTICS • MACHINE LEARNING • AI</text>
+<path d="M58 515H1142" stroke="#a9bad3" stroke-opacity=".18"/>
+<text x="600" y="543" text-anchor="middle" fill="#aabbd2" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="3">PROGRAMMING  •  ANALYTICS  •  ARTIFICIAL INTELLIGENCE</text>
 </svg>
