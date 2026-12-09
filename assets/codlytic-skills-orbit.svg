@@ -1,44 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="570" viewBox="0 0 1200 570" role="img" aria-labelledby="title desc">
-<title id="title">CODLYTIC Technology Orbits</title>
-<desc id="desc">A refined wide-format technology orbit illustration with slim elliptical paths and compact flat skill labels.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="720" viewBox="0 0 720 720" role="img" aria-labelledby="title desc">
+<title id="title">CODLYTIC Circular Technical Toolkit</title>
+<desc id="desc">A square, animated orbital skill map. Python, Pandas, NumPy, SQL, GitHub, Jupyter, PyCharm, Power BI, AI and Machine Learning travel around a central CODLYTIC hub.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101d35"/><stop offset=".55" stop-color="#091426"/><stop offset="1" stop-color="#17172e"/></linearGradient>
- <linearGradient id="gold"><stop stop-color="#d99a38"/><stop offset="1" stop-color="#ffe4a1"/></linearGradient>
- <linearGradient id="cyan"><stop stop-color="#45c9e5"/><stop offset="1" stop-color="#a0edff"/></linearGradient>
- <linearGradient id="violet"><stop stop-color="#8874e9"/><stop offset="1" stop-color="#d2c4ff"/></linearGradient>
- <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <radialGradient id="bg"><stop stop-color="#172b49"/><stop offset=".72" stop-color="#0b172b"/><stop offset="1" stop-color="#080f1d"/></radialGradient>
+ <linearGradient id="gold"><stop stop-color="#f0b94f"/><stop offset="1" stop-color="#ffe8a6"/></linearGradient>
+ <linearGradient id="cyan"><stop stop-color="#42c8e5"/><stop offset="1" stop-color="#a5efff"/></linearGradient>
+ <linearGradient id="violet"><stop stop-color="#8875ee"/><stop offset="1" stop-color="#d5c8ff"/></linearGradient>
+ <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-
-<rect width="1200" height="570" rx="24" fill="url(#bg)" stroke="#d9aa56" stroke-opacity=".48"/>
-<g fill="#dceaff" opacity=".58"><circle cx="74" cy="175" r="1.5"/><circle cx="1120" cy="140" r="1.4"/><circle cx="1060" cy="475" r="1.4"/><circle cx="155" cy="480" r="1.2"/><circle cx="940" cy="66" r="1.2"/><circle cx="300" cy="95" r="1"/></g>
-<text x="54" y="53" fill="#f3c66b" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="4">CODLYTIC  /  TECHNICAL TOOLKIT</text>
-<text x="54" y="99" fill="#f5f7ff" font-family="Arial,sans-serif" font-size="34" font-weight="800">TECHNOLOGY ORBITS</text>
-<text x="56" y="126" fill="#9fb3ce" font-family="Arial,sans-serif" font-size="14">Tools and skills connected through one creative workflow</text>
-<path d="M54 148H1146" stroke="#9fb5d6" stroke-opacity=".18"/>
-<!-- restrained, wide elliptical orbit paths; no spherical/planet styling -->
+<rect width="720" height="720" rx="28" fill="url(#bg)" stroke="#dcae58" stroke-opacity=".65" stroke-width="2"/>
+<g fill="#dceaff" opacity=".55"><circle cx="83" cy="170" r="1.5"/><circle cx="615" cy="135" r="1.4"/><circle cx="90" cy="570" r="1.3"/><circle cx="630" cy="550" r="1.5"/><circle cx="360" cy="85" r="1.2"/><circle cx="360" cy="640" r="1.2"/></g>
+<text x="360" y="54" text-anchor="middle" fill="#f2c66f" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="4">CODLYTIC  /  TECHNICAL TOOLKIT</text>
+<text x="360" y="91" text-anchor="middle" fill="#f7f8ff" font-family="Arial,sans-serif" font-size="27" font-weight="800" letter-spacing="1.5">SKILLS IN ORBIT</text>
+<text x="360" y="116" text-anchor="middle" fill="#9fb4d1" font-family="Arial,sans-serif" font-size="12">PROGRAMMING · ANALYTICS · AI &amp; MACHINE LEARNING</text>
 <g fill="none" stroke-linecap="round">
- <ellipse cx="600" cy="345" rx="180" ry="78" transform="rotate(-9 600 345)" stroke="#b9a5ff" stroke-width="1.5" stroke-opacity=".7" stroke-dasharray="2 8"/>
- <ellipse cx="600" cy="345" rx="320" ry="132" transform="rotate(-9 600 345)" stroke="#5bd5ed" stroke-width="1.7" stroke-opacity=".62" stroke-dasharray="5 9"/>
- <ellipse cx="600" cy="345" rx="490" ry="190" transform="rotate(-9 600 345)" stroke="#e8b85b" stroke-width="1.5" stroke-opacity=".48" stroke-dasharray="3 11"/>
+ <circle cx="360" cy="390" r="150" stroke="#9b8cf0" stroke-opacity=".56" stroke-width="1.5" stroke-dasharray="3 8"/>
+ <circle cx="360" cy="390" r="238" stroke="#54cde7" stroke-opacity=".58" stroke-width="1.7" stroke-dasharray="5 10"/>
+ <circle cx="360" cy="390" r="286" stroke="#e9b85e" stroke-opacity=".26" stroke-width="1"/>
 </g>
-<!-- small flat orbit markers -->
-<g class="orbit-dots" filter="url(#softGlow)"><animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 600 345" to="360 600 345" dur="12s" repeatCount="indefinite"/><circle cx="600" cy="155" r="5" fill="#e8b85b"/><circle cx="920" cy="345" r="4" fill="#5bd5ed"/><circle cx="300" cy="345" r="3.5" fill="#b9a5ff"/></g>
-
-
-<!-- central hub -->
-<rect x="492" y="307" width="216" height="76" rx="16" fill="#172a43" stroke="#e8bd68" stroke-width="1.5"/>
-<path d="M514 330h20v29h-20zM519 336h10M519 343h10M519 350h10" fill="none" stroke="#f2c76e" stroke-width="1.6" stroke-linecap="round"/>
-<text x="615" y="339" text-anchor="middle" fill="#fff0c4" font-family="Arial,sans-serif" font-size="18" font-weight="800" letter-spacing="2">CODLYTIC</text>
-<text x="615" y="359" text-anchor="middle" fill="#a9bed9" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.5">BUILD • ANALYZE • CREATE</text>
-<!-- orbit labels: flat, rounded rectangles, evenly spaced -->
-<g font-family="Arial,sans-serif" font-weight="700" text-anchor="middle">
- <g fill="#292345" stroke="#ad9af7" stroke-width="1.4"><rect x="565" y="220" width="70" height="32" rx="9"/><rect x="565" y="438" width="70" height="32" rx="9"/></g>
- <g fill="#e2d8ff" font-size="13"><text x="600" y="241">AI</text><text x="600" y="459">ML</text></g>
- <g fill="#123344" stroke="#59d6ec" stroke-width="1.4"><rect x="282" y="326" width="92" height="36" rx="10"/><rect x="826" y="326" width="92" height="36" rx="10"/><rect x="482" y="185" width="90" height="34" rx="9"/><rect x="628" y="470" width="90" height="34" rx="9"/></g>
- <g fill="#b8f2ff" font-size="13"><text x="328" y="349">Python</text><text x="872" y="349">SQL</text><text x="527" y="207">Pandas</text><text x="673" y="492">NumPy</text></g>
- <g fill="#392b19" stroke="#e8b85b" stroke-width="1.4"><rect x="104" y="326" width="112" height="36" rx="10"/><rect x="984" y="326" width="112" height="36" rx="10"/><rect x="345" y="182" width="104" height="34" rx="9"/><rect x="751" y="182" width="104" height="34" rx="9"/><rect x="345" y="470" width="104" height="34" rx="9"/><rect x="751" y="470" width="104" height="34" rx="9"/></g>
- <g fill="#ffe5a4" font-size="13"><text x="160" y="349">Power BI</text><text x="1040" y="349">GitHub</text><text x="397" y="204">Jupyter</text><text x="803" y="204">PyCharm</text><text x="397" y="492">Analytics</text><text x="803" y="492">Models</text></g>
+<!-- Inner skill orbit: every skill label travels around the hub and remains upright. -->
+<g>
+ <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 360 390" to="360 360 390" dur="34s" repeatCount="indefinite"/>
+ <g font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">
+  <g><rect x="326" y="224" width="68" height="36" rx="12" fill="#292447" stroke="#a99af5" stroke-width="1.5"/><text x="360" y="247" fill="#e2d9ff">AI</text></g>
+  <g><rect x="510" y="372" width="104" height="36" rx="12" fill="#123448" stroke="#5bd6ec" stroke-width="1.5"/><text x="562" y="395" fill="#b8f2ff">NumPy</text></g>
+  <g><rect x="326" y="520" width="68" height="36" rx="12" fill="#292447" stroke="#a99af5" stroke-width="1.5"/><text x="360" y="543" fill="#e2d9ff">ML</text></g>
+  <g><rect x="106" y="372" width="104" height="36" rx="12" fill="#123448" stroke="#5bd6ec" stroke-width="1.5"/><text x="158" y="395" fill="#b8f2ff">Pandas</text></g>
+ </g>
 </g>
-<path d="M54 528H1146" stroke="#9fb5d6" stroke-opacity=".14"/>
-<text x="600" y="550" text-anchor="middle" fill="#91a9c8" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="3">PROGRAMMING  •  DATA ANALYTICS  •  AI &amp; MACHINE LEARNING</text>
+<!-- Outer skill orbit -->
+<g>
+ <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="360 360 390" to="0 360 390" dur="52s" repeatCount="indefinite"/>
+ <g font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle">
+  <g><rect x="310" y="122" width="100" height="36" rx="12" fill="#3a2b18" stroke="#e9b85e" stroke-width="1.5"/><text x="360" y="145" fill="#ffe6aa">Python</text></g>
+  <g><rect x="482" y="202" width="104" height="36" rx="12" fill="#123448" stroke="#5bd6ec" stroke-width="1.5"/><text x="534" y="225" fill="#b8f2ff">PyCharm</text></g>
+  <g><rect x="535" y="372" width="88" height="36" rx="12" fill="#3a2b18" stroke="#e9b85e" stroke-width="1.5"/><text x="579" y="395" fill="#ffe6aa">SQL</text></g>
+  <g><rect x="482" y="542" width="104" height="36" rx="12" fill="#123448" stroke="#5bd6ec" stroke-width="1.5"/><text x="534" y="565" fill="#b8f2ff">GitHub</text></g>
+  <g><rect x="310" y="622" width="100" height="36" rx="12" fill="#3a2b18" stroke="#e9b85e" stroke-width="1.5"/><text x="360" y="645" fill="#ffe6aa">Jupyter</text></g>
+  <g><rect x="134" y="542" width="104" height="36" rx="12" fill="#123448" stroke="#5bd6ec" stroke-width="1.5"/><text x="186" y="565" fill="#b8f2ff">Power BI</text></g>
+ </g>
+</g>
+<!-- Central hub -->
+<g filter="url(#glow)">
+ <circle cx="360" cy="390" r="88" fill="#132641" stroke="url(#gold)" stroke-width="2.5"/>
+ <circle cx="360" cy="390" r="76" fill="none" stroke="#65d8ed" stroke-opacity=".4" stroke-width="1.2" stroke-dasharray="2 7"/>
+</g>
+<text x="360" y="384" text-anchor="middle" fill="#ffe6a6" font-family="Arial,sans-serif" font-size="21" font-weight="800" letter-spacing="2">CODLYTIC</text>
+<text x="360" y="408" text-anchor="middle" fill="#b7c9e1" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.5">BUILD · ANALYZE</text>
+<text x="360" y="424" text-anchor="middle" fill="#b7c9e1" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.5">· INNOVATE</text>
+<text x="360" y="690" text-anchor="middle" fill="#8fa8c8" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">A CONNECTED TOOLKIT FOR DATA &amp; TECHNOLOGY</text>
 </svg>
