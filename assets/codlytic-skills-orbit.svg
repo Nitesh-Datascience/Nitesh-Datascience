@@ -1,62 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="270" viewBox="0 0 1120 270" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="118" viewBox="0 0 1120 118" role="img" aria-labelledby="title desc">
 <title id="title">CODLYTIC Technical Toolkit</title>
-<desc id="desc">A flat, compact two-row grid showing ten technical skills: Python, Power BI, Pandas, NumPy, SQL, GitHub, Jupyter, PyCharm, AI and Machine Learning.</desc>
-<defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#172742"/><stop offset="1" stop-color="#080f1d"/></linearGradient>
- <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fff0ad"/><stop offset=".5" stop-color="#f3bd4d"/><stop offset="1" stop-color="#956018"/></linearGradient>
-</defs>
-<rect x="1" y="1" width="1118" height="268" rx="22" fill="url(#bg)" stroke="#8e6a2d" stroke-width="1.5"/>
-<path d="M24 2H1096" stroke="url(#gold)" stroke-width="3"/>
-<text x="28" y="43" fill="#ffe5a0" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">CODLYTIC / TECHNICAL TOOLKIT</text>
-<text x="1092" y="43" text-anchor="end" fill="#91a6c6" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">DATA · CODE · AI</text>
+<desc id="desc">A very wide, low-height single-row strip of ten technical skill tiles: Python, Power BI, Pandas, NumPy, SQL, GitHub, Jupyter, PyCharm, AI and Machine Learning.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#172742"/><stop offset="1" stop-color="#080f1d"/></linearGradient><linearGradient id="gold"><stop stop-color="#fff0ad"/><stop offset=".5" stop-color="#f3bd4d"/><stop offset="1" stop-color="#956018"/></linearGradient></defs>
+<rect x="1" y="1" width="1118" height="116" rx="18" fill="url(#bg)" stroke="#8e6a2d" stroke-width="1.5"/>
+<path d="M20 2H1100" stroke="url(#gold)" stroke-width="3"/>
+<text x="22" y="29" fill="#ffe5a0" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">CODLYTIC / TECHNICAL TOOLKIT</text>
 <g>
-    <rect x="28" y="86" width="200" height="62" rx="12" fill="#111f35" stroke="#8f6d35" stroke-opacity=".62" stroke-width="1.2"/>
-    <path d="M41 87H215" stroke="#f3bd4d" stroke-width="2.2" stroke-linecap="round"/>
-    <text x="128" y="124" text-anchor="middle" fill="#f2f5fb" font-family="Arial,sans-serif" font-size="20" font-weight="700">Python</text>
+    <rect x="14" y="47" width="102" height="54" rx="10" fill="#111f35" stroke="#b78b3c" stroke-opacity=".8" stroke-width="1.2"/>
+    <path d="M24 48H106" stroke="#f3bd4d" stroke-width="2" stroke-linecap="round"/>
+    <text x="65" y="79" text-anchor="middle" fill="#f2f5fb" font-family="Arial,sans-serif" font-size="14" font-weight="700">Python</text>
   </g>
 <g>
-    <rect x="244" y="86" width="200" height="62" rx="12" fill="#111f35" stroke="#8f6d35" stroke-opacity=".62" stroke-width="1.2"/>
-    <path d="M257 87H431" stroke="#58cfe9" stroke-width="2.2" stroke-linecap="round"/>
-    <text x="344" y="124" text-anchor="middle" fill="#f2f5fb" font-family="Arial,sans-serif" font-size="20" font-weight="700">Power BI</text>
+    <rect x="124" y="47" width="102" height="54" rx="10" fill="#111f35" stroke="#398da5" stroke-opacity=".8" stroke-width="1.2"/>
+    <path d="M134 48H216" stroke="#58cfe9" stroke-width="2" stroke-linecap="round"/>
+    <text x="175" y="79" text-anchor="middle" fill="#f2f5fb" font-family="Arial,sans-serif" font-size="13" font-weight="700">Power BI</text>
   </g>
 <g>
-    <rect x="460" y="86" width="200" height="62" rx="12" fill="#111f35" stroke="#8f6d35" stroke-opacity=".62" stroke-width="1.2"/>
-    <path d="M473 87H647" stroke="#f3bd4d" stroke-width="2.2" stroke-linecap="round"/>
-    <text x="560" y="124" text-anchor="middle" fill="#f2f5fb" font-family="Arial,sans-serif" font-size="20" font-weight="700">Pandas</text>
+    <rect x="234" y="47" width="102" height="54" rx="10" fill="#111f35" stroke="#b78b3c" stroke-opacity=".8" stroke-width="1.2"/>
+    <path d="M244 48H326" stroke="#f3bd4d" stroke-width="2" stroke-linecap="round"/>
+    <text x="285" y="79" text-anchor="middle" fill="#f2f5fb" font-family="Arial,sans-serif" font-size="14" font-weight="700">Pandas</text>
   </g>
 <g>
-    <rect x="676" y="86" width="200" height="62" rx="12" fill="#111f35" stroke="#8f6d35" stroke-opacity=".62" stroke-width="1.2"/>
-    <path d="M689 87H863" stroke="#58cfe9" stroke-width="2.2" stroke-linecap="round"/>
-    <text x="776" y="124" text-anchor="middle" fill="#f2f5fb" font-family="Arial,sans-serif" font-size="20" font-weight="700">NumPy</text>
+    <rect x="344" y="47" width="102" height="54" rx="10" fill="#111f35" stroke="#398da5" stroke-opacity=".8" stroke-width="1.2"/>
+    <path d="M354 48H436" stroke="#58cfe9" stroke-width="2" stroke-linecap="round"/>
+    <text x="395" y="79" text-anchor="middle" fill="#f2f5fb" font-family="Arial,sans-serif" font-size="14" font-weight="700">NumPy</text>
   </g>
 <g>
-    <rect x="892" y="86" width="200" height="62" rx="12" fill="#111f35" stroke="#8f6d35" stroke-opacity=".62" stroke-width="1.2"/>
-    <path d="M905 87H1079" stroke="#f3bd4d" stroke-width="2.2" stroke-linecap="round"/>
-    <text x="992" y="124" text-anchor="middle" fill="#f2f5fb" font-family="Arial,sans-serif" font-size="20" font-weight="700">SQL</text>
+    <rect x="454" y="47" width="102" height="54" rx="10" fill="#111f35" stroke="#b78b3c" stroke-opacity=".8" stroke-width="1.2"/>
+    <path d="M464 48H546" stroke="#f3bd4d" stroke-width="2" stroke-linecap="round"/>
+    <text x="505" y="79" text-anchor="middle" fill="#f2f5fb" font-family="Arial,sans-serif" font-size="14" font-weight="700">SQL</text>
   </g>
 <g>
-    <rect x="28" y="168" width="200" height="62" rx="12" fill="#111f35" stroke="#8f6d35" stroke-opacity=".62" stroke-width="1.2"/>
-    <path d="M41 169H215" stroke="#58cfe9" stroke-width="2.2" stroke-linecap="round"/>
-    <text x="128" y="206" text-anchor="middle" fill="#f2f5fb" font-family="Arial,sans-serif" font-size="20" font-weight="700">GitHub</text>
+    <rect x="564" y="47" width="102" height="54" rx="10" fill="#111f35" stroke="#398da5" stroke-opacity=".8" stroke-width="1.2"/>
+    <path d="M574 48H656" stroke="#58cfe9" stroke-width="2" stroke-linecap="round"/>
+    <text x="615" y="79" text-anchor="middle" fill="#f2f5fb" font-family="Arial,sans-serif" font-size="14" font-weight="700">GitHub</text>
   </g>
 <g>
-    <rect x="244" y="168" width="200" height="62" rx="12" fill="#111f35" stroke="#8f6d35" stroke-opacity=".62" stroke-width="1.2"/>
-    <path d="M257 169H431" stroke="#f3bd4d" stroke-width="2.2" stroke-linecap="round"/>
-    <text x="344" y="206" text-anchor="middle" fill="#f2f5fb" font-family="Arial,sans-serif" font-size="20" font-weight="700">Jupyter</text>
+    <rect x="674" y="47" width="102" height="54" rx="10" fill="#111f35" stroke="#b78b3c" stroke-opacity=".8" stroke-width="1.2"/>
+    <path d="M684 48H766" stroke="#f3bd4d" stroke-width="2" stroke-linecap="round"/>
+    <text x="725" y="79" text-anchor="middle" fill="#f2f5fb" font-family="Arial,sans-serif" font-size="14" font-weight="700">Jupyter</text>
   </g>
 <g>
-    <rect x="460" y="168" width="200" height="62" rx="12" fill="#111f35" stroke="#8f6d35" stroke-opacity=".62" stroke-width="1.2"/>
-    <path d="M473 169H647" stroke="#58cfe9" stroke-width="2.2" stroke-linecap="round"/>
-    <text x="560" y="206" text-anchor="middle" fill="#f2f5fb" font-family="Arial,sans-serif" font-size="20" font-weight="700">PyCharm</text>
+    <rect x="784" y="47" width="102" height="54" rx="10" fill="#111f35" stroke="#398da5" stroke-opacity=".8" stroke-width="1.2"/>
+    <path d="M794 48H876" stroke="#58cfe9" stroke-width="2" stroke-linecap="round"/>
+    <text x="835" y="79" text-anchor="middle" fill="#f2f5fb" font-family="Arial,sans-serif" font-size="14" font-weight="700">PyCharm</text>
   </g>
 <g>
-    <rect x="676" y="168" width="200" height="62" rx="12" fill="#111f35" stroke="#8f6d35" stroke-opacity=".62" stroke-width="1.2"/>
-    <path d="M689 169H863" stroke="#f3bd4d" stroke-width="2.2" stroke-linecap="round"/>
-    <text x="776" y="206" text-anchor="middle" fill="#f2f5fb" font-family="Arial,sans-serif" font-size="20" font-weight="700">AI</text>
+    <rect x="894" y="47" width="102" height="54" rx="10" fill="#111f35" stroke="#b78b3c" stroke-opacity=".8" stroke-width="1.2"/>
+    <path d="M904 48H986" stroke="#f3bd4d" stroke-width="2" stroke-linecap="round"/>
+    <text x="945" y="79" text-anchor="middle" fill="#f2f5fb" font-family="Arial,sans-serif" font-size="14" font-weight="700">AI</text>
   </g>
 <g>
-    <rect x="892" y="168" width="200" height="62" rx="12" fill="#111f35" stroke="#8f6d35" stroke-opacity=".62" stroke-width="1.2"/>
-    <path d="M905 169H1079" stroke="#58cfe9" stroke-width="2.2" stroke-linecap="round"/>
-    <text x="992" y="206" text-anchor="middle" fill="#f2f5fb" font-family="Arial,sans-serif" font-size="17" font-weight="700">Machine Learning</text>
+    <rect x="1004" y="47" width="102" height="54" rx="10" fill="#111f35" stroke="#398da5" stroke-opacity=".8" stroke-width="1.2"/>
+    <path d="M1014 48H1096" stroke="#58cfe9" stroke-width="2" stroke-linecap="round"/>
+    <text x="1055" y="79" text-anchor="middle" fill="#f2f5fb" font-family="Arial,sans-serif" font-size="10" font-weight="700">Machine Learning</text>
   </g>
 </svg>
