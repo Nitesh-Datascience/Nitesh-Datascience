@@ -17,6 +17,9 @@
  <circle cx="360" cy="390" r="145" stroke="#9b8cf0" stroke-opacity=".52" stroke-width="1.5" stroke-dasharray="3 8"/>
  <circle cx="360" cy="390" r="238" stroke="#54cde7" stroke-opacity=".58" stroke-width="1.7" stroke-dasharray="5 10"/>
  <circle cx="360" cy="390" r="286" stroke="#e9b85e" stroke-opacity=".24" stroke-width="1"/>
+ <circle id="outer-surround" cx="360" cy="390" r="300" stroke="#e9b85e" stroke-opacity=".9" stroke-width="2.8"/>
+ <circle cx="360" cy="390" r="306" stroke="#54cde7" stroke-opacity=".5" stroke-width="1.2" stroke-dasharray="2 11"/>
+
 </g>
 <!-- Inner orbit: each skill is a circular planet and moves independently along the orbit. -->
 <g filter="url(#glow)">
