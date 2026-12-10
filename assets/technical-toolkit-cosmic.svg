@@ -1,36 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380" role="img" aria-labelledby="title desc">
-<title id="title">Technical Toolkit</title>
-<desc id="desc">Python, AI and ML, SQL, Power BI, Pandas, NumPy, GitHub, Jupyter and PyCharm shown as planets in a dark cosmic scene.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 900 340" role="img" aria-labelledby="title desc">
+<title id="title">Technical Toolkit — Individual Circular Orbits</title>
+<desc id="desc">Nine skills, each represented by a planet moving on its own circular orbit around a golden central sun.</desc>
 <defs>
  <radialGradient id="bg"><stop stop-color="#102337"/><stop offset=".68" stop-color="#07131f"/><stop offset="1" stop-color="#03070d"/></radialGradient>
  <radialGradient id="gold"><stop stop-color="#fff8c8"/><stop offset=".32" stop-color="#ffe18a"/><stop offset=".72" stop-color="#ffad4c"/><stop offset="1" stop-color="#d96537"/></radialGradient>
- <radialGradient id="blue"><stop stop-color="#d5faff"/><stop offset=".38" stop-color="#65c9df"/><stop offset=".76" stop-color="#286b91"/><stop offset="1" stop-color="#15213d"/></radialGradient>
- <radialGradient id="purple"><stop stop-color="#e7dcff"/><stop offset=".48" stop-color="#9888d4"/><stop offset="1" stop-color="#332b55"/></radialGradient>
- <radialGradient id="rust"><stop stop-color="#f1d1b7"/><stop offset=".52" stop-color="#b47d69"/><stop offset="1" stop-color="#463342"/></radialGradient>
  <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="10"/></filter>
 </defs>
 <rect width="900" height="340" rx="16" fill="url(#bg)"/>
 <g fill="#d8f1ff" opacity=".5"><circle cx="36" cy="40" r="1.3"/><circle cx="100" cy="290" r="1"/><circle cx="188" cy="70" r="1.2"/><circle cx="265" cy="300" r="1.2"/><circle cx="365" cy="28" r="1"/><circle cx="540" cy="45" r="1.3"/><circle cx="710" cy="300" r="1.1"/><circle cx="835" cy="55" r="1.4"/><circle cx="870" cy="250" r="1"/><circle cx="600" cy="180" r="1"/></g>
-<g fill="none" stroke="#a9d7e9" stroke-opacity=".24" stroke-width="1.15">
- <animateTransform attributeName="transform" type="rotate" from="0 450 172" to="-360 450 172" dur="90s" repeatCount="indefinite"/>
- <ellipse cx="450" cy="172" rx="410" ry="112" transform="rotate(-8 450 172)"/>
- <ellipse cx="450" cy="172" rx="340" ry="82" transform="rotate(12 450 172)"/>
- <ellipse cx="450" cy="172" rx="245" ry="55" transform="rotate(-17 450 172)"/>
- <ellipse cx="450" cy="172" rx="170" ry="36" transform="rotate(20 450 172)"/>
+<circle cx="450" cy="170" r="58" fill="none" stroke="#a9d7e9" stroke-opacity="0.32" stroke-width="1"/>
+<circle cx="450" cy="170" r="69" fill="none" stroke="#a9d7e9" stroke-opacity="0.22" stroke-width="1"/>
+<circle cx="450" cy="170" r="80" fill="none" stroke="#a9d7e9" stroke-opacity="0.32" stroke-width="1"/>
+<circle cx="450" cy="170" r="91" fill="none" stroke="#a9d7e9" stroke-opacity="0.22" stroke-width="1"/>
+<circle cx="450" cy="170" r="102" fill="none" stroke="#a9d7e9" stroke-opacity="0.32" stroke-width="1"/>
+<circle cx="450" cy="170" r="113" fill="none" stroke="#a9d7e9" stroke-opacity="0.22" stroke-width="1"/>
+<circle cx="450" cy="170" r="124" fill="none" stroke="#a9d7e9" stroke-opacity="0.32" stroke-width="1"/>
+<circle cx="450" cy="170" r="135" fill="none" stroke="#a9d7e9" stroke-opacity="0.22" stroke-width="1"/>
+<circle cx="450" cy="170" r="146" fill="none" stroke="#a9d7e9" stroke-opacity="0.32" stroke-width="1"/>
+<circle cx="450" cy="170" r="65" fill="#ffb75b" opacity=".22" filter="url(#glow)"/>
+<circle cx="450" cy="170" r="43" fill="url(#gold)"><animate attributeName="r" values="41;44;41" dur="4s" repeatCount="indefinite"/></circle>
+<text x="450" y="174" text-anchor="middle" fill="#573526" font-family="Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1">CODLYTIC</text>
+<g>
+ <animateTransform attributeName="transform" type="rotate" from="0 450 170" to="360 450 170" dur="34s" repeatCount="indefinite"/>
+ <circle cx="505.16" cy="187.92" r="17" fill="#65c9df" opacity=".16"/>
+ <circle cx="505.16" cy="187.92" r="13" fill="#65c9df" stroke="#e5faff" stroke-opacity=".65" stroke-width="1"/>
+ <circle cx="501.52" cy="184.02" r="3.64" fill="#fff" opacity=".48"/>
+ <text x="505.16" y="213.92" text-anchor="middle" fill="#e6f5ff" font-family="Arial,sans-serif" font-size="10" font-weight="600">Python</text>
 </g>
-<circle cx="450" cy="172" r="67" fill="#ffb75b" opacity=".22" filter="url(#glow)"/>
-<circle cx="450" cy="172" r="43" fill="url(#gold)">
- <animate attributeName="r" values="41;44;41" dur="4s" repeatCount="indefinite"/>
-</circle>
-<g font-family="Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle" fill="#e6f5ff">
- <g><animateTransform attributeName="transform" type="rotate" from="0 450 172" to="360 450 172" dur="34s" repeatCount="indefinite"/><circle cx="96" cy="130" r="20" fill="url(#blue)"/><text x="96" y="163">Python</text></g>
- <g><animateTransform attributeName="transform" type="rotate" from="0 450 172" to="360 450 172" dur="27s" repeatCount="indefinite"/><circle cx="245" cy="83" r="17" fill="url(#purple)"/><text x="245" y="111">AI / ML</text></g>
- <g><animateTransform attributeName="transform" type="rotate" from="0 450 172" to="360 450 172" dur="31s" repeatCount="indefinite"/><circle cx="655" cy="78" r="19" fill="url(#rust)"/><text x="655" y="109">SQL</text></g>
- <g><animateTransform attributeName="transform" type="rotate" from="0 450 172" to="360 450 172" dur="38s" repeatCount="indefinite"/><circle cx="797" cy="184" r="22" fill="url(#blue)"/><text x="797" y="218">Power BI</text></g>
- <g><animateTransform attributeName="transform" type="rotate" from="0 450 172" to="360 450 172" dur="29s" repeatCount="indefinite"/><circle cx="666" cy="271" r="16" fill="url(#purple)"/><text x="666" y="297">Pandas</text></g>
- <g><animateTransform attributeName="transform" type="rotate" from="0 450 172" to="360 450 172" dur="36s" repeatCount="indefinite"/><circle cx="290" cy="267" r="17" fill="url(#rust)"/><text x="290" y="295">NumPy</text></g>
- <g><animateTransform attributeName="transform" type="rotate" from="0 450 172" to="360 450 172" dur="25s" repeatCount="indefinite"/><circle cx="115" cy="245" r="13" fill="url(#purple)"/><text x="115" y="269">GitHub</text></g>
- <g><animateTransform attributeName="transform" type="rotate" from="0 450 172" to="360 450 172" dur="33s" repeatCount="indefinite"/><circle cx="790" cy="78" r="13" fill="url(#rust)"/><text x="790" y="101">Jupyter</text></g>
- <g><animateTransform attributeName="transform" type="rotate" from="0 450 172" to="360 450 172" dur="30s" repeatCount="indefinite"/><circle cx="478" cy="300" r="13" fill="url(#blue)"/><text x="478" y="324">PyCharm</text></g>
+<g>
+ <animateTransform attributeName="transform" type="rotate" from="0 450 170" to="360 450 170" dur="27s" repeatCount="indefinite"/>
+ <circle cx="486.56" cy="228.52" r="16" fill="#9888d4" opacity=".16"/>
+ <circle cx="486.56" cy="228.52" r="12" fill="#9888d4" stroke="#e5faff" stroke-opacity=".65" stroke-width="1"/>
+ <circle cx="483.20" cy="224.92" r="3.36" fill="#fff" opacity=".48"/>
+ <text x="486.56" y="253.52" text-anchor="middle" fill="#e6f5ff" font-family="Arial,sans-serif" font-size="10" font-weight="600">AI / ML</text>
+</g>
+<g>
+ <animateTransform attributeName="transform" type="rotate" from="0 450 170" to="360 450 170" dur="31s" repeatCount="indefinite"/>
+ <circle cx="436.11" cy="248.78" r="17" fill="#b47d69" opacity=".16"/>
+ <circle cx="436.11" cy="248.78" r="13" fill="#b47d69" stroke="#e5faff" stroke-opacity=".65" stroke-width="1"/>
+ <circle cx="432.47" cy="244.88" r="3.64" fill="#fff" opacity=".48"/>
+ <text x="436.11" y="274.78" text-anchor="middle" fill="#e6f5ff" font-family="Arial,sans-serif" font-size="10" font-weight="600">SQL</text>
+</g>
+<g>
+ <animateTransform attributeName="transform" type="rotate" from="0 450 170" to="360 450 170" dur="38s" repeatCount="indefinite"/>
+ <circle cx="375.46" cy="222.20" r="18" fill="#65c9df" opacity=".16"/>
+ <circle cx="375.46" cy="222.20" r="14" fill="#65c9df" stroke="#e5faff" stroke-opacity=".65" stroke-width="1"/>
+ <circle cx="371.54" cy="218.00" r="3.92" fill="#fff" opacity=".48"/>
+ <text x="375.46" y="249.20" text-anchor="middle" fill="#e6f5ff" font-family="Arial,sans-serif" font-size="10" font-weight="600">Power BI</text>
+</g>
+<g>
+ <animateTransform attributeName="transform" type="rotate" from="0 450 170" to="360 450 170" dur="29s" repeatCount="indefinite"/>
+ <circle cx="349.55" cy="152.29" r="16" fill="#9888d4" opacity=".16"/>
+ <circle cx="349.55" cy="152.29" r="12" fill="#9888d4" stroke="#e5faff" stroke-opacity=".65" stroke-width="1"/>
+ <circle cx="346.19" cy="148.69" r="3.36" fill="#fff" opacity=".48"/>
+ <text x="349.55" y="177.29" text-anchor="middle" fill="#e6f5ff" font-family="Arial,sans-serif" font-size="10" font-weight="600">Pandas</text>
+</g>
+<g>
+ <animateTransform attributeName="transform" type="rotate" from="0 450 170" to="360 450 170" dur="36s" repeatCount="indefinite"/>
+ <circle cx="377.37" cy="83.44" r="16" fill="#b47d69" opacity=".16"/>
+ <circle cx="377.37" cy="83.44" r="12" fill="#b47d69" stroke="#e5faff" stroke-opacity=".65" stroke-width="1"/>
+ <circle cx="374.01" cy="79.84" r="3.36" fill="#fff" opacity=".48"/>
+ <text x="377.37" y="108.44" text-anchor="middle" fill="#e6f5ff" font-family="Arial,sans-serif" font-size="10" font-weight="600">NumPy</text>
+</g>
+<g>
+ <animateTransform attributeName="transform" type="rotate" from="0 450 170" to="360 450 170" dur="25s" repeatCount="indefinite"/>
+ <circle cx="450.00" cy="46.00" r="15" fill="#9888d4" opacity=".16"/>
+ <circle cx="450.00" cy="46.00" r="11" fill="#9888d4" stroke="#e5faff" stroke-opacity=".65" stroke-width="1"/>
+ <circle cx="446.92" cy="42.70" r="3.08" fill="#fff" opacity=".48"/>
+ <text x="450.00" y="70.00" text-anchor="middle" fill="#e6f5ff" font-family="Arial,sans-serif" font-size="10" font-weight="600">GitHub</text>
+</g>
+<g>
+ <animateTransform attributeName="transform" type="rotate" from="0 450 170" to="360 450 170" dur="33s" repeatCount="indefinite"/>
+ <circle cx="536.78" cy="66.58" r="15" fill="#b47d69" opacity=".16"/>
+ <circle cx="536.78" cy="66.58" r="11" fill="#b47d69" stroke="#e5faff" stroke-opacity=".65" stroke-width="1"/>
+ <circle cx="533.70" cy="63.28" r="3.08" fill="#fff" opacity=".48"/>
+ <text x="536.78" y="90.58" text-anchor="middle" fill="#e6f5ff" font-family="Arial,sans-serif" font-size="10" font-weight="600">Jupyter</text>
+</g>
+<g>
+ <animateTransform attributeName="transform" type="rotate" from="0 450 170" to="360 450 170" dur="30s" repeatCount="indefinite"/>
+ <circle cx="591.03" cy="132.21" r="15" fill="#65c9df" opacity=".16"/>
+ <circle cx="591.03" cy="132.21" r="11" fill="#65c9df" stroke="#e5faff" stroke-opacity=".65" stroke-width="1"/>
+ <circle cx="587.95" cy="128.91" r="3.08" fill="#fff" opacity=".48"/>
+ <text x="591.03" y="156.21" text-anchor="middle" fill="#e6f5ff" font-family="Arial,sans-serif" font-size="10" font-weight="600">PyCharm</text>
 </g>
 </svg>
