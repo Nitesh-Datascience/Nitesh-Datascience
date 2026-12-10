@@ -1,39 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-labelledby="title desc">
-<title id="title">CODLYTIC Technical Toolkit — Cosmic Orbit</title>
-<desc id="desc">A compact dark-space illustration with glowing planets and elliptical orbits representing Python, AI, SQL, Power BI, Pandas, NumPy, GitHub, Jupyter and PyCharm around CODLYTIC.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-labelledby="title desc">
+<title id="title">Technical Toolkit</title>
+<desc id="desc">Python, AI and ML, SQL, Power BI, Pandas, NumPy, GitHub, Jupyter and PyCharm shown as planets in a dark cosmic scene.</desc>
 <defs>
- <radialGradient id="space"><stop stop-color="#14283b"/><stop offset=".72" stop-color="#07131f"/><stop offset="1" stop-color="#03080e"/></radialGradient>
- <radialGradient id="sun"><stop stop-color="#fff7c4"/><stop offset=".28" stop-color="#ffd46b"/><stop offset=".7" stop-color="#ff9b45"/><stop offset="1" stop-color="#a84d37"/></radialGradient>
- <radialGradient id="earth"><stop stop-color="#c6f7ff"/><stop offset=".35" stop-color="#42b9d6"/><stop offset=".72" stop-color="#23638b"/><stop offset="1" stop-color="#111e42"/></radialGradient>
- <radialGradient id="violet"><stop stop-color="#e5d9ff"/><stop offset=".45" stop-color="#8e7bd2"/><stop offset="1" stop-color="#252044"/></radialGradient>
- <radialGradient id="rock"><stop stop-color="#e7c9b2"/><stop offset=".5" stop-color="#a97868"/><stop offset="1" stop-color="#382c39"/></radialGradient>
- <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="9"/></filter>
- <filter id="planetGlow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3"/></filter>
+ <radialGradient id="bg"><stop stop-color="#102337"/><stop offset=".68" stop-color="#07131f"/><stop offset="1" stop-color="#03070d"/></radialGradient>
+ <radialGradient id="gold"><stop stop-color="#fff8c8"/><stop offset=".32" stop-color="#ffe18a"/><stop offset=".72" stop-color="#ffad4c"/><stop offset="1" stop-color="#d96537"/></radialGradient>
+ <radialGradient id="blue"><stop stop-color="#d5faff"/><stop offset=".38" stop-color="#65c9df"/><stop offset=".76" stop-color="#286b91"/><stop offset="1" stop-color="#15213d"/></radialGradient>
+ <radialGradient id="purple"><stop stop-color="#e7dcff"/><stop offset=".48" stop-color="#9888d4"/><stop offset="1" stop-color="#332b55"/></radialGradient>
+ <radialGradient id="rust"><stop stop-color="#f1d1b7"/><stop offset=".52" stop-color="#b47d69"/><stop offset="1" stop-color="#463342"/></radialGradient>
+ <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="10"/></filter>
 </defs>
-<rect width="900" height="360" rx="18" fill="url(#space)" stroke="#6ecfe8" stroke-opacity=".35"/>
-<g fill="#d9f3ff" opacity=".55"><circle cx="42" cy="48" r="1.4"/><circle cx="130" cy="300" r="1.3"/><circle cx="220" cy="55" r="1.2"/><circle cx="340" cy="310" r="1.5"/><circle cx="480" cy="34" r="1.2"/><circle cx="590" cy="310" r="1.2"/><circle cx="740" cy="48" r="1.5"/><circle cx="850" cy="270" r="1.2"/><circle cx="800" cy="115" r="1"/><circle cx="95" cy="170" r="1"/></g>
-<g fill="none" stroke="#9ac9dc" stroke-opacity=".23">
- <ellipse cx="450" cy="183" rx="365" ry="112" transform="rotate(-8 450 183)" stroke-width="1.2"/>
- <ellipse cx="450" cy="183" rx="300" ry="76" transform="rotate(13 450 183)" stroke-width="1"/>
- <ellipse cx="450" cy="183" rx="220" ry="48" transform="rotate(-17 450 183)" stroke-width="1"/>
+<rect width="900" height="340" rx="16" fill="url(#bg)"/>
+<g fill="#d8f1ff" opacity=".5"><circle cx="36" cy="40" r="1.3"/><circle cx="100" cy="290" r="1"/><circle cx="188" cy="70" r="1.2"/><circle cx="265" cy="300" r="1.2"/><circle cx="365" cy="28" r="1"/><circle cx="540" cy="45" r="1.3"/><circle cx="710" cy="300" r="1.1"/><circle cx="835" cy="55" r="1.4"/><circle cx="870" cy="250" r="1"/><circle cx="600" cy="180" r="1"/></g>
+<g fill="none" stroke="#a9d7e9" stroke-opacity=".24" stroke-width="1.15">
+ <ellipse cx="450" cy="172" rx="410" ry="112" transform="rotate(-8 450 172)"/>
+ <ellipse cx="450" cy="172" rx="340" ry="82" transform="rotate(12 450 172)"/>
+ <ellipse cx="450" cy="172" rx="245" ry="55" transform="rotate(-17 450 172)"/>
+ <ellipse cx="450" cy="172" rx="170" ry="36" transform="rotate(20 450 172)"/>
 </g>
-<text x="450" y="38" text-anchor="middle" fill="#91dff1" font-family="Arial,sans-serif" font-size="10" letter-spacing="4">TECHNICAL TOOLKIT</text>
-<text x="450" y="63" text-anchor="middle" fill="#eaf8ff" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="3">CODLYTIC</text>
-<circle cx="450" cy="190" r="62" fill="#ffb65d" opacity=".16" filter="url(#softGlow)"/>
-<circle cx="450" cy="190" r="42" fill="url(#sun)"/>
-<circle cx="437" cy="177" r="12" fill="#fff4c1" opacity=".55" filter="url(#planetGlow)"/>
-<text x="450" y="195" text-anchor="middle" fill="#482b25" font-family="Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="1">CODE</text>
-<g font-family="Arial,sans-serif" font-size="10" font-weight="700" text-anchor="middle">
- <g><circle cx="125" cy="128" r="23" fill="#54c6df" opacity=".15" filter="url(#softGlow)"/><circle cx="125" cy="128" r="16" fill="url(#earth)"/><text x="125" y="158" fill="#c7f3ff">Python</text></g>
- <g><circle cx="285" cy="95" r="18" fill="url(#violet)"/><text x="285" y="122" fill="#dcd3ff">AI / ML</text></g>
- <g><circle cx="690" cy="95" r="20" fill="url(#rock)"/><text x="690" y="126" fill="#f0d7ca">SQL</text></g>
- <g><circle cx="785" cy="205" r="24" fill="url(#earth)"/><text x="785" y="239" fill="#c7f3ff">Power BI</text></g>
- <g><circle cx="650" cy="275" r="17" fill="url(#violet)"/><text x="650" y="301" fill="#dcd3ff">Pandas</text></g>
- <g><circle cx="300" cy="280" r="18" fill="url(#rock)"/><text x="300" y="309" fill="#f0d7ca">NumPy</text></g>
- <g><circle cx="95" cy="245" r="13" fill="url(#violet)"/><text x="95" y="269" fill="#dcd3ff">GitHub</text></g>
- <g><circle cx="810" cy="85" r="13" fill="url(#rock)"/><text x="810" y="108" fill="#f0d7ca">Jupyter</text></g>
- <g><circle cx="470" cy="302" r="13" fill="url(#earth)"/><text x="470" y="326" fill="#c7f3ff">PyCharm</text></g>
+<circle cx="450" cy="172" r="67" fill="#ffb75b" opacity=".22" filter="url(#glow)"/>
+<circle cx="450" cy="172" r="43" fill="url(#gold)"/>
+<g font-family="Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle" fill="#e6f5ff">
+ <g><circle cx="96" cy="130" r="20" fill="url(#blue)"/><text x="96" y="163">Python</text></g>
+ <g><circle cx="245" cy="83" r="17" fill="url(#purple)"/><text x="245" y="111">AI / ML</text></g>
+ <g><circle cx="655" cy="78" r="19" fill="url(#rust)"/><text x="655" y="109">SQL</text></g>
+ <g><circle cx="797" cy="184" r="22" fill="url(#blue)"/><text x="797" y="218">Power BI</text></g>
+ <g><circle cx="666" cy="271" r="16" fill="url(#purple)"/><text x="666" y="297">Pandas</text></g>
+ <g><circle cx="290" cy="267" r="17" fill="url(#rust)"/><text x="290" y="295">NumPy</text></g>
+ <g><circle cx="115" cy="245" r="13" fill="url(#purple)"/><text x="115" y="269">GitHub</text></g>
+ <g><circle cx="790" cy="78" r="13" fill="url(#rust)"/><text x="790" y="101">Jupyter</text></g>
+ <g><circle cx="478" cy="300" r="13" fill="url(#blue)"/><text x="478" y="324">PyCharm</text></g>
 </g>
-<g fill="none" stroke="#d6f5ff" stroke-opacity=".25" stroke-width="1"><path d="M125 128 Q280 15 450 148"/><path d="M690 95 Q570 40 450 148"/><path d="M785 205 Q620 355 492 211"/><path d="M300 280 Q365 345 430 225"/></g>
-<g fill="#b4c8d9" font-family="Arial,sans-serif" font-size="8" letter-spacing="2"><text x="450" y="346" text-anchor="middle">DATA · DEVELOPMENT · INTELLIGENCE</text></g>
 </svg>
