@@ -12,22 +12,25 @@
 <rect width="900" height="340" rx="16" fill="url(#bg)"/>
 <g fill="#d8f1ff" opacity=".5"><circle cx="36" cy="40" r="1.3"/><circle cx="100" cy="290" r="1"/><circle cx="188" cy="70" r="1.2"/><circle cx="265" cy="300" r="1.2"/><circle cx="365" cy="28" r="1"/><circle cx="540" cy="45" r="1.3"/><circle cx="710" cy="300" r="1.1"/><circle cx="835" cy="55" r="1.4"/><circle cx="870" cy="250" r="1"/><circle cx="600" cy="180" r="1"/></g>
 <g fill="none" stroke="#a9d7e9" stroke-opacity=".24" stroke-width="1.15">
+ <animateTransform attributeName="transform" type="rotate" from="0 450 172" to="-360 450 172" dur="90s" repeatCount="indefinite"/>
  <ellipse cx="450" cy="172" rx="410" ry="112" transform="rotate(-8 450 172)"/>
  <ellipse cx="450" cy="172" rx="340" ry="82" transform="rotate(12 450 172)"/>
  <ellipse cx="450" cy="172" rx="245" ry="55" transform="rotate(-17 450 172)"/>
  <ellipse cx="450" cy="172" rx="170" ry="36" transform="rotate(20 450 172)"/>
 </g>
 <circle cx="450" cy="172" r="67" fill="#ffb75b" opacity=".22" filter="url(#glow)"/>
-<circle cx="450" cy="172" r="43" fill="url(#gold)"/>
+<circle cx="450" cy="172" r="43" fill="url(#gold)">
+ <animate attributeName="r" values="41;44;41" dur="4s" repeatCount="indefinite"/>
+</circle>
 <g font-family="Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle" fill="#e6f5ff">
- <g><circle cx="96" cy="130" r="20" fill="url(#blue)"/><text x="96" y="163">Python</text></g>
- <g><circle cx="245" cy="83" r="17" fill="url(#purple)"/><text x="245" y="111">AI / ML</text></g>
- <g><circle cx="655" cy="78" r="19" fill="url(#rust)"/><text x="655" y="109">SQL</text></g>
- <g><circle cx="797" cy="184" r="22" fill="url(#blue)"/><text x="797" y="218">Power BI</text></g>
- <g><circle cx="666" cy="271" r="16" fill="url(#purple)"/><text x="666" y="297">Pandas</text></g>
- <g><circle cx="290" cy="267" r="17" fill="url(#rust)"/><text x="290" y="295">NumPy</text></g>
- <g><circle cx="115" cy="245" r="13" fill="url(#purple)"/><text x="115" y="269">GitHub</text></g>
- <g><circle cx="790" cy="78" r="13" fill="url(#rust)"/><text x="790" y="101">Jupyter</text></g>
- <g><circle cx="478" cy="300" r="13" fill="url(#blue)"/><text x="478" y="324">PyCharm</text></g>
+ <g><animateTransform attributeName="transform" type="rotate" from="0 450 172" to="360 450 172" dur="34s" repeatCount="indefinite"/><circle cx="96" cy="130" r="20" fill="url(#blue)"/><text x="96" y="163">Python</text></g>
+ <g><animateTransform attributeName="transform" type="rotate" from="0 450 172" to="360 450 172" dur="27s" repeatCount="indefinite"/><circle cx="245" cy="83" r="17" fill="url(#purple)"/><text x="245" y="111">AI / ML</text></g>
+ <g><animateTransform attributeName="transform" type="rotate" from="0 450 172" to="360 450 172" dur="31s" repeatCount="indefinite"/><circle cx="655" cy="78" r="19" fill="url(#rust)"/><text x="655" y="109">SQL</text></g>
+ <g><animateTransform attributeName="transform" type="rotate" from="0 450 172" to="360 450 172" dur="38s" repeatCount="indefinite"/><circle cx="797" cy="184" r="22" fill="url(#blue)"/><text x="797" y="218">Power BI</text></g>
+ <g><animateTransform attributeName="transform" type="rotate" from="0 450 172" to="360 450 172" dur="29s" repeatCount="indefinite"/><circle cx="666" cy="271" r="16" fill="url(#purple)"/><text x="666" y="297">Pandas</text></g>
+ <g><animateTransform attributeName="transform" type="rotate" from="0 450 172" to="360 450 172" dur="36s" repeatCount="indefinite"/><circle cx="290" cy="267" r="17" fill="url(#rust)"/><text x="290" y="295">NumPy</text></g>
+ <g><animateTransform attributeName="transform" type="rotate" from="0 450 172" to="360 450 172" dur="25s" repeatCount="indefinite"/><circle cx="115" cy="245" r="13" fill="url(#purple)"/><text x="115" y="269">GitHub</text></g>
+ <g><animateTransform attributeName="transform" type="rotate" from="0 450 172" to="360 450 172" dur="33s" repeatCount="indefinite"/><circle cx="790" cy="78" r="13" fill="url(#rust)"/><text x="790" y="101">Jupyter</text></g>
+ <g><animateTransform attributeName="transform" type="rotate" from="0 450 172" to="360 450 172" dur="30s" repeatCount="indefinite"/><circle cx="478" cy="300" r="13" fill="url(#blue)"/><text x="478" y="324">PyCharm</text></g>
 </g>
 </svg>
