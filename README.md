@@ -24,7 +24,7 @@
 ## ✦ TECHNICAL TOOLKIT
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/codlytic-skills-orbit.svg?v=18" alt="CODLYTIC compact cosmic technical toolkit" width="68%" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/codlytic-skills-orbit.svg?v=19" alt="Technical Toolkit" width="58%" />
 </p>
 
 ## ✦ ANALYTICS DASHBOARD
