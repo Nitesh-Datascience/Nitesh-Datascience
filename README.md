@@ -1,6 +1,6 @@
 <!-- CODLYTIC | Visual GitHub Profile -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/codlytic-galaxy-hero.svg?v=4" alt="Nitesh Kumar — CODLYTIC" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/codlytic-galaxy-hero.svg?v=5" alt="Nitesh Kumar — CODLYTIC" width="100%" />
 </p>
 
 <p align="center">
