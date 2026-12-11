@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="t d">
 <title id="t">Nitesh Kumar — CODLYTIC</title>
-<desc id="d">Dark navy profile banner with NK initials inside a glowing violet orb, animated orbit rings and drifting particles.</desc>
+<desc id="d">Dark navy CODLYTIC profile banner featuring Nitesh Kumar's original transparent cutout portrait, name and data analytics specialization.</desc>
 <style>
 @keyframes spin{to{transform:rotate(360deg)}} @keyframes reverse{to{transform:rotate(-360deg)}}
 @keyframes twinkle{0%,100%{opacity:.22;transform:scale(.65)}50%{opacity:1;transform:scale(1.35)}}
@@ -16,17 +16,11 @@
 <radialGradient id="orb"><stop stop-color="#b79aff" stop-opacity=".28"/><stop offset=".68" stop-color="#7444d8" stop-opacity=".12"/><stop offset="1" stop-color="#21163f" stop-opacity="0"/></radialGradient>
 <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e4d7ff"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#6d45d5"/></linearGradient>
 <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<clipPath id="portrait"><circle cx="172" cy="207" r="104"/></clipPath>
 </defs>
 <rect width="1200" height="430" rx="22" fill="url(#bg)"/>
 <path d="M0 360 Q300 300 560 390 T1200 330" fill="none" stroke="#9b7cff" stroke-opacity=".12" stroke-width="2"/>
 <circle cx="172" cy="207" r="170" fill="url(#orb)" class="glow"/>
-<circle class="orbit1" cx="172" cy="207" r="132" fill="none" stroke="url(#violet)" stroke-width="2.4" filter="url(#softGlow)"/>
-<ellipse class="orbit2" cx="172" cy="207" rx="151" ry="119" fill="none" stroke="#9b7cff" stroke-opacity=".68" stroke-width="1.5" stroke-dasharray="3 9"/>
-<circle cx="172" cy="207" r="113" fill="#0d1025" stroke="#c4b5fd" stroke-width="2.5" filter="url(#softGlow)"/>
-<circle cx="172" cy="207" r="104" fill="#241b43"/>
-<text x="172" y="225" text-anchor="middle" font-family="Arial,sans-serif" font-size="58" font-weight="800" fill="#d8c8ff" letter-spacing="2">NK</text>
-<circle cx="172" cy="207" r="104" fill="none" stroke="#d8c8ff" stroke-opacity=".9" stroke-width="2"/>
+<image href="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/nitesh-profile-photo.png" x="12" y="8" width="340" height="410" preserveAspectRatio="xMidYMax meet"/>
 <g fill="#d9c7ff" filter="url(#softGlow)">
 <circle class="p" cx="172" cy="62" r="3.5"/><circle class="p p2" cx="302" cy="145" r="3"/><circle class="p p3" cx="286" cy="291" r="4"/><circle class="p p4" cx="73" cy="321" r="3"/><circle class="p p5" cx="31" cy="178" r="4"/><circle class="p p3" cx="225" cy="79" r="2.5"/><circle class="p p4" cx="45" cy="265" r="2.5"/><circle class="p p2" cx="315" cy="229" r="2.5"/>
 </g>
