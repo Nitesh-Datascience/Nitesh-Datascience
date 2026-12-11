@@ -24,7 +24,7 @@
 ## ✦ TECHNICAL TOOLKIT
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/technical-toolkit-cosmic.svg?v=26" alt="Technical Toolkit" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/technical-toolkit-cosmic.svg?v=27" alt="Technical Toolkit" width="100%" />
 </p>
 
 ## ✦ ANALYTICS DASHBOARD
