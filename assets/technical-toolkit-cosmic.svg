@@ -8,8 +8,9 @@
 </defs>
 <rect width="900" height="340" rx="16" fill="url(#bg)"/>
 <g fill="#d8f1ff" opacity=".5">
-<g transform="translate(450 170) scale(1.8 0.9) translate(-450 -170)">
+<g>
 <circle cx="36" cy="40" r="1.3"/><circle cx="100" cy="290" r="1"/><circle cx="188" cy="70" r="1.2"/><circle cx="265" cy="300" r="1.2"/><circle cx="365" cy="28" r="1"/><circle cx="540" cy="45" r="1.3"/><circle cx="710" cy="300" r="1.1"/><circle cx="835" cy="55" r="1.4"/><circle cx="870" cy="250" r="1"/><circle cx="600" cy="180" r="1"/></g>
+<g transform="translate(450 170) scale(2.25 1.0) translate(-450 -170)">
 <circle cx="450" cy="170" r="58" fill="none" stroke="#a9d7e9" stroke-opacity="0.32" stroke-width="1"/>
 <circle cx="450" cy="170" r="69" fill="none" stroke="#a9d7e9" stroke-opacity="0.22" stroke-width="1"/>
 <circle cx="450" cy="170" r="80" fill="none" stroke="#a9d7e9" stroke-opacity="0.32" stroke-width="1"/>
@@ -84,6 +85,7 @@
  <circle cx="591.03" cy="132.21" r="11" fill="#65c9df" stroke="#e5faff" stroke-opacity=".65" stroke-width="1"/>
  <circle cx="587.95" cy="128.91" r="3.08" fill="#fff" opacity=".48"/>
  <text x="591.03" y="156.21" text-anchor="middle" fill="#e6f5ff" font-family="Arial,sans-serif" font-size="10" font-weight="600">PyCharm</text>
+</g>
 </g>
 
 </g>
