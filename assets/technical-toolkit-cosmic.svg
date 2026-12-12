@@ -2,7 +2,7 @@
 <title id="title">CODLYTIC Technical Toolkit — Orbiting Skills</title>
 <desc id="desc">Nine technology skills travel smoothly along their own fixed elliptical orbit lines around a central DATA CORE.</desc>
 <defs>
- <radialGradient id="bg"><stop stop-color="#102337"/><stop offset=".72" stop-color="#07131f"/><stop offset="1" stop-color="#03070d"/></radialGradient>
+ <radialGradient id="bg"><stop stop-color="#17344a"/><stop offset=".72" stop-color="#0a1c2c"/><stop offset="1" stop-color="#06101b"/></radialGradient>
  <radialGradient id="gold"><stop stop-color="#fff8c8"/><stop offset=".35" stop-color="#ffe18a"/><stop offset=".75" stop-color="#ffad4c"/><stop offset="1" stop-color="#d96537"/></radialGradient>
  <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="9"/></filter>
 </defs>
@@ -12,15 +12,15 @@
 </g>
 <!-- Dedicated fixed orbit line for each skill -->
 <g fill="none" stroke="#a9d7e9" stroke-width="1.15">
- <ellipse cx="450" cy="170" rx="78" ry="30" stroke-opacity=".38"/>
- <ellipse cx="450" cy="170" rx="116" ry="44" stroke-opacity=".27"/>
- <ellipse cx="450" cy="170" rx="154" ry="58" stroke-opacity=".38"/>
- <ellipse cx="450" cy="170" rx="192" ry="72" stroke-opacity=".27"/>
- <ellipse cx="450" cy="170" rx="230" ry="86" stroke-opacity=".38"/>
- <ellipse cx="450" cy="170" rx="268" ry="100" stroke-opacity=".27"/>
- <ellipse cx="450" cy="170" rx="306" ry="114" stroke-opacity=".38"/>
- <ellipse cx="450" cy="170" rx="344" ry="128" stroke-opacity=".27"/>
- <ellipse cx="450" cy="170" rx="382" ry="142" stroke-opacity=".38"/>
+ <ellipse cx="450" cy="170" rx="78" ry="30" stroke-opacity=".62"/>
+ <ellipse cx="450" cy="170" rx="116" ry="44" stroke-opacity=".48"/>
+ <ellipse cx="450" cy="170" rx="154" ry="58" stroke-opacity=".62"/>
+ <ellipse cx="450" cy="170" rx="192" ry="72" stroke-opacity=".48"/>
+ <ellipse cx="450" cy="170" rx="230" ry="86" stroke-opacity=".62"/>
+ <ellipse cx="450" cy="170" rx="268" ry="100" stroke-opacity=".48"/>
+ <ellipse cx="450" cy="170" rx="306" ry="114" stroke-opacity=".62"/>
+ <ellipse cx="450" cy="170" rx="344" ry="128" stroke-opacity=".48"/>
+ <ellipse cx="450" cy="170" rx="382" ry="142" stroke-opacity=".62"/>
 </g>
 <!-- DATA CORE inspired by the About Me ring treatment -->
 <g transform="translate(450 170)">
@@ -30,19 +30,19 @@
  <circle r="39" fill="none" stroke="#a7a4ff" stroke-opacity=".22"/>
  <g fill="none" stroke="#f5b942" stroke-opacity=".34"><ellipse rx="58" ry="23" transform="rotate(-28)"/><ellipse rx="48" ry="19" transform="rotate(34)"/></g>
  <circle r="31" fill="#101c30" stroke="url(#gold)" stroke-width="1.6"/>
- <text y="-3" text-anchor="middle" fill="#fff3c9" font-family="Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1.5">DATA</text>
- <text y="12" text-anchor="middle" fill="#a9bdd7" font-family="Arial,sans-serif" font-size="7" font-weight="700" letter-spacing="1.8">CORE</text>
+ <text y="-3" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1.5">DATA</text>
+ <text y="12" text-anchor="middle" fill="#d9eaff" font-family="Arial,sans-serif" font-size="7" font-weight="700" letter-spacing="1.8">CORE</text>
 </g>
 <!-- Each skill badge moves along exactly the matching fixed ellipse; label stays upright. -->
 <g font-family="Arial,sans-serif" font-size="10" font-weight="700" text-anchor="middle">
- <g fill="#65c9df"><circle r="13" cy="-5" fill="#65c9df" fill-opacity=".18"/><circle r="10" cy="-5" fill="#173b4c" stroke="#65c9df"/><text y="-2" fill="#e6faff" font-size="8">Py</text><text y="16" fill="#e6f5ff">Python</text><animateMotion dur="22s" begin="0s" repeatCount="indefinite" rotate="0" path="M 450,170 m 0,-30 a 78,30 0 1,0 0,60 a 78,30 0 1,0 0,-60"/></g>
- <g fill="#9888d4"><circle r="13" cy="-5" fill="#9888d4" fill-opacity=".18"/><circle r="10" cy="-5" fill="#282343" stroke="#9888d4"/><text y="-2" fill="#f0eaff" font-size="8">AI</text><text y="16" fill="#e6f5ff">AI / ML</text><animateMotion dur="27s" begin="2.4s" repeatCount="indefinite" rotate="0" path="M 450,170 m 77.62,-32.7 a 116,44 0 1,0 -155.24,65.4 a 116,44 0 1,0 155.24,-65.4"/></g>
- <g fill="#b47d69"><circle r="13" cy="-5" fill="#b47d69" fill-opacity=".18"/><circle r="10" cy="-5" fill="#3b2925" stroke="#b47d69"/><text y="-2" fill="#fff0e8" font-size="8">SQL</text><text y="16" fill="#e6f5ff">SQL</text><animateMotion dur="32s" begin="4.8s" repeatCount="indefinite" rotate="0" path="M 450,170 m 153.16,-6.06 a 154,58 0 1,0 -306.32,12.12 a 154,58 0 1,0 306.32,-12.12"/></g>
- <g fill="#e7bd59"><circle r="13" cy="-5" fill="#e7bd59" fill-opacity=".18"/><circle r="10" cy="-5" fill="#40351c" stroke="#e7bd59"/><text y="-2" fill="#fff2c8" font-size="7">BI</text><text y="16" fill="#e6f5ff">Power BI</text><animateMotion dur="37s" begin="7.2s" repeatCount="indefinite" rotate="0" path="M 450,170 m 155.33,42.32 a 192,72 0 1,0 -310.66,-84.64 a 192,72 0 1,0 310.66,84.64"/></g>
- <g fill="#65c9df"><circle r="13" cy="-5" fill="#65c9df" fill-opacity=".18"/><circle r="10" cy="-5" fill="#173b4c" stroke="#65c9df"/><text y="-2" fill="#e6faff" font-size="7">Pd</text><text y="16" fill="#e6f5ff">Pandas</text><animateMotion dur="42s" begin="9.6s" repeatCount="indefinite" rotate="0" path="M 450,170 m 47.82,84.12 a 230,86 0 1,0 -95.64,-168.24 a 230,86 0 1,0 95.64,168.24"/></g>
- <g fill="#b47d69"><circle r="13" cy="-5" fill="#b47d69" fill-opacity=".18"/><circle r="10" cy="-5" fill="#3b2925" stroke="#b47d69"/><text y="-2" fill="#fff0e8" font-size="7">Np</text><text y="16" fill="#e6f5ff">NumPy</text><animateMotion dur="47s" begin="12s" repeatCount="indefinite" rotate="0" path="M 450,170 m -134,86.6 a 268,100 0 1,0 268,-173.2 a 268,100 0 1,0 -268,173.2"/></g>
- <g fill="#9888d4"><circle r="13" cy="-5" fill="#9888d4" fill-opacity=".18"/><circle r="10" cy="-5" fill="#282343" stroke="#9888d4"/><text y="-2" fill="#f0eaff" font-size="7">GH</text><text y="16" fill="#e6f5ff">GitHub</text><animateMotion dur="52s" begin="14.4s" repeatCount="indefinite" rotate="0" path="M 450,170 m -291.02,35.23 a 306,114 0 1,0 582.04,-70.46 a 306,114 0 1,0 -582.04,70.46"/></g>
- <g fill="#e7bd59"><circle r="13" cy="-5" fill="#e7bd59" fill-opacity=".18"/><circle r="10" cy="-5" fill="#40351c" stroke="#e7bd59"/><text y="-2" fill="#fff2c8" font-size="7">J</text><text y="16" fill="#e6f5ff">Jupyter</text><animateMotion dur="57s" begin="16.8s" repeatCount="indefinite" rotate="0" path="M 450,170 m -314.26,-52.06 a 344,128 0 1,0 628.52,104.12 a 344,128 0 1,0 -628.52,-104.12"/></g>
- <g fill="#65c9df"><circle r="13" cy="-5" fill="#65c9df" fill-opacity=".18"/><circle r="10" cy="-5" fill="#173b4c" stroke="#65c9df"/><text y="-2" fill="#e6faff" font-size="7">PC</text><text y="16" fill="#e6f5ff">PyCharm</text><animateMotion dur="62s" begin="19.2s" repeatCount="indefinite" rotate="0" path="M 450,170 m -155.37,-129.72 a 382,142 0 1,0 310.74,259.44 a 382,142 0 1,0 -310.74,-259.44"/></g>
+ <g fill="#65c9df"><circle r="13" cy="-5" fill="#65c9df" fill-opacity=".18"/><circle r="10" cy="-5" fill="#173b4c" stroke="#65c9df"/><text y="-2" fill="#e6faff" font-size="8">Py</text><text y="16" fill="#ffffff">Python</text><animateMotion dur="22s" begin="0s" repeatCount="indefinite" rotate="0" path="M 450,170 m 0,-30 a 78,30 0 1,0 0,60 a 78,30 0 1,0 0,-60"/></g>
+ <g fill="#9888d4"><circle r="13" cy="-5" fill="#9888d4" fill-opacity=".18"/><circle r="10" cy="-5" fill="#282343" stroke="#9888d4"/><text y="-2" fill="#f0eaff" font-size="8">AI</text><text y="16" fill="#ffffff">AI / ML</text><animateMotion dur="27s" begin="2.4s" repeatCount="indefinite" rotate="0" path="M 450,170 m 77.62,-32.7 a 116,44 0 1,0 -155.24,65.4 a 116,44 0 1,0 155.24,-65.4"/></g>
+ <g fill="#b47d69"><circle r="13" cy="-5" fill="#b47d69" fill-opacity=".18"/><circle r="10" cy="-5" fill="#3b2925" stroke="#b47d69"/><text y="-2" fill="#fff0e8" font-size="8">SQL</text><text y="16" fill="#ffffff">SQL</text><animateMotion dur="32s" begin="4.8s" repeatCount="indefinite" rotate="0" path="M 450,170 m 153.16,-6.06 a 154,58 0 1,0 -306.32,12.12 a 154,58 0 1,0 306.32,-12.12"/></g>
+ <g fill="#e7bd59"><circle r="13" cy="-5" fill="#e7bd59" fill-opacity=".18"/><circle r="10" cy="-5" fill="#40351c" stroke="#e7bd59"/><text y="-2" fill="#fff2c8" font-size="7">BI</text><text y="16" fill="#ffffff">Power BI</text><animateMotion dur="37s" begin="7.2s" repeatCount="indefinite" rotate="0" path="M 450,170 m 155.33,42.32 a 192,72 0 1,0 -310.66,-84.64 a 192,72 0 1,0 310.66,84.64"/></g>
+ <g fill="#65c9df"><circle r="13" cy="-5" fill="#65c9df" fill-opacity=".18"/><circle r="10" cy="-5" fill="#173b4c" stroke="#65c9df"/><text y="-2" fill="#e6faff" font-size="7">Pd</text><text y="16" fill="#ffffff">Pandas</text><animateMotion dur="42s" begin="9.6s" repeatCount="indefinite" rotate="0" path="M 450,170 m 47.82,84.12 a 230,86 0 1,0 -95.64,-168.24 a 230,86 0 1,0 95.64,168.24"/></g>
+ <g fill="#b47d69"><circle r="13" cy="-5" fill="#b47d69" fill-opacity=".18"/><circle r="10" cy="-5" fill="#3b2925" stroke="#b47d69"/><text y="-2" fill="#fff0e8" font-size="7">Np</text><text y="16" fill="#ffffff">NumPy</text><animateMotion dur="47s" begin="12s" repeatCount="indefinite" rotate="0" path="M 450,170 m -134,86.6 a 268,100 0 1,0 268,-173.2 a 268,100 0 1,0 -268,173.2"/></g>
+ <g fill="#9888d4"><circle r="13" cy="-5" fill="#9888d4" fill-opacity=".18"/><circle r="10" cy="-5" fill="#282343" stroke="#9888d4"/><text y="-2" fill="#f0eaff" font-size="7">GH</text><text y="16" fill="#ffffff">GitHub</text><animateMotion dur="52s" begin="14.4s" repeatCount="indefinite" rotate="0" path="M 450,170 m -291.02,35.23 a 306,114 0 1,0 582.04,-70.46 a 306,114 0 1,0 -582.04,70.46"/></g>
+ <g fill="#e7bd59"><circle r="13" cy="-5" fill="#e7bd59" fill-opacity=".18"/><circle r="10" cy="-5" fill="#40351c" stroke="#e7bd59"/><text y="-2" fill="#fff2c8" font-size="7">J</text><text y="16" fill="#ffffff">Jupyter</text><animateMotion dur="57s" begin="16.8s" repeatCount="indefinite" rotate="0" path="M 450,170 m -314.26,-52.06 a 344,128 0 1,0 628.52,104.12 a 344,128 0 1,0 -628.52,-104.12"/></g>
+ <g fill="#65c9df"><circle r="13" cy="-5" fill="#65c9df" fill-opacity=".18"/><circle r="10" cy="-5" fill="#173b4c" stroke="#65c9df"/><text y="-2" fill="#e6faff" font-size="7">PC</text><text y="16" fill="#ffffff">PyCharm</text><animateMotion dur="62s" begin="19.2s" repeatCount="indefinite" rotate="0" path="M 450,170 m -155.37,-129.72 a 382,142 0 1,0 310.74,259.44 a 382,142 0 1,0 -310.74,-259.44"/></g>
 </g>
 </svg>
