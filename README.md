@@ -42,7 +42,7 @@
 ## ✦ FEATURED PROJECTS
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/projects-grid.svg?v=16" alt="CODLYTIC project showcase with project cards and links" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/projects-grid.svg?v=17" alt="CODLYTIC project showcase with project cards and links" width="100%" />
 </p>
 
 <p align="center">
