@@ -15,7 +15,7 @@
 
 ---
 
-## ✦ ABOUT ME
+## ✦ ABOUT 
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Nitesh-Datascience/Nitesh-Datascience/main/assets/about-card.svg?v=7" alt="About Nitesh Kumar — CODLYTIC" width="100%" />
