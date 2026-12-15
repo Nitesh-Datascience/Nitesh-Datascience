@@ -88,7 +88,7 @@
 </p>
 
 <p align="center">
-  <sub>2D weekly trend · Animated 3D contribution landscape</sub>
+  <sub>2D weekly trend · Animated 3D contribution </sub>
 </p>
 
 ## ✦ CONTRIBUTION SNAKE
